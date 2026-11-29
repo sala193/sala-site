@@ -1,16 +1,16 @@
 ---
 const navItems = [
   { href: '/', label: '首頁' },
-  { href: '/cases', label: '找房子' },
   { href: '/communities', label: '社區資料庫' },
-  { href: '/presales', label: '鳳鳴預售屋' },
-  { href: '/regions', label: '鶯歌．鳳鳴' },
-  { href: '/industrial', label: '土地．廠房' },
+  { href: '/cases', label: '找房子' },
   { href: '/articles', label: '不動產知識' },
-  { href: 'https://tools.salahome.tw', label: '免費試算工具' },
+  { href: '/presales', label: '預售屋' },
+  { href: '/industrial', label: '土地廠房' },
+  { href: 'https://tools.salahome.tw', label: '工具箱' },
   { href: '/contact', label: '我要賣屋' },
-  { href: '/about', label: '關於蔡莎拉' },
+  { href: '/about', label: '關於莎拉' },
 ];
+
 const currentPath = Astro.url.pathname;
 ---
 <div class="header-utility">
@@ -34,7 +34,13 @@ const currentPath = Astro.url.pathname;
     <a class="brand" href="/">
       <img class="brand-logo" src="/images/brand/sala-logo-horizontal.png" alt="蔡莎拉｜鶯歌．鳳鳴不動產 × 土地廠房顧問" />
     </a>
+    <nav class="nav-inline" aria-label="主選單">
+      {navItems.map((item) => (
+        <a href={item.href} class={item.href === currentPath ? 'current' : ''}>{item.label}</a>
+      ))}
+    </nav>
     <div class="header-right">
+      <a class="header-tel" href="tel:0986793193">0986-793-193</a>
       <button class="menu-btn" id="nav-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="nav-panel">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <line x1="3" y1="6" x2="21" y2="6"></line>
