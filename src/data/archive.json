@@ -1359,30 +1359,6 @@
   ],
   "archivedAt": "2026-11-01"
  },
- "7344092": {
-  "id": "7344092",
-  "store": "0226776996",
-  "storeName": "鶯歌建國捷運加盟店",
-  "caseNo": null,
-  "name": "山水綠庭大5房車│現省百萬基礎工程│鳳鳴國中旁",
-  "address": "新北市鶯歌區永福街",
-  "type": "華廈",
-  "age": 35.3,
-  "rooms": "5房2廳2衛",
-  "buildingPing": 49.87,
-  "landPing": null,
-  "price": 1780,
-  "originalPrice": 1868,
-  "discountPercent": null,
-  "isNew": false,
-  "isHot": false,
-  "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCt1uV3j2VULpuIL1OIGUXVvyikDqYcajiNBF2uvF5D96Mrvs1z8yBLzqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=640&height=0",
-  "url": "https://buy.yungching.com.tw/house/7344092",
-  "images": [
-   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCt1uV3j2VULpuIL1OIGUXVvyikDqYcajiNBF2uvF5D96Mrvs1z8yBLzqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=640&height=0"
-  ],
-  "archivedAt": "2026-12-01"
- },
  "7344962": {
   "id": "7344962",
   "store": "0226772282",
@@ -6296,6 +6272,30 @@
    "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvpPCnjYC8qaIFxvpN5fu7zkAbujKwG0MmhoDcRXfestEa-wPngBYxzqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQ7B1phpHz8Gf1IwmTkNi-8egw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
   ],
   "archivedAt": "2026-11-09"
+ },
+ "7541386": {
+  "id": "7541386",
+  "store": "0226776996",
+  "storeName": "鶯歌建國捷運加盟店",
+  "caseNo": null,
+  "name": "市中心龍比金鑽明亮大兩房雙衛前後大陽台",
+  "address": "新北市鶯歌區建國路",
+  "type": "華廈",
+  "age": 31.7,
+  "rooms": "2房2廳2衛",
+  "buildingPing": 28.9,
+  "landPing": null,
+  "price": 1188,
+  "originalPrice": null,
+  "discountPercent": null,
+  "isNew": false,
+  "isHot": false,
+  "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCulGJnuZK-EKxMDSpt5EiN5dR-F-0pXCpsZcrsL9sPOvwxPyjyI6d4mqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=640&height=0",
+  "url": "https://buy.yungching.com.tw/house/7541386",
+  "images": [
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCulGJnuZK-EKxMDSpt5EiN5dR-F-0pXCpsZcrsL9sPOvwxPyjyI6d4mqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=640&height=0"
+  ],
+  "archivedAt": "2026-12-02"
  },
  "7541497": {
   "id": "7541497",
