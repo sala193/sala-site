@@ -96,7 +96,7 @@
   "onsale": 0
  },
  "謙學": {
-  "onsale": 1
+  "onsale": 0
  },
  "豐采": {
   "onsale": 0
@@ -153,7 +153,7 @@
   "onsale": 0
  },
  "合家歡": {
-  "onsale": 1
+  "onsale": 0
  },
  "向陽第": {
   "onsale": 0
@@ -261,7 +261,7 @@
   "onsale": 1
  },
  "金鶯家": {
-  "onsale": 0
+  "onsale": 1
  },
  "金鶯居": {
   "onsale": 0
@@ -279,7 +279,7 @@
   "onsale": 0
  },
  "陶花園": {
-  "onsale": 1
+  "onsale": 0
  },
  "陶花源": {
   "onsale": 0
@@ -579,7 +579,7 @@
   "onsale": 0
  },
  "新御花園": {
-  "onsale": 2
+  "onsale": 1
  },
  "新月金鑽": {
   "onsale": 0
@@ -903,7 +903,7 @@
   "onsale": 1
  },
  "新潤幸福莊園2": {
-  "onsale": 4
+  "onsale": 3
  },
  "森聯之王-森藏": {
   "onsale": 2
