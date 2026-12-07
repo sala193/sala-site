@@ -6,12 +6,22 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description?: string;
+  image?: string;       // 分享預覽圖（可給 /images/xxx.jpg 或完整網址）；沒給就不放
+  imageWidth?: number;
+  imageHeight?: number;
+  imageAlt?: string;
 }
 
 const {
   title,
   description = '蔡莎拉｜鶯歌．鳳鳴不動產 × 土地廠房顧問。專營鶯歌、鳳鳴重劃區，提供住宅、店面、土地、廠房買賣與租賃服務，誠信專業、在地深耕，用心為您找到更好的家。',
+  image,
+  imageWidth,
+  imageHeight,
+  imageAlt,
 } = Astro.props;
+// og:image 一定要完整網址
+const imageUrl = image ? new URL(image, Astro.site).href : undefined;
 
 const isHome = Astro.url.pathname === '/';
 const pageTitle = isHome
@@ -36,6 +46,11 @@ const pageTitle = isHome
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="zh_TW" />
+    {imageUrl && <meta property="og:image" content={imageUrl} />}
+    {imageUrl && imageWidth && <meta property="og:image:width" content={String(imageWidth)} />}
+    {imageUrl && imageHeight && <meta property="og:image:height" content={String(imageHeight)} />}
+    {imageUrl && imageAlt && <meta property="og:image:alt" content={imageAlt} />}
+    {imageUrl && <meta name="twitter:card" content="summary_large_image" />}
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

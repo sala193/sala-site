@@ -74,7 +74,7 @@ const title = `${AGENT.brand}的店鋪｜鶯歌．鳳鳴好房`;
 // 分享預覽文字：寫三間店（莎拉 2026-12-07 決定；原本只寫 AGENT.store 一間，與首圖不一致）
 const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，每間都可以直接問我。服務門市：${STORES.join('、')}。`;
 ---
-<StoreLayout title={title} description={desc} image={cases[0]?.cover} path="/cases">
+<StoreLayout title={title} description={desc} image="/images/store-og.jpg" imageWidth={1200} imageHeight={630} imageAlt="鶯歌・鳳鳴 好房找莎拉｜住家・店面・土地・廠房｜蔡莎拉" path="/cases">
   <div id="bookNote" class="hidden bg-orange-50 border-b border-orange-100 px-4 py-3 text-center">
     <p class="text-sm font-bold text-slate-900">預約看屋，直接跟莎拉說就好</p>
     <p class="text-xs text-slate-600 mt-0.5">告訴我想看哪一間、什麼時候方便，我幫您安排。</p>
