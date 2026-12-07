@@ -30,7 +30,7 @@ const cases = allCases().map((it) => {
   };
 }).sort((a, b) => (KIND_RANK[a.kind] ?? 9) - (KIND_RANK[b.kind] ?? 9)); // 陣列排序是穩定的，同類保持原順序
 
-// 最近成交（近 6 個月、最多 12 件）：照片、劃掉的開價＋「已成交」紅章（跟存檔頁同一個樣子）、區域路段、案名、型態坪數；
+// 最近成交（近 6 個月、最多 20 件、鳳鳴優先、每週一更新）：照片、劃掉的開價＋「已成交」紅章（跟存檔頁同一個樣子）、區域路段、案名、型態坪數；
 // 不放成交價、不放成交日期，也不連到單案頁
 const soldList = soldCases().map((it) => {
   const [pn, pu] = priceParts(it.price);

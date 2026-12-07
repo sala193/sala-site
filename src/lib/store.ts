@@ -63,7 +63,7 @@ export function archiveLabel(id: string): '已成交' | '已下架' {
 // 後台狀態是「已成交」的官網案號（每天同步 archive-status.json）
 export const closedIds = new Set(Object.entries(archiveStatus as Record<string, string>).filter(([, s]) => s === '已成交').map(([id]) => id));
 
-/** 最近成交：近 6 個月、最多 12 件（每天同步 sold.json，已依成交日新到舊排好；找不到官網資料的略過） */
+/** 最近成交：近 6 個月、最多 20 件，鳳鳴重劃區排前面，其他區只放透天或開價 1,500 萬以上（每週一同步 sold.json，已排好順序；找不到官網資料的略過） */
 export function soldCases(): Item[] {
   const ids: string[] = Array.isArray(sold) ? (sold as string[]) : [];
   const pool = new Map<string, Item>();
