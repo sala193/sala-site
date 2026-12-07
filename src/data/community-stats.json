@@ -96,7 +96,7 @@
   "onsale": 0
  },
  "謙學": {
-  "onsale": 0
+  "onsale": 1
  },
  "豐采": {
   "onsale": 0
@@ -153,7 +153,7 @@
   "onsale": 0
  },
  "合家歡": {
-  "onsale": 0
+  "onsale": 1
  },
  "向陽第": {
   "onsale": 0
@@ -219,7 +219,7 @@
   "onsale": 0
  },
  "樂活市": {
-  "onsale": 4
+  "onsale": 3
  },
  "樂陶陶": {
   "onsale": 1
@@ -279,7 +279,7 @@
   "onsale": 0
  },
  "陶花園": {
-  "onsale": 0
+  "onsale": 1
  },
  "陶花源": {
   "onsale": 0
@@ -462,7 +462,7 @@
   "onsale": 0
  },
  "四季陽光": {
-  "onsale": 2
+  "onsale": 3
  },
  "國華家園": {
   "onsale": 0
@@ -720,7 +720,7 @@
   "onsale": 1
  },
  "長虹陶都": {
-  "onsale": 1
+  "onsale": 2
  },
  "阿鴻當家": {
   "onsale": 2
@@ -735,7 +735,7 @@
   "onsale": 0
  },
  "雙喜臨門": {
-  "onsale": 1
+  "onsale": 0
  },
  "高峰園墅": {
   "onsale": 1
@@ -903,7 +903,7 @@
   "onsale": 1
  },
  "新潤幸福莊園2": {
-  "onsale": 3
+  "onsale": 4
  },
  "森聯之王-森藏": {
   "onsale": 2
