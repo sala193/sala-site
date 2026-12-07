@@ -164,7 +164,11 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       </div>
       <div class="flex items-center justify-between mt-2">
         <p class="text-xs text-slate-400" id="count">共 {cases.length} 間</p>
-        <button type="button" id="clearBtn" class="hidden text-xs font-semibold text-slate-600 underline underline-offset-2 px-1 py-1">清除</button>
+        <div class="flex items-center gap-3">
+          <!-- 「確認」：把進階選項收起來，不擋住下面的房子（莎拉 2026-12-07）；只在進階打開時出現 -->
+          <button type="button" id="advDone" class="hidden h-8 px-5 rounded-full bg-slate-900 text-white text-sm font-bold items-center justify-center">確認</button>
+          <button type="button" id="clearBtn" class="hidden text-xs font-semibold text-slate-600 underline underline-offset-2 px-1 py-1">清除</button>
+        </div>
       </div>
     </div>
   </section>
@@ -436,10 +440,15 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       paint();
       apply();
     }));
-    advBtn.addEventListener('click', () => {
-      const open = advPanel.classList.toggle('hidden') === false;
+    // 進階選項展開／收起；展開時多一顆「確認」鍵可以收回去（面板很高，不收的話會一直擋著下面的房子）
+    const advDone = document.getElementById('advDone')!;
+    const setAdv = (open: boolean) => {
+      advPanel.classList.toggle('hidden', !open);
+      advDone.classList.toggle('hidden', !open);
       advBtn.setAttribute('aria-expanded', String(open));
-    });
+    };
+    advBtn.addEventListener('click', () => setAdv(advPanel.classList.contains('hidden')));
+    advDone.addEventListener('click', () => setAdv(false));
     const priceMinSel = document.getElementById('priceMin') as HTMLSelectElement;
     const priceMaxSel = document.getElementById('priceMax') as HTMLSelectElement;
     const readPrice = () => {
@@ -599,10 +608,7 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       } catch { /* ignore */ }
     }
     paint();
-    if (advBtn.textContent !== '進階') {
-      advPanel.classList.remove('hidden'); // 進階裡有選條件就展開，客人才看得到自己選了什麼
-      advBtn.setAttribute('aria-expanded', 'true');
-    }
+    // 進階面板一律先收著（莎拉 2026-12-07 不要擋畫面）；有選進階條件時，「進階（N）」會變深色提醒，要看再點開
     paintStates();
     apply();
   </script>
@@ -626,6 +632,7 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
         window.scrollTo({ top: which === 'sold' ? 0 : saleY, behavior: 'instant' }); // 整頁預設是慢慢滑，這裡要直接跳
       };
       soldBtn?.addEventListener('click', () => {
+        document.getElementById('advDone')?.click(); // 先把進階收起來，回到在售時才不會被擋住
         history.pushState(null, '', location.pathname + location.search + '#sold');
         pushed = true;
         show('sold');
