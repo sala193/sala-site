@@ -71,7 +71,8 @@ const ageChips: [string, string][] = AGE_BUCKETS.map((b) => [b.key, b.label]);
 // 首圖左下角押的三間店名（1、2、3 號店；第 3 號店經紀業資訊還沒補，這裡只放店名）
 const STORES = ['永慶鶯歌建國捷運加盟店', '永慶鶯歌鳳鳴站前加盟店', '永慶中路向陽公園加盟店'];
 const title = `${AGENT.brand}的店鋪｜鶯歌．鳳鳴好房`;
-const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${cases.length} 間，每間都可以直接問我。`;
+// 分享預覽文字：寫三間店（莎拉 2026-12-07 決定；原本只寫 AGENT.store 一間，與首圖不一致）
+const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，每間都可以直接問我。服務門市：${STORES.join('、')}。`;
 ---
 <StoreLayout title={title} description={desc} image={cases[0]?.cover} path="/cases">
   <div id="bookNote" class="hidden bg-orange-50 border-b border-orange-100 px-4 py-3 text-center">
