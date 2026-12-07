@@ -203,9 +203,11 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
 
   <!-- 浮動愛心「我的收藏」（莎拉 2026-12-07）：固定在右下角、停在下方聯絡條上面，上面的數字是收藏幾間；按一下只看收藏，再按一下回全部。
        只放在「在售」畫面裡，切到最近成交就跟著藏起來。 -->
-  <button type="button" id="favFab" aria-pressed="false" aria-label="我的收藏" class="fixed right-4 bottom-[calc(5.25rem+env(safe-area-inset-bottom))] z-40 w-14 h-14 rounded-full bg-white text-rose-500 border border-rose-100 shadow-lg grid place-items-center active:scale-95 transition-transform">
-    <Icon name="heart" class="w-7 h-7" />
-    <span id="favBadge" class="hidden absolute -top-1 -right-1 min-w-[22px] h-[22px] px-1.5 rounded-full bg-amber-400 text-slate-900 text-xs font-extrabold border-2 border-white flex items-center justify-center">0</span>
+  <button type="button" id="favFab" aria-pressed="false" aria-label="我的收藏" class="fixed right-3 bottom-[calc(5rem+env(safe-area-inset-bottom))] z-40 w-16 h-16 grid place-items-center active:scale-95 transition-transform">
+    <svg id="favHeart" viewBox="0 0 24 24" class="w-16 h-16 drop-shadow-[0_3px_6px_rgba(0,0,0,0.35)]" style="transition: fill .15s" fill="#ffffff" stroke="#fb7185" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+    </svg>
+    <span id="favBadge" class="hidden absolute inset-0 pb-2 flex items-center justify-center text-white text-lg font-extrabold leading-none pointer-events-none">0</span>
   </button>
   </div>
 
@@ -303,7 +305,8 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
     const sel = emptySelection();
     let favOnly = false; // 只看「我的收藏」
     const favFilterBtn = document.getElementById('favFab')!; // 右下角浮動愛心
-    const favBadge = document.getElementById('favBadge')!;
+    const favBadge = document.getElementById('favBadge')!; // 愛心中間的數字
+    const favHeart = document.getElementById('favHeart') as unknown as SVGElement;
     const ADV_IDLE = ['bg-amber-400', 'text-slate-900', 'border-amber-500']; // 「進階」沒選條件時的亮黃色
     let favTotal = 0; // 目前列表上有幾間收藏（paintStates 算）
     const toast = document.getElementById('toast')!;
@@ -327,6 +330,15 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       if (s.has(v)) s.delete(v);
       else s.add(v);
     }
+    // 浮動愛心只有一顆愛心（沒有底圈）：沒收藏＝白色愛心加淡紅邊；有收藏＝紅色愛心、白字數字壓在中間；只看收藏中＝深紅色
+    function paintFab() {
+      favFilterBtn.setAttribute('aria-pressed', String(favOnly));
+      favHeart.style.fill = favOnly ? '#be123c' : favTotal > 0 ? '#f43f5e' : '#ffffff';
+      favHeart.style.stroke = favTotal > 0 || favOnly ? '#ffffff' : '#fb7185';
+      favBadge.textContent = favTotal > 99 ? '99+' : String(favTotal);
+      favBadge.classList.toggle('hidden', favTotal === 0);
+      favFilterBtn.setAttribute('aria-label', favTotal ? `我的收藏，共 ${favTotal} 間` : '我的收藏');
+    }
     // 按鈕的亮暗、「進階（N）」的數字、「清除」要不要出現
     function paint() {
       for (const b of chipBtns) {
@@ -345,12 +357,7 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       advBtn.textContent = n ? `進階（${n}）` : '進階';
       advBtn.classList.remove(...(n > 0 ? ADV_IDLE : ON));
       advBtn.classList.add(...(n > 0 ? ON : ADV_IDLE));
-      // 浮動愛心：只看收藏時整顆變玫瑰紅、愛心變白色；平常白底、玫瑰紅愛心
-      favFilterBtn.classList.toggle('bg-rose-500', favOnly);
-      favFilterBtn.classList.toggle('text-white', favOnly);
-      favFilterBtn.classList.toggle('bg-white', !favOnly);
-      favFilterBtn.classList.toggle('text-rose-500', !favOnly);
-      favFilterBtn.setAttribute('aria-pressed', String(favOnly));
+      paintFab();
       clearBtn.classList.toggle('hidden', !(hasSelection(sel) || favOnly));
     }
     // 目前的篩選條件寫進網址（上一頁、重新整理、把網址傳給別人，條件都還在）；其他參數與 #sold 原樣保留
@@ -383,12 +390,9 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
         c.querySelector('.viewedTag')?.classList.toggle('hidden', !viewed);
         c.querySelector('img')?.classList.toggle('opacity-60', viewed);
       }
-      // 浮動愛心上的數字：有收藏才顯示；有收藏時愛心填滿、沒有就只有輪廓
+      // 浮動愛心上的數字：有收藏才顯示
       favTotal = favCount;
-      favBadge.textContent = favCount > 99 ? '99+' : String(favCount);
-      favBadge.classList.toggle('hidden', favCount === 0);
-      favFilterBtn.setAttribute('aria-label', favCount ? `我的收藏，共 ${favCount} 間` : '我的收藏');
-      favFilterBtn.querySelector('svg')?.setAttribute('fill', favCount > 0 ? 'currentColor' : 'none');
+      paintFab();
     }
     let scrollTo0: number | null = null; // 按上一頁回來時要捲回的位置（見最下面）
     let scrollTries = 0;
