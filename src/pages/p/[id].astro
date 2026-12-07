@@ -92,7 +92,7 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
 ---
 <StoreLayout title={pageTitle} description={desc} image={photos[0]} path={`/p/${item.id}`} noindex={archived}>
   <div id="pp" data-title={title} data-caseno={caseNo} data-line-id={AGENT.lineId} data-house={item.id} data-event-url={SHARE_EVENT_URL} class="hidden"></div>
-  <div id="toast" class="hidden fixed left-1/2 -translate-x-1/2 top-20 z-[80] bg-slate-900/90 text-white text-sm px-4 py-2.5 rounded-full shadow-lg"></div>
+  <div id="toast" class="hidden fixed left-1/2 -translate-x-1/2 top-20 z-[80] bg-slate-900/90 text-white text-sm px-4 py-2.5 rounded-2xl max-w-[92vw] break-all text-center shadow-lg"></div>
 
   <!-- 頂部欄 -->
   <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
@@ -226,6 +226,18 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
           </a>
         </div>
       )}
+
+      <!-- 收藏、分享：圖示加文字，客人一眼看得到（收藏只記在客人自己的手機瀏覽器，莎拉看不到） -->
+      <div class="mt-4 grid grid-cols-2 gap-3">
+        <button id="favBtn2" type="button" aria-pressed="false" class="h-11 rounded-xl border border-slate-300 bg-white text-slate-800 font-bold text-sm flex items-center justify-center gap-1.5 active:scale-95 transition-transform">
+          <Icon name="heart" class="w-5 h-5" />
+          <span id="favLabel">收藏</span>
+        </button>
+        <button id="shareBtn2" type="button" class="h-11 rounded-xl border border-slate-300 bg-white text-slate-800 font-bold text-sm flex items-center justify-center gap-1.5 active:scale-95 transition-transform">
+          <Icon name="share-2" class="w-5 h-5" />
+          <span>分享給朋友</span>
+        </button>
+      </div>
     </section>
 
     {summary && (
@@ -503,6 +515,7 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
   <script>
     import Swiper from 'swiper/bundle';
     import 'swiper/css/bundle';
+    import { isFav, markViewed, setFav, toggleFav } from '../../lib/myList';
 
     const root = document.getElementById('pp')!;
     const title = root.dataset.title || '';
@@ -534,29 +547,81 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
       el.addEventListener('click', () => openLightbox(Number(el.dataset.index || 0))));
     document.getElementById('lbClose')?.addEventListener('click', closeLightbox);
 
-    // 分享
-    document.getElementById('shareBtn')?.addEventListener('click', async () => {
-      const data = { title: document.title, text: `${title}｜蔡莎拉推薦`, url: location.href.split('?')[0] };
-      try {
-        if (navigator.share) await navigator.share(data);
-        else { await navigator.clipboard.writeText(data.url); alert('物件連結已複製，可以直接貼給朋友或客人！'); }
-      } catch { /* 取消分享 */ }
-    });
-
-    // 收藏（只記在這支手機的瀏覽器裡）
-    const favBtn = document.getElementById('favBtn')!;
-    const favKey = `fav:${location.pathname}`;
-    const paintFav = (on: boolean) => {
-      favBtn.classList.toggle('text-rose-500', on);
-      favBtn.classList.toggle('text-slate-600', !on);
-      favBtn.querySelector('svg')?.setAttribute('fill', on ? 'currentColor' : 'none');
+    // 小提示（取代跳出視窗）
+    const toastEl = document.getElementById('toast');
+    let toastTimer = 0;
+    const flash = (t: string, ms = 2500) => {
+      if (!toastEl) return;
+      toastEl.textContent = t;
+      toastEl.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => toastEl.classList.add('hidden'), ms);
     };
-    try { paintFav(localStorage.getItem(favKey) === '1'); } catch { /* 無痕模式等 */ }
-    favBtn.addEventListener('click', () => {
-      const on = !favBtn.classList.contains('text-rose-500');
+
+    // 分享：手機跳出分享選單；電腦或不支援時複製連結；複製也被擋（例如部分內建瀏覽器）就直接把網址顯示出來
+    async function copyLink(url: string): Promise<boolean> {
+      try {
+        await navigator.clipboard.writeText(url);
+        return true;
+      } catch {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = url;
+          ta.setAttribute('readonly', '');
+          ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+          document.body.appendChild(ta);
+          ta.select();
+          const ok = document.execCommand('copy');
+          ta.remove();
+          return ok;
+        } catch {
+          return false;
+        }
+      }
+    }
+    async function share() {
+      const data = { title: document.title, text: `${title}｜蔡莎拉推薦`, url: location.href.split('?')[0] };
+      if (navigator.share) {
+        try {
+          await navigator.share(data);
+          return;
+        } catch (e) {
+          if ((e as DOMException)?.name === 'AbortError') return; // 客人自己按了取消
+        }
+      }
+      if (await copyLink(data.url)) flash('物件連結已複製，可以直接貼給朋友或客人！');
+      else flash(`請長按複製這個連結：${data.url}`, 8000);
+    }
+    document.getElementById('shareBtn')?.addEventListener('click', share);
+    document.getElementById('shareBtn2')?.addEventListener('click', share);
+
+    // 收藏與已看過（只記在這支手機的瀏覽器裡，見 src/lib/myList.ts）；上方小愛心與下方大按鈕同步
+    const houseId = root.dataset.house || '';
+    const favBtn = document.getElementById('favBtn')!;
+    const favBtn2 = document.getElementById('favBtn2')!;
+    const favLabel = document.getElementById('favLabel')!;
+    const paintFav = (on: boolean) => {
+      for (const b of [favBtn, favBtn2]) {
+        b.classList.toggle('text-rose-500', on);
+        b.querySelector('svg')?.setAttribute('fill', on ? 'currentColor' : 'none');
+        b.setAttribute('aria-pressed', String(on));
+      }
+      favBtn.classList.toggle('text-slate-600', !on);
+      favBtn2.classList.toggle('text-slate-800', !on);
+      favBtn.title = on ? '取消收藏' : '加入收藏';
+      favBtn.setAttribute('aria-label', favBtn.title);
+      favLabel.textContent = on ? '已收藏' : '收藏';
+    };
+    paintFav(houseId ? isFav(houseId) : false);
+    if (houseId) markViewed(houseId); // 這間看過了：回到列表會顯示「已看過」
+    const onFavClick = () => {
+      if (!houseId) return;
+      const on = toggleFav(houseId);
       paintFav(on);
-      try { on ? localStorage.setItem(favKey, '1') : localStorage.removeItem(favKey); } catch { /* ignore */ }
-    });
+      flash(on ? '已加入收藏，回到列表按「我的收藏」可以找回來' : '已取消收藏');
+    };
+    favBtn.addEventListener('click', onFavClick);
+    favBtn2.addEventListener('click', onFavClick);
 
     // 預約帶看：開 LINE 並帶入預約內容，客人自己按送出
     const modal = document.getElementById('bookModal')!;
@@ -593,7 +658,7 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
         toast.classList.remove('hidden');
         setTimeout(() => toast.classList.add('hidden'), 4000);
       };
-      if (kind === 'like') { say('已幫您收藏這間，莎拉會看到'); paintFav(true); try { localStorage.setItem(favKey, '1'); } catch { /* ignore */ } }
+      if (kind === 'like') { say('已幫您收藏這間，莎拉會看到'); paintFav(true); if (houseId) setFav(houseId, true); }
       if (kind === 'no') say('已記下，這間可能不太適合您');
       if (kind === 'book') setModal(true);
       // 把動作參數拿掉，避免重新整理或轉傳時重複記錄

@@ -101,7 +101,8 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
           {roomChips.map(([v, label]) => (
             <button type="button" data-g="rooms" data-v={v} aria-pressed="false" class={CHIP}>{label}</button>
           ))}
-          <button type="button" id="advBtn" aria-expanded="false" class={`${CHIP} ml-auto`}>進階</button>
+          <button type="button" id="favFilter" aria-pressed="false" class={`${CHIP} ml-auto`}>♡ 我的收藏</button>
+          <button type="button" id="advBtn" aria-expanded="false" class={CHIP}>進階</button>
         </div>
         <div class="flex flex-wrap gap-2">
           {condChips.map(([g, v, label]) => (
@@ -134,12 +135,12 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
           </div>
           <div class="flex items-center gap-2">
             <span class="text-sm font-semibold text-slate-600 shrink-0">總價</span>
-            <select id="priceMin" aria-label="最低總價" class="flex-1 min-w-0 h-9 text-sm px-3 rounded-xl border border-slate-200 bg-white">
+            <select id="priceMin" autocomplete="off" aria-label="最低總價" class="flex-1 min-w-0 h-9 text-sm px-3 rounded-xl border border-slate-200 bg-white">
               <option value="">不限</option>
               {PRICE_STEPS.map((n) => <option value={n}>{priceLabel(n)}</option>)}
             </select>
             <span class="text-slate-400 shrink-0">～</span>
-            <select id="priceMax" aria-label="最高總價" class="flex-1 min-w-0 h-9 text-sm px-3 rounded-xl border border-slate-200 bg-white">
+            <select id="priceMax" autocomplete="off" aria-label="最高總價" class="flex-1 min-w-0 h-9 text-sm px-3 rounded-xl border border-slate-200 bg-white">
               <option value="">不限</option>
               {PRICE_STEPS.map((n) => <option value={n}>{priceLabel(n)}</option>)}
             </select>
@@ -147,11 +148,11 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
         </div>
       </div>
       <div class="flex gap-2">
-        <select id="district" aria-label="區域" class="flex-1 text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
+        <select id="district" autocomplete="off" aria-label="區域" class="flex-1 text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
           <option value="">全部區域</option>
           {districts.map((d) => <option value={d}>{d}</option>)}
         </select>
-        <select id="sort" aria-label="排序" class="flex-1 text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
+        <select id="sort" autocomplete="off" aria-label="排序" class="flex-1 text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
           <option value="new">預設排序</option>
           <option value="asc">總價低到高</option>
           <option value="desc">總價高到低</option>
@@ -175,6 +176,10 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
               {c.isNew && <span class="bg-rose-600/95 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">✨ 新上架</span>}
               {c.cut > 0 && <span class="bg-rose-600/95 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">🔥 降 {c.cut.toLocaleString('en-US')} 萬</span>}
             </div>
+            <span class="viewedTag hidden absolute bottom-2.5 left-2.5 bg-slate-900/75 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">已看過</span>
+            <span class="favBtn absolute top-2 right-2 w-10 h-10 rounded-full bg-white/90 shadow text-slate-500 grid place-items-center cursor-pointer" role="button" tabindex="0" aria-pressed="false" aria-label="加入收藏" data-fav={c.id}>
+              <Icon name="heart" class="w-5 h-5" />
+            </span>
           </div>
           <div class="p-4">
             <p class="text-xs text-slate-400 font-medium">{c.district}{c.road ? `・${c.road}` : ''}</p>
@@ -189,6 +194,7 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       ))}
     </div>
     <p id="empty" class="hidden text-center text-slate-400 text-sm py-12">這個條件目前沒有房子，換個條件看看，或直接 LINE 我。</p>
+    <div id="toast" class="hidden fixed left-1/2 -translate-x-1/2 top-20 z-[80] bg-slate-900/90 text-white text-sm px-4 py-2.5 rounded-full shadow-lg"></div>
   </main>
   </div>
 
@@ -267,6 +273,8 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
     import type { AgeKey, Flags, RoomKey, TypeKey } from '../lib/caseFilter';
     import { rentCardHtml } from '../lib/rentCard';
     import type { Rental } from '../lib/rentCard';
+    import { decodeView, encodeView } from '../lib/filterUrl';
+    import { favSet, markViewed, toggleFav, viewedSet } from '../lib/myList';
     if (new URLSearchParams(location.search).get('act') === 'book') document.getElementById('bookNote')?.classList.remove('hidden');
     const grid = document.getElementById('grid')!;
     const cards: HTMLElement[] = [...grid.querySelectorAll<HTMLElement>('.card')];
@@ -281,6 +289,16 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
     const ON = ['bg-slate-900', 'text-white', 'border-slate-900'];
     const OFF = ['bg-white', 'text-slate-700', 'border-slate-200'];
     const sel = emptySelection();
+    let favOnly = false; // 只看「我的收藏」
+    const favFilterBtn = document.getElementById('favFilter')!;
+    const toast = document.getElementById('toast')!;
+    let toastTimer = 0;
+    const say = (t: string) => {
+      toast.textContent = t;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => toast.classList.add('hidden'), 2500);
+    };
     const flagsOfCard = (c: HTMLElement): Flags => {
       const d = c.dataset;
       return { rooms: d.rooms === '' ? null : Number(d.rooms), price: Number(d.price) > 0 ? Number(d.price) : null, parking: !!d.parking, elevator: !!d.elevator, apartment: !!d.apartment, townhouse: !!d.townhouse, factory: !!d.factory, land: !!d.land, rent: d.rent === '1', age: d.age === '' || d.age === undefined ? null : Number(d.age), area: null };
@@ -311,12 +329,49 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       sortSel.options[2].textContent = rentOnly ? '月租高到低' : '總價高到低';
       advBtn.textContent = n ? `進階（${n}）` : '進階';
       setOn(advBtn, n > 0);
-      clearBtn.classList.toggle('hidden', !hasSelection(sel));
+      setOn(favFilterBtn, favOnly);
+      favFilterBtn.setAttribute('aria-pressed', String(favOnly));
+      clearBtn.classList.toggle('hidden', !(hasSelection(sel) || favOnly));
     }
+    // 目前的篩選條件寫進網址（上一頁、重新整理、把網址傳給別人，條件都還在）；其他參數與 #sold 原樣保留
+    function syncUrl() {
+      try {
+        const q = encodeView({ sel, district: districtSel.value, sort: sortSel.value as 'new' | 'asc' | 'desc', favOnly }, new URLSearchParams(location.search));
+        const qs = q.toString();
+        history.replaceState(history.state, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+      } catch { /* 網址寫不進去不影響篩選 */ }
+    }
+    // 收藏的愛心、「已看過」小標、「我的收藏（N）」的數字：都只讀這支手機自己的記錄
+    function paintStates() {
+      const favs = favSet();
+      const seen = viewedSet();
+      let favCount = 0;
+      for (const c of cards) {
+        const id = c.dataset.id;
+        if (!id) continue; // 出租卡片沒有收藏與已看過
+        const on = favs.has(id);
+        if (on) favCount++;
+        const btn = c.querySelector<HTMLElement>('.favBtn');
+        if (btn) {
+          btn.setAttribute('aria-pressed', String(on));
+          btn.setAttribute('aria-label', on ? '取消收藏' : '加入收藏');
+          btn.classList.toggle('text-rose-500', on);
+          btn.classList.toggle('text-slate-500', !on);
+          btn.querySelector('svg')?.setAttribute('fill', on ? 'currentColor' : 'none');
+        }
+        const viewed = seen.has(id);
+        c.querySelector('.viewedTag')?.classList.toggle('hidden', !viewed);
+        c.querySelector('img')?.classList.toggle('opacity-60', viewed);
+      }
+      favFilterBtn.textContent = favCount ? `♡ 我的收藏（${favCount}）` : '♡ 我的收藏';
+    }
+    let scrollTo0: number | null = null; // 按上一頁回來時要捲回的位置（見最下面）
+    let scrollTries = 0;
     function apply() {
       let shown = 0;
+      const favs = favOnly ? favSet() : null;
       for (const c of cards) {
-        const ok = matches(cardFlags.get(c)!, sel) && (!districtSel.value || c.dataset.district === districtSel.value);
+        const ok = matches(cardFlags.get(c)!, sel) && (!districtSel.value || c.dataset.district === districtSel.value) && (!favs || favs.has(c.dataset.id ?? ''));
         c.classList.toggle('hidden', !ok);
         if (ok) shown++;
       }
@@ -329,7 +384,15 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       ordered.forEach((c) => grid.appendChild(c));
       count.textContent = `共 ${shown} 間`;
       empty.classList.toggle('hidden', shown > 0);
-      empty.textContent = sel.deal !== '' && rentalsFailed ? '出租案件暫時讀不到，請直接 LINE 我，我馬上回覆您。'
+      syncUrl();
+      if (scrollTo0 !== null) {
+        // 回到剛才滑到的位置：資料分幾次才載完（出租、生活圈），每次載完都再捲一次，捲滿 3 次就停
+        const y = scrollTo0;
+        requestAnimationFrame(() => window.scrollTo(0, y));
+        if (++scrollTries >= 3) scrollTo0 = null;
+      }
+      empty.textContent = favOnly && shown === 0 ? '還沒有收藏的房子，點房子照片右上角的愛心，就會存在這裡。'
+        : sel.deal !== '' && rentalsFailed ? '出租案件暫時讀不到，請直接 LINE 我，我馬上回覆您。'
         : sel.areas.size && areasFailed ? '生活圈暫時讀不到，請先不選生活圈，或直接 LINE 我。'
         : '這個條件目前沒有房子，換個條件看看，或直接 LINE 我。';
     }
@@ -369,6 +432,12 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       sel.deal = '';
       sel.ages.clear();
       sel.areas.clear();
+      favOnly = false;
+      paint();
+      apply();
+    });
+    favFilterBtn.addEventListener('click', () => {
+      favOnly = !favOnly;
       paint();
       apply();
     });
@@ -430,8 +499,77 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
       apply();
     })();
 
-    // 瀏覽器重新整理時會記住下拉選項，載入時先讀一次，畫面和篩選才會一致
-    readPrice();
+    // 愛心：點卡片上的愛心只收藏／取消收藏，不會跳進案件頁
+    function toggleCardFav(id: string) {
+      const on = toggleFav(id);
+      say(on ? '已加入收藏，可以從上方「我的收藏」找回來' : '已取消收藏');
+      paintStates();
+      if (favOnly) apply();
+    }
+    const scrollKey = () => `sala:scroll:${location.search}`;
+    grid.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      const fav = t.closest<HTMLElement>('[data-fav]');
+      if (fav) {
+        e.preventDefault();
+        e.stopPropagation();
+        toggleCardFav(fav.dataset.fav!);
+        return;
+      }
+      // 點進案件：先記下「看過」與目前捲到哪裡，按上一頁回來才接得上
+      const card = t.closest<HTMLElement>('.card');
+      if (card?.dataset.id) {
+        markViewed(card.dataset.id);
+        try { sessionStorage.setItem(scrollKey(), String(window.scrollY)); } catch { /* ignore */ }
+      }
+    });
+    grid.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const fav = (e.target as HTMLElement).closest<HTMLElement>('[data-fav]');
+      if (!fav) return;
+      e.preventDefault();
+      toggleCardFav(fav.dataset.fav!);
+    });
+    // 按上一頁、從別的分頁切回來時，愛心與已看過要跟著最新的記錄
+    window.addEventListener('pageshow', () => {
+      paintStates();
+      if (favOnly) apply();
+    });
+
+    // 從網址讀回篩選條件（上一頁、重新整理、傳網址給別人都靠這個）；網址是唯一依據，下拉選單一律照網址設定。
+    // 從首頁、選單新進來（網址沒有參數）就是乾淨的。
+    const urlView = decodeView(new URLSearchParams(location.search));
+    sel.rooms = urlView.sel.rooms;
+    sel.types = urlView.sel.types;
+    sel.ages = urlView.sel.ages;
+    sel.areas = urlView.sel.areas;
+    sel.parking = urlView.sel.parking;
+    sel.priceMin = urlView.sel.priceMin;
+    sel.priceMax = urlView.sel.priceMax;
+    sel.deal = urlView.sel.deal;
+    favOnly = urlView.favOnly;
+    priceMinSel.value = sel.priceMin === null ? '' : String(sel.priceMin);
+    priceMaxSel.value = sel.priceMax === null ? '' : String(sel.priceMax);
+    districtSel.value = urlView.district;
+    sortSel.value = urlView.sort;
+    // 按上一頁回來：捲回剛才的位置（我們自己控制，不讓瀏覽器在資料還沒載完時亂捲）
+    const navType = (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type;
+    if (navType === 'back_forward') {
+      try {
+        const saved = sessionStorage.getItem(scrollKey());
+        if (saved !== null && Number.isFinite(Number(saved))) {
+          scrollTo0 = Number(saved);
+          history.scrollRestoration = 'manual';
+        }
+      } catch { /* ignore */ }
+    }
+    paint();
+    if (advBtn.textContent !== '進階') {
+      advPanel.classList.remove('hidden'); // 進階裡有選條件就展開，客人才看得到自己選了什麼
+      advBtn.setAttribute('aria-expanded', 'true');
+    }
+    paintStates();
+    apply();
   </script>
 
   <script>
