@@ -876,30 +876,6 @@
   ],
   "archivedAt": "2026-09-29"
  },
- "7227608": {
-  "id": "7227608",
-  "store": "0226776996",
-  "storeName": "鶯歌建國捷運加盟店",
-  "caseNo": null,
-  "name": "國際新城│透天別墅│超大庭院",
-  "address": "新北市鶯歌區朝陽街",
-  "type": "透天厝",
-  "age": null,
-  "rooms": "4房3廳3衛",
-  "buildingPing": 65.34,
-  "landPing": null,
-  "price": 1998,
-  "originalPrice": 2338,
-  "discountPercent": null,
-  "isNew": false,
-  "isHot": false,
-  "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCth2rNPXzamHeggOszu7a3XyY_WJI2aGA7HPfvux8nAOeehmQk5aD_GqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=640&height=0",
-  "url": "https://buy.yungching.com.tw/house/7227608",
-  "images": [
-   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCth2rNPXzamHeggOszu7a3XyY_WJI2aGA7HPfvux8nAOeehmQk5aD_GqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=640&height=0"
-  ],
-  "archivedAt": "2026-12-06"
- },
  "7243478": {
   "id": "7243478",
   "store": "0226772282",
@@ -2542,6 +2518,65 @@
    "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCva6hx-551jRIt8Fqx2nieCaXwo6TTQzWPQStfutuy5zXGdK5cA2fCoqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQvB8Vygy1X-C52Ppsu05QEugw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
   ],
   "archivedAt": "2026-10-08"
+ },
+ "7434533": {
+  "id": "7434533",
+  "store": "0226776996",
+  "storeName": "鶯歌建國捷運加盟店",
+  "caseNo": "YC1913864",
+  "name": "鶯歌公園我家次頂樓面公園景觀三房",
+  "address": "新北市鶯歌區鶯桃路",
+  "type": "電梯大樓",
+  "age": 32,
+  "rooms": "3房2廳1衛",
+  "buildingPing": 30.51,
+  "landPing": null,
+  "price": 980,
+  "originalPrice": 1088,
+  "discountPercent": null,
+  "isNew": false,
+  "isHot": false,
+  "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsR3aF-qBShYSvVCVZ3CW57-7HO6Q3PAJs74Mszqvyx6Z4qW8TpgDlBqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+  "url": "https://buy.yungching.com.tw/house/7434533",
+  "detail": {
+   "title": "鶯歌公園我家次頂樓面公園景觀三房",
+   "features": [
+    "鶯歌三鶯線國華捷運站550公尺,步行約七分鐘,捷運生活圈一手掌握",
+    "周遭生活機能健全,全聯福利中心,各式商家小吃,兒一公園",
+    "方正三房空間,寬敞客餐廳,面公園高樓景觀戶,通風採光佳",
+    "社區每年可抽汽車位,昌福國小,國華捷運站可月租"
+   ],
+   "layout": "3房(室)2廳1衛",
+   "community": "公園我家",
+   "buildingPing": "30.51坪",
+   "mainPing": "21.44坪",
+   "sharedPing": "5.90坪",
+   "annexPing": "3.17坪",
+   "landPing": "4.99坪",
+   "usage": "住家用",
+   "unitPrice": "32.12萬/坪",
+   "annexNote": "(陽台2.64坪、其他0.53坪)",
+   "floorText": "13／14樓",
+   "caseNo": "YC1913864",
+   "vrUrl": "https://livetour.istaging.com/46efb686-b23a-4df6-b3e4-8ac755491222/yung-ching?autopilot=true&autopilotAngle=90"
+  },
+  "images": [
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsR3aF-qBShYSvVCVZ3CW57-7HO6Q3PAJs74Mszqvyx6Z4qW8TpgDlBqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCs2oNex0EetXP_Qg1WjaprLcGngjPb7cTYM571fZ4guWeJinFN6F76AqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVZBTVyE902uGua3iB7hgAAKPHTL2hxmCpYvJvW1CAemCnvFN7nCVaZX21v14UxXNsfG2teulhvTJFchn-Kai2cHxqHxwwV499hQFGymqo8g21doSW1ZZihJMNdK9xPvs2Ek0ZxqAri0pt0RURl6ZlTw&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtx0jyMpqKHdohCKpCbwl_VcB-ay491xjeu-bvs-mSGsG6pfhk7S0VWqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuGtPWzOgA8VbEVw9QgPEweMYJNMMuVMk5KAsdSe6Al-QmcLlSGr352qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtTfNhr4WKIl5AbI_uQsbpOgHuRMR09D8qPY-xMCQIQsWbVsRGFB31TqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtzAkQJDj_YENuFR_F1k9jkAnAQWuS2ldLChbpHiEhLhRyUgCbXz3ioqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvGpn2hDWceDrLNbn_W1RBg2nowVclQ_8Irrsz-lrE734tRnt9tk6UwqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuEgGrjNUavIKFWoLrv5p2ZqSwZkVuqM8RI_Kc_n51glo_QcpLZboi6qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsLsPmt4fJ-Spx2bEubK65uPVO49mUaAOy9nkjUb7Fy2IJNhNIHHNSkqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuGgfahweGpDxVcNGjomzCKUF2SZ530qHI7RGwiHk_w_L40tTEobe1vqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCu60cw1BqKC-wiu1tsLSmPQ-Wokf84HnbVdiqiziSCkUZy_RxMnif7sqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCssvP8LYQmMHFY3zSv8Q-ygogv9obT7HbwyWuqlAtyugFnZyY7dogAUqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtikOwt89OD2fsqIKPHPKU0pl5wY28sk73-rSBcYaCaGf8BUzwSDH4BqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768",
+   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsafeCXcE78J_S37F8m3iH_PYYL-rEpRoaV3RcGFzST5GlvsBt1CRkTqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+  ],
+  "archivedAt": "2026-12-07"
  },
  "7434627": {
   "id": "7434627",
@@ -7916,30 +7951,6 @@
    "https://cdn.yungching.com.tw/yc/common/images/yc-processing.webp"
   ],
   "archivedAt": "2026-11-13"
- },
- "7596314": {
-  "id": "7596314",
-  "store": "0226776996",
-  "storeName": "鶯歌建國捷運加盟店",
-  "caseNo": null,
-  "name": "鶯歌鳳鳴幸福莊園二期明淨雅致三房車",
-  "address": "新北市鶯歌區鳳福路",
-  "type": "電梯大樓",
-  "age": 6,
-  "rooms": "3房2廳2衛",
-  "buildingPing": 41.95,
-  "landPing": null,
-  "price": 1688,
-  "originalPrice": null,
-  "discountPercent": null,
-  "isNew": true,
-  "isHot": false,
-  "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsS0JnPqcPmQuJehzT1ZWX1RBrcEY-4xNQYQF3f7XSHB4pO8NytAgauqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=640&height=0",
-  "url": "https://buy.yungching.com.tw/house/7596314",
-  "images": [
-   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsS0JnPqcPmQuJehzT1ZWX1RBrcEY-4xNQYQF3f7XSHB4pO8NytAgauqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=640&height=0"
-  ],
-  "archivedAt": "2026-12-06"
  },
  "7606038": {
   "id": "7606038",
