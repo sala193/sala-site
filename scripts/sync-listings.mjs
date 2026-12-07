@@ -321,7 +321,28 @@ function parseListingsFromHtml(html, store) {
   return results;
 }
 
-async function syncStore(store) {
+// 單間店抓取加保護：永慶偶爾只回殘缺頁面（頁數變少、件數掉一大半），這次抓到的件數比這間店上一次少超過 15%
+// 就等一下重抓，最多 3 次，留下件數最多的那一次。expected＝這間店上一次的件數（0＝不知道，不檢查）。
+async function syncStore(store, expected = 0) {
+  let best = null;
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const got = await syncStoreOnce(store);
+      if (!best || got.listings.length > best.listings.length) best = got;
+      if (!expected || best.listings.length >= expected * 0.85) return best;
+      console.warn(`  ⚠ ${store.storeName} 這次只抓到 ${best.listings.length} 件（上次 ${expected} 件），${attempt < 3 ? '稍等後重抓…' : '已重試 3 次，用最多的那一次'}`);
+    } catch (err) {
+      lastErr = err;
+      console.warn(`  ⚠ ${store.storeName} 第 ${attempt} 次抓取失敗：${err.message}`);
+    }
+    if (attempt < 3) await new Promise((r) => setTimeout(r, attempt * 20000));
+  }
+  if (best) return best;
+  throw lastErr;
+}
+
+async function syncStoreOnce(store) {
   console.log(`\n== ${store.storeName} (${store.shopCode}) ==`);
   console.log('抓取第 1 頁…');
   const firstHtml = await fetchPage(store.shopCode, 1);
@@ -354,7 +375,8 @@ async function main() {
   const debugPages = {};
 
   for (const store of STORES) {
-    const { listings, firstHtml } = await syncStore(store);
+    const expected = [...previous.values()].filter((x) => x.store === store.shopCode).length;
+    const { listings, firstHtml } = await syncStore(store, expected);
     all = all.concat(listings);
     debugPages[store.shopCode] = firstHtml;
     await new Promise((r) => setTimeout(r, 1000)); // 換下一間店前也緩一下
@@ -403,11 +425,37 @@ async function main() {
 
   // 列表頁只有一張縮圖,要看到物件完整相簿要另外抓每一筆的詳情頁。
   // 這會多打 N 個請求(N = 物件數),所以每筆之間都放慢一下,對官網禮貌一點。
-  console.log(`\n開始抓取 ${listings.length} 筆物件的完整相簿…`);
+  // 少打永慶：每件案件的詳情頁最多每 7 天才重抓一次（新上架、價格變了、舊資料不完整的當下就抓）。
+  // 沒有 detailAt 的舊資料，依官網編號末兩碼錯開成 0～6 天前，讓每天只重抓約 1/7，不要同一天全部重抓。
+  // SYNC_FULL=1 可強制全部重抓。2026-12-07：永慶封鎖 GitHub 機房，每次全抓 330 件很容易被擋。
+  const DAY = 86400000;
+  const today = new Date().toISOString().slice(0, 10);
+  const detailAgeDays = (prev) => {
+    if (!prev) return Infinity;
+    const at = prev.detailAt || new Date(Date.now() - (Number(String(prev.id).slice(-2)) % 7) * DAY).toISOString().slice(0, 10);
+    return (Date.parse(today) - Date.parse(at)) / DAY;
+  };
+  const canReuse = (item, prev) =>
+    process.env.SYNC_FULL !== '1' &&
+    !!prev && prev.price === item.price && (prev.images || []).length > 0 &&
+    !!(prev.detail && (prev.detail.title || (prev.detail.features || []).length)) &&
+    detailAgeDays(prev) < 7;
+  let reused = 0;
+  console.log(`\n開始處理 ${listings.length} 筆物件的完整相簿…`);
   for (let i = 0; i < listings.length; i++) {
     const item = listings[i];
+    const prevItem = previous.get(item.id);
+    if (canReuse(item, prevItem)) {
+      item.detail = prevItem.detail;
+      item.images = prevItem.images;
+      item.image = prevItem.image || prevItem.images[0];
+      item.detailAt = prevItem.detailAt || new Date(Date.now() - (Number(String(item.id).slice(-2)) % 7) * DAY).toISOString().slice(0, 10);
+      reused++;
+      continue;
+    }
     try {
       const { images, detail } = await fetchDetail(item.id);
+      item.detailAt = today; // 這件的詳情頁今天剛重抓成功（失敗就不更新，下次再試）
       const prev = previous.get(item.id);
       const empty = !detail || (!detail.title && !(detail.features || []).length);
       item.detail = empty && prev?.detail ? prev.detail : detail;
@@ -446,11 +494,29 @@ async function main() {
     await new Promise((r) => setTimeout(r, 400));
   }
 
+  console.log(`詳情頁：沿用上次 ${reused} 件、重抓 ${listings.length - reused} 件`);
+
   // 保護：結果看起來不對就整個停手，不寫任何檔案、不提交，網站維持前一天的樣子
   // （2026-11-06 官網改版時，沒有這道保護，242 筆缺價格的壞資料直接上線了）
   const missing = listings.filter((l) => !l.name || !l.price).length;
   const prevCount = previous.size;
-  if (listings.length < 100 || missing > listings.length * 0.1 || (prevCount > 0 && listings.length < prevCount * 0.7)) {
+  // 第二道保護（2026-12-07）：跟「後台資料庫的在售件數」比，不是跟上一次比。
+  // 因為只跟上一次比會一步一步往下掉（332→238→218 每一步都沒到 30%），今天就是這樣漏掉的。
+  // 後台每天自己同步永慶且有保護，是我們自己的資料；抓到的件數少於它的 90% 就不更新。抓不到後台數字就略過這一道。
+  let dbCount = 0;
+  try {
+    const res = await fetch('https://dlfleszjcfeickibjcee.supabase.co/rest/v1/rpc/store_onsale_count', {
+      method: 'POST',
+      headers: { apikey: 'sb_publishable_TFAFZE-d5n0ElisMATr9rw_ku8be1xT', Authorization: 'Bearer sb_publishable_TFAFZE-d5n0ElisMATr9rw_ku8be1xT', 'Content-Type': 'application/json' },
+      body: '{}'
+    });
+    if (res.ok) dbCount = Number(await res.json()) || 0;
+  } catch {
+    /* 後台連不上就略過這一道，仍有其他保護 */
+  }
+  if (dbCount > 0) console.log(`後台在售件數 ${dbCount}，這次抓到 ${listings.length} 件（${Math.round((listings.length / dbCount) * 100)}%）；少於 90% 就不更新`);
+  const tooFewVsDb = dbCount > 0 && listings.length < dbCount * 0.9 && process.env.SYNC_FORCE !== '1';
+  if (listings.length < 100 || missing > listings.length * 0.1 || (prevCount > 0 && listings.length < prevCount * 0.7) || tooFewVsDb) {
     await mkdir(DEBUG_DIR, { recursive: true });
     for (const [shopCode, html] of Object.entries(debugPages)) {
       await writeFile(path.join(DEBUG_DIR, `${shopCode}-page1.html`), html, 'utf-8');
