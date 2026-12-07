@@ -75,13 +75,14 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
     <p class="text-xs text-slate-600 mt-0.5">告訴我想看哪一間、什麼時候方便，我幫您安排。</p>
     <a href={AGENT.lineUrl} class="inline-block mt-2 bg-line text-white text-sm font-bold px-5 py-2 rounded-xl">LINE 通話／聊聊</a>
   </div>
+  <!-- 店鋪首圖（莎拉 2026-12-07 定案，GPT 畫）：標題字畫在圖裡（鶯歌・鳳鳴／好房找莎拉／住家・店面・土地・廠房 一站式服務），
+       要改字就得重畫；店名會因輪調改變，所以不畫進圖，用下面一行小字。看不見的 h1 留給搜尋引擎與語音讀。 -->
   <header class="bg-white border-b border-slate-200/80">
-    <div class="max-w-5xl mx-auto px-4 pt-6 pb-5 text-center">
-      <img src={AGENT.headshot} alt={AGENT.name} class="w-20 h-20 rounded-full object-cover object-top mx-auto shadow-md border-2 border-white" />
-      <h1 class="text-xl font-black text-slate-900 mt-3">房仲莎拉的店鋪</h1>
-      <p class="text-xs text-slate-500 mt-0.5">{AGENT.store}｜{AGENT.name}</p>
-      <p class="text-sm text-slate-600 mt-2">鶯歌・鳳鳴・八德，目前在賣的好房都在這裡</p>
+    <h1 class="sr-only">房仲莎拉的店鋪｜鶯歌・鳳鳴・八德，目前在賣的好房</h1>
+    <div class="max-w-3xl mx-auto">
+      <img src="/images/store-hero.webp" srcset="/images/store-hero-800.webp 800w, /images/store-hero.webp 1672w" sizes="(min-width: 768px) 768px, 100vw" width="1672" height="941" alt="鶯歌・鳳鳴　好房找莎拉｜住家・店面・土地・廠房　一站式服務｜蔡莎拉" fetchpriority="high" decoding="async" class="block w-full h-auto" />
     </div>
+    <p class="text-xs text-slate-500 text-center py-2.5 px-4">{AGENT.store}｜{AGENT.name}</p>
   </header>
 
   <div id="panelSale">
