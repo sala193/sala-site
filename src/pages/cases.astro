@@ -84,15 +84,6 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
     </div>
   </header>
 
-  {soldList.length > 0 && (
-    <nav class="max-w-5xl mx-auto px-4 pt-3" aria-label="店鋪分頁">
-      <div class="flex gap-1.5 p-1 rounded-2xl bg-slate-200/70 max-w-md mx-auto" role="tablist">
-        <button type="button" id="tabSale" role="tab" data-tab="sale" aria-selected="true" class="tab flex-1 h-10 rounded-xl text-sm font-bold bg-slate-900 text-white">目前在售（{cases.length}）</button>
-        <button type="button" id="tabSold" role="tab" data-tab="sold" aria-selected="false" class="tab flex-1 h-10 rounded-xl text-sm font-bold text-slate-700">最近成交（{soldList.length}）</button>
-      </div>
-    </nav>
-  )}
-
   <div id="panelSale">
   <section class="sticky top-0 z-30 bg-slate-50/95 backdrop-blur-md border-b border-slate-200/70">
     <div class="max-w-5xl mx-auto px-4 pt-3 pb-2">
@@ -101,8 +92,8 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
           {roomChips.map(([v, label]) => (
             <button type="button" data-g="rooms" data-v={v} aria-pressed="false" class={CHIP}>{label}</button>
           ))}
-          <button type="button" id="favFilter" aria-pressed="false" class={`${CHIP} ml-auto`}>♡ 我的收藏</button>
           <button type="button" id="advBtn" aria-expanded="false" class={CHIP}>進階</button>
+          <button type="button" id="favFilter" aria-pressed="false" class={CHIP}>♡ 我的收藏</button>
         </div>
         <div class="flex flex-wrap gap-2">
           {condChips.map(([g, v, label]) => (
@@ -110,6 +101,12 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
           ))}
         </div>
         <div id="advPanel" class="hidden space-y-2">
+          {soldList.length > 0 && (
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-sm font-semibold text-slate-600 shrink-0">成交紀錄</span>
+              <button type="button" id="soldBtn" class={CHIP}>最近成交（{soldList.length}）</button>
+            </div>
+          )}
           <div class="flex flex-wrap items-center gap-2">
             <span class="text-sm font-semibold text-slate-600 shrink-0">租／售</span>
             {dealChips.map(([v, label]) => (
@@ -201,7 +198,8 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
   {soldList.length > 0 && (
     <div id="panelSold" class="hidden">
       <main class="max-w-5xl mx-auto px-4 py-4">
-        <div class="text-center mb-4">
+        <button type="button" id="soldBack" class="chip h-9 px-3.5 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200">← 回到在售房子</button>
+        <div class="text-center mb-4 mt-3">
           <h2 class="text-lg font-black text-slate-900">最近成交的房子</h2>
           <p class="text-sm text-slate-600 mt-1">近 6 個月已成交的案子。想買類似的，或想知道自己的房子行情，直接 LINE 我。</p>
         </div>
@@ -573,28 +571,35 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
   </script>
 
   <script>
-    // 「目前在售｜最近成交」兩個分頁：網址 #sold 直接開最近成交，方便莎拉把連結傳給客人
-    const tabs = [...document.querySelectorAll<HTMLElement>('.tab')];
+    // 最近成交（莎拉 2026-12-07：拿掉上方「目前在售｜最近成交」分頁，最近成交收進「進階」裡）：
+    // 在「進階」按「最近成交」就換成成交畫面，上面有「← 回到在售房子」；網址 #sold 一樣能直接開，方便莎拉把連結傳給客人。
+    const soldBtn = document.getElementById('soldBtn');
+    const soldBack = document.getElementById('soldBack');
     const panelSale = document.getElementById('panelSale');
     const panelSold = document.getElementById('panelSold');
-    if (tabs.length && panelSale && panelSold) {
-      const ON = ['bg-slate-900', 'text-white'];
-      const OFF = ['text-slate-700'];
+    if (panelSale && panelSold) {
+      let saleY = 0; // 回到在售時捲回原本的位置
+      let pushed = false; // 是不是這頁自己推進去的 #sold（是的話，「回到在售」可以直接按上一頁）
       const show = (which: 'sale' | 'sold') => {
+        if (which === 'sold' && !panelSold.classList.contains('hidden')) return;
+        if (which === 'sale' && panelSale.classList.contains('hidden') === false) return;
+        if (which === 'sold') saleY = window.scrollY;
         panelSale.classList.toggle('hidden', which !== 'sale');
         panelSold.classList.toggle('hidden', which !== 'sold');
-        for (const t of tabs) {
-          const on = t.dataset.tab === which;
-          t.classList.remove(...(on ? OFF : ON));
-          t.classList.add(...(on ? ON : OFF));
-          t.setAttribute('aria-selected', String(on));
-        }
+        window.scrollTo({ top: which === 'sold' ? 0 : saleY, behavior: 'instant' }); // 整頁預設是慢慢滑，這裡要直接跳
       };
-      tabs.forEach((t) => t.addEventListener('click', () => {
-        const which = t.dataset.tab === 'sold' ? 'sold' : 'sale';
-        history.replaceState(null, '', which === 'sold' ? '#sold' : location.pathname + location.search);
-        show(which);
-      }));
+      soldBtn?.addEventListener('click', () => {
+        history.pushState(null, '', location.pathname + location.search + '#sold');
+        pushed = true;
+        show('sold');
+      });
+      soldBack?.addEventListener('click', () => {
+        if (pushed) history.back(); // 觸發下面的 hashchange 換回在售
+        else {
+          history.replaceState(null, '', location.pathname + location.search);
+          show('sale');
+        }
+      });
       window.addEventListener('hashchange', () => show(location.hash === '#sold' ? 'sold' : 'sale'));
       if (location.hash === '#sold') show('sold');
     }
