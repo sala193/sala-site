@@ -66,6 +66,8 @@ const dealChips: [string, string][] = [['', '出售'], ['rent', '出租']];
 const areaChips: [string, string][] = LIVING_AREAS.map((a) => [a.key, a.label]);
 // 屋齡（進階，可多選）
 const ageChips: [string, string][] = AGE_BUCKETS.map((b) => [b.key, b.label]);
+// 首圖左下角押的三間店名（1、2、3 號店；第 3 號店經紀業資訊還沒補，這裡只放店名）
+const STORES = ['永慶鶯歌建國捷運加盟店', '永慶鶯歌鳳鳴站前加盟店', '永慶中路向陽公園加盟店'];
 const title = `${AGENT.brand}的店鋪｜鶯歌．鳳鳴好房`;
 const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${cases.length} 間，每間都可以直接問我。`;
 ---
@@ -76,13 +78,17 @@ const desc = `${AGENT.brand}（${AGENT.store}）目前在賣的房子，共 ${ca
     <a href={AGENT.lineUrl} class="inline-block mt-2 bg-line text-white text-sm font-bold px-5 py-2 rounded-xl">LINE 通話／聊聊</a>
   </div>
   <!-- 店鋪首圖（莎拉 2026-12-07 定案，GPT 畫）：標題字畫在圖裡（鶯歌・鳳鳴／好房找莎拉／住家・店面・土地・廠房 一站式服務），
-       要改字就得重畫；店名會因輪調改變，所以不畫進圖，用下面一行小字。看不見的 h1 留給搜尋引擎與語音讀。 -->
+       要改字就得重畫。1、2、3 號店三間店名用程式押在圖左下角（她說「123店都押在照片上」），輪調店別也不用重畫。
+       看不見的 h1 留給搜尋引擎與語音讀。 -->
   <header class="bg-white border-b border-slate-200/80">
     <h1 class="sr-only">房仲莎拉的店鋪｜鶯歌・鳳鳴・八德，目前在賣的好房</h1>
-    <div class="max-w-3xl mx-auto">
+    <div class="relative max-w-3xl mx-auto">
       <img src="/images/store-hero.webp" srcset="/images/store-hero-800.webp 800w, /images/store-hero.webp 1672w" sizes="(min-width: 768px) 768px, 100vw" width="1672" height="941" alt="鶯歌・鳳鳴　好房找莎拉｜住家・店面・土地・廠房　一站式服務｜蔡莎拉" fetchpriority="high" decoding="async" class="block w-full h-auto" />
+      <ul class="absolute left-2 bottom-2 sm:left-3 sm:bottom-3 rounded-lg border border-amber-300 bg-white/90 px-2 py-1 text-[10px] sm:text-xs leading-[1.4] font-bold text-[#1f3a7a] shadow-sm" aria-label="服務門市">
+        {STORES.map((s) => <li>{s}</li>)}
+      </ul>
     </div>
-    <p class="text-xs text-slate-500 text-center py-2.5 px-4">{AGENT.store}｜{AGENT.name}</p>
+    <p class="text-xs text-slate-500 text-center py-2.5 px-4">{AGENT.brand}（{AGENT.name}）</p>
   </header>
 
   <div id="panelSale">
