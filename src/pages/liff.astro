@@ -1,0 +1,85 @@
+---
+// 官方 LINE 的店鋪入口（LIFF 的「網址」填 https://www.salahome.tw/liff）：
+// 客人從官方 LINE 選單或訊息點 https://liff.line.me/<LIFF 編號>（或後面加路徑，例如 /p/1234567），
+// LINE 先帶到這裡 → 這頁用 LINE 登入認出是誰、向後台領一組通行碼存在客人手機 → 馬上轉去店鋪（/cases 或指定那一間）。
+// 客人沒按允許、不在 LINE 裡、LINE 掛了：8 秒內一定放行進店鋪，當匿名客人，不影響看房。
+import { STORE_LIFF_ID, STORE_VISIT_URL } from '../lib/agent';
+---
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>蔡莎拉｜帶您進店鋪</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #f6f3ec; color: #1f3a7a; font-family: system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif; }
+      main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 24px; }
+      .dot { width: 34px; height: 34px; border-radius: 50%; border: 4px solid #e4dcc8; border-top-color: #b98b3e; animation: spin 0.9s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      p { margin: 0; font-size: 15px; font-weight: 700; }
+      a { color: #64748b; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="dot" aria-hidden="true"></div>
+      <p>正在帶您進入蔡莎拉的店鋪…</p>
+      <a id="skip" href="/cases">等太久？直接進入店鋪</a>
+    </main>
+    <script is:inline define:vars={{ liffId: STORE_LIFF_ID, visitUrl: STORE_VISIT_URL }}>
+      (function () {
+        var VK_KEY = 'sala:vk:v1';
+        // 目的地：LIFF 網址後面的路徑（/liff/p/1234567）優先，其次 ?to=，最後是店鋪首頁；一律只准本站的路徑，擋掉轉去別的網站
+        function pickDest() {
+          var q = new URLSearchParams(location.search);
+          var rest = location.pathname.replace(/^\/liff\/?/, '');
+          var t = rest ? '/' + rest : q.get('to') || '/cases';
+          // 把 LINE 加上的 liff.* 參數拿掉，其他參數（例如 s=配案短碼）照帶
+          var keep = [];
+          q.forEach(function (v, k) { if (k.indexOf('liff.') !== 0 && k !== 'to') keep.push(encodeURIComponent(k) + '=' + encodeURIComponent(v)); });
+          if (rest && keep.length) t += '?' + keep.join('&');
+          try {
+            var u = new URL(t, location.origin);
+            if (u.origin !== location.origin || u.pathname.indexOf('/liff') === 0) return '/cases';
+            return u.pathname + u.search + u.hash;
+          } catch (e) { return '/cases'; }
+        }
+        var target = pickDest();
+        document.getElementById('skip').setAttribute('href', target);
+        var gone = false;
+        function go() { if (gone) return; gone = true; location.replace(target); }
+        setTimeout(go, 8000);
+        if (!liffId) { go(); return; }
+
+        var s = document.createElement('script');
+        s.src = 'https://static.line-scdn.net/liff/edge/2/sdk.js';
+        s.onerror = go;
+        s.onload = function () {
+          var liff = window.liff;
+          liff.init({ liffId: liffId }).then(function () {
+            if (!liff.isLoggedIn()) {
+              // 在 LINE 裡面卻還沒登入：叫登入一次（客人看到「是否允許」畫面）；試過一次就不再繞圈
+              if (liff.isInClient() && !sessionStorage.getItem('sala:liff:tried')) {
+                sessionStorage.setItem('sala:liff:tried', '1');
+                liff.login({ redirectUri: location.href });
+                return;
+              }
+              go();
+              return;
+            }
+            var idToken = liff.getIDToken();
+            if (!idToken) { go(); return; }
+            return fetch(visitUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ idToken: idToken }) })
+              .then(function (r) { return r.ok ? r.json() : null; })
+              .then(function (j) {
+                if (j && j.vk) { try { localStorage.setItem(VK_KEY, j.vk); } catch (e) {} }
+                go();
+              });
+          }).catch(go);
+        };
+        document.head.appendChild(s);
+      })();
+    </script>
+  </body>
+</html>

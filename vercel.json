@@ -1,4 +1,10 @@
 {
+  "rewrites": [
+    {
+      "source": "/liff/:path*",
+      "destination": "/liff"
+    }
+  ],
   "redirects": [
     {
       "source": "/find",

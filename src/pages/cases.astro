@@ -299,6 +299,9 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     import type { Rental } from '../lib/rentCard';
     import { decodeView, encodeView } from '../lib/filterUrl';
     import { favSet, markViewed, toggleFav, viewedSet } from '../lib/myList';
+    import { track } from '../lib/visitor';
+    // 官方 LINE 點進來的客人（有通行碼）：記一次「進店鋪」，莎拉看得到他最近有來；匿名客人什麼都不會送
+    track('visit');
     if (new URLSearchParams(location.search).get('act') === 'book') document.getElementById('bookNote')?.classList.remove('hidden');
     const grid = document.getElementById('grid')!;
     const cards: HTMLElement[] = [...grid.querySelectorAll<HTMLElement>('.card')];
@@ -552,6 +555,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     // 愛心：點卡片上的愛心只收藏／取消收藏，不會跳進案件頁
     function toggleCardFav(id: string) {
       const on = toggleFav(id);
+      if (on) track('like', id);
       say(on ? '已加入收藏，可以從上方「我的收藏」找回來' : '已取消收藏');
       paintStates();
       if (favOnly) apply();

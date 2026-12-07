@@ -444,12 +444,15 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
 
   <!-- 底部固定大按鈕 -->
   <div class="fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-slate-200/90 py-2.5 px-4 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
-    <div class="max-w-md mx-auto flex items-center space-x-2.5" style="padding-bottom: env(safe-area-inset-bottom)">
-      <a href={`tel:${AGENT.tel}`} class="flex-1 bg-slate-900 hover:bg-slate-800 active:scale-95 text-white font-bold h-12 rounded-xl flex items-center justify-center space-x-1.5 shadow-sm transition-transform">
-        <Icon name="phone-call" class="w-4 h-4 text-amber-400" />
-        <span class="text-sm">撥打電話</span>
-      </a>
-      <a id="lineAsk" href={askHref} target="_blank" rel="noopener" class="flex-[1.3] bg-line hover:bg-lineHover active:scale-95 text-white font-bold h-12 rounded-xl flex items-center justify-center space-x-1.5 shadow-md transition-transform">
+    <div class="max-w-md mx-auto flex items-center gap-2.5" style="padding-bottom: env(safe-area-inset-bottom)">
+      {!archived && (
+        <!-- 左：不喜歡（莎拉 2026-12-07 定：底部三個＝✕｜LINE 傳給莎拉｜♥；電話鈕、預約表單拿掉） -->
+        <button id="noBtn" type="button" aria-pressed="false" aria-label="不喜歡這間" class="w-[3.75rem] shrink-0 h-12 rounded-xl border border-slate-300 bg-white text-slate-600 flex flex-col items-center justify-center leading-none active:scale-95 transition-transform">
+          <Icon name="x" class="w-5 h-5" />
+          <span class="text-[11px] mt-1 font-bold">不喜歡</span>
+        </button>
+      )}
+      <a id="lineAsk" href={askHref} target="_blank" rel="noopener" class="flex-1 bg-line hover:bg-lineHover active:scale-95 text-white font-bold h-12 rounded-xl flex items-center justify-center space-x-1.5 shadow-md transition-transform">
         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 5.96 2 10.84c0 3.12 1.83 5.86 4.64 7.37-.2.74-.74 2.68-.85 3.09-.13.5.18.49.38.36.16-.1 2.22-1.5 3.12-2.12.87.16 1.78.24 2.71.24 5.52 0 10-3.96 10-8.84S17.52 2 12 2zm-3.8 11.5H6.38a.68.68 0 01-.68-.68V8.68c0-.38.3-.68.68-.68.38 0 .68.3.68.68v3.45H8.2c.38 0 .68.3.68.68 0 .39-.3.69-.68.69zm2.44 0a.68.68 0 01-.68-.68V8.68c0-.38.3-.68.68-.68.38 0 .68.3.68.68v4.14a.68.68 0 01-.68.68zm5.18 0h-1.82a.68.68 0 01-.68-.68V8.68c0-.38.3-.68.68-.68.38 0 .68.3.68.68v3.45h1.14c.38 0 .68.3.68.68 0 .39-.3.69-.68.69zm-2.09-4.82a.68.68 0 01.68.68v2.78l-1.92-2.9a.67.67 0 00-.56-.33.68.68 0 00-.68.68v4.14a.68.68 0 001.36 0V11.4l1.92 2.9c.14.21.37.33.62.33.38 0 .68-.3.68-.68V8.68a.68.68 0 00-.68-.68z"/></svg>
         <span class="text-xs min-[360px]:text-sm whitespace-nowrap">LINE 傳給莎拉</span>
       </a>
@@ -459,47 +462,12 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
           <span class="text-sm">看類似物件</span>
         </a>
       ) : (
-      <button id="bookOpen" type="button" class="flex-1 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 active:scale-95 text-white font-bold h-12 rounded-xl flex items-center justify-center space-x-1 shadow-sm transition-transform">
-        <Icon name="calendar" class="w-4 h-4" />
-        <span class="text-sm">預約帶看</span>
+      <!-- 右：喜歡（同一間的上方小愛心、中間「收藏」大按鈕同步） -->
+      <button id="favBtn3" type="button" aria-pressed="false" aria-label="喜歡這間" class="w-[3.75rem] shrink-0 h-12 rounded-xl border border-slate-300 bg-white text-slate-600 flex flex-col items-center justify-center leading-none active:scale-95 transition-transform">
+        <Icon name="heart" class="w-5 h-5" />
+        <span id="favLabel3" class="text-[11px] mt-1 font-bold">喜歡</span>
       </button>
       )}
-    </div>
-  </div>
-
-  <!-- 預約看屋小視窗：按送出會帶著預約內容開 LINE，由客人自己按送出；網站不留存任何個資 -->
-  <div id="bookModal" class="fixed inset-0 z-[60] bg-black/60 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl relative">
-      <button id="bookClose" type="button" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 p-1" aria-label="關閉">
-        <Icon name="x" class="w-5 h-5" />
-      </button>
-      <div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center mb-4">
-        <Icon name="calendar-check-2" class="w-6 h-6" />
-      </div>
-      <h3 class="text-lg font-bold text-slate-900 mb-1">預約現場看屋</h3>
-      <p class="text-xs text-slate-500 mb-4">物件：{title}</p>
-      <form id="bookForm" class="space-y-3">
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1" for="bookName">您的姓名 / 稱呼</label>
-          <input type="text" id="bookName" required placeholder="例如：陳先生" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1" for="bookPhone">聯絡電話</label>
-          <input type="tel" id="bookPhone" required placeholder="09xx-xxx-xxx" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1" for="bookTime">方便看屋時間</label>
-          <select id="bookTime" class="w-full text-sm px-3.5 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 bg-white">
-            <option>平日白天 (09:00 - 18:00)</option>
-            <option>平日晚上 (18:00 - 21:00)</option>
-            <option>週末全天皆可</option>
-            <option>電話另外約定</option>
-          </select>
-        </div>
-        <button type="submit" class="w-full h-11 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white font-bold rounded-xl text-sm transition-all shadow-md mt-2">
-          送出預約（開啟 LINE 傳給莎拉）
-        </button>
-      </form>
     </div>
   </div>
 
@@ -526,6 +494,7 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
     import Swiper from 'swiper/bundle';
     import 'swiper/css/bundle';
     import { isFav, markViewed, setFav, toggleFav } from '../../lib/myList';
+    import { getVk, isNo, setNo, track } from '../../lib/visitor';
 
     const root = document.getElementById('pp')!;
     const title = root.dataset.title || '';
@@ -605,46 +574,71 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
     document.getElementById('shareBtn')?.addEventListener('click', share);
     document.getElementById('shareBtn2')?.addEventListener('click', share);
 
-    // 收藏與已看過（只記在這支手機的瀏覽器裡，見 src/lib/myList.ts）；上方小愛心與下方大按鈕同步
+    // 收藏與已看過（記在這支手機的瀏覽器裡，見 src/lib/myList.ts）；上方小愛心、中間大按鈕、底部「喜歡」三處同步
+    // 客人若是從官方 LINE 點進來（有通行碼，見 src/lib/visitor.ts），愛心、不喜歡、LINE 傳給莎拉、看過哪幾間也會回報給莎拉
     const houseId = root.dataset.house || '';
     const favBtn = document.getElementById('favBtn')!;
     const favBtn2 = document.getElementById('favBtn2')!;
+    const favBtn3 = document.getElementById('favBtn3'); // 底部「喜歡」；已成交的存檔頁沒有
+    const noBtn = document.getElementById('noBtn'); // 底部「不喜歡」；已成交的存檔頁沒有
     const favLabel = document.getElementById('favLabel')!;
+    const favLabel3 = document.getElementById('favLabel3');
     const paintFav = (on: boolean) => {
-      for (const b of [favBtn, favBtn2]) {
+      for (const b of [favBtn, favBtn2, favBtn3]) {
+        if (!b) continue;
         b.classList.toggle('text-rose-500', on);
         b.querySelector('svg')?.setAttribute('fill', on ? 'currentColor' : 'none');
         b.setAttribute('aria-pressed', String(on));
       }
       favBtn.classList.toggle('text-slate-600', !on);
       favBtn2.classList.toggle('text-slate-800', !on);
+      favBtn3?.classList.toggle('text-slate-600', !on);
       favBtn.title = on ? '取消收藏' : '加入收藏';
       favBtn.setAttribute('aria-label', favBtn.title);
       favLabel.textContent = on ? '已收藏' : '收藏';
+      if (favLabel3) favLabel3.textContent = on ? '已喜歡' : '喜歡';
+    };
+    // 「不喜歡」按下去變深色；跟愛心互斥（按了一個，另一個自動取消）
+    const paintNo = (on: boolean) => {
+      if (!noBtn) return;
+      for (const c of ['bg-slate-800', 'text-white', 'border-slate-800']) noBtn.classList.toggle(c, on);
+      for (const c of ['bg-white', 'text-slate-600', 'border-slate-300']) noBtn.classList.toggle(c, !on);
+      noBtn.setAttribute('aria-pressed', String(on));
+      const l = noBtn.querySelector('span');
+      if (l) l.textContent = on ? '已不喜歡' : '不喜歡';
     };
     paintFav(houseId ? isFav(houseId) : false);
-    if (houseId) markViewed(houseId); // 這間看過了：回到列表會顯示「已看過」
+    paintNo(houseId ? isNo(houseId) : false);
+    if (houseId) {
+      markViewed(houseId); // 這間看過了：回到列表會顯示「已看過」
+      track('view', houseId); // 官方 LINE 進來的客人：莎拉看得到他看了這間
+    }
     const onFavClick = () => {
       if (!houseId) return;
       const on = toggleFav(houseId);
       paintFav(on);
-      flash(on ? '已加入收藏，回到列表按「我的收藏」可以找回來' : '已取消收藏');
+      if (on) {
+        if (isNo(houseId)) { setNo(houseId, false); paintNo(false); }
+        track('like', houseId);
+      }
+      flash(on ? (getVk() ? '已加入收藏，莎拉也會看到您喜歡這間' : '已加入收藏，回到列表按「我的收藏」可以找回來') : '已取消收藏');
     };
     favBtn.addEventListener('click', onFavClick);
     favBtn2.addEventListener('click', onFavClick);
-
-    // 預約帶看：開 LINE 並帶入預約內容，客人自己按送出
-    const modal = document.getElementById('bookModal')!;
-    const setModal = (open: boolean) => { modal.classList.toggle('hidden', !open); modal.classList.toggle('flex', open); };
-    document.getElementById('bookOpen')?.addEventListener('click', () => setModal(true));
-    document.getElementById('bookClose')?.addEventListener('click', () => setModal(false));
-    document.getElementById('bookForm')?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const v = (id: string) => (document.getElementById(id) as HTMLInputElement).value;
-      const msg = `您好莎拉！我想預約看屋：\n📌 物件：${title}${caseNo ? `（案號 #${caseNo}）` : ''}\n👤 姓名：${v('bookName')}\n📞 電話：${v('bookPhone')}\n⏰ 方便時段：${v('bookTime')}\n🔗 ${location.href.split('?')[0]}`;
-      window.open(`https://line.me/R/oaMessage/${lineId}/?${encodeURIComponent(msg)}`, '_blank');
-      setModal(false);
+    favBtn3?.addEventListener('click', onFavClick);
+    noBtn?.addEventListener('click', () => {
+      if (!houseId) return;
+      const on = !isNo(houseId);
+      setNo(houseId, on);
+      paintNo(on);
+      if (on) {
+        if (isFav(houseId)) { setFav(houseId, false); paintFav(false); }
+        track('no', houseId);
+        flash(getVk() ? '已記下，這間可能不太適合您，莎拉也會知道' : '已記下，這間可能不太適合您');
+      } else flash('已取消');
     });
+    // 按「LINE 傳給莎拉」：先回報（keepalive，頁面跳去 LINE 也送得出去），再照常開 LINE
+    document.getElementById('lineAsk')?.addEventListener('click', () => { if (houseId) track('ask', houseId); });
 
     // 配案卡來的客人（連結帶莎拉的追蹤短碼）：記下點開／收藏／不喜歡／預約，莎拉在後台看得到。不留任何個資。
     (() => {
@@ -670,14 +664,15 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
       };
       if (kind === 'like') { say('已幫您收藏這間，莎拉會看到'); paintFav(true); if (houseId) setFav(houseId, true); }
       if (kind === 'no') say('已記下，這間可能不太適合您');
-      if (kind === 'book') setModal(true);
+      // 舊配案卡（已經寄出去的）上還有「預約看屋」：預約表單已拿掉，請客人直接按下方「LINE 傳給莎拉」（莎拉那邊已記下他想預約）
+      if (kind === 'book') say('想預約看屋，請按下方綠色「LINE 傳給莎拉」，莎拉會盡快回覆您');
       // 把動作參數拿掉，避免重新整理或轉傳時重複記錄
       if (act) { q.delete('act'); history.replaceState(null, '', `${location.pathname}${q.toString() ? '?' + q.toString() : ''}`); }
     })();
   </script>
   {!archived && (
     <script is:inline define:vars={{ hid: item.id }}>
-      // 後台已標「已成交」（莎拉寫了成交價＝已簽約）：不用等網站重建，頁面立刻蓋成交章、預約帶看換成看類似物件
+      // 後台已標「已成交」（莎拉寫了成交價＝已簽約）：不用等網站重建，頁面立刻蓋成交章、底部「不喜歡／喜歡」換成看類似物件
       (async () => {
         try {
           const KEY = 'sb_publishable_TFAFZE-d5n0ElisMATr9rw_ku8be1xT';
@@ -691,8 +686,9 @@ const updated = new Date().toLocaleDateString('zh-TW', { timeZone: 'Asia/Taipei'
           bar.innerHTML = '<span class="-rotate-3 border-4 border-rose-500 text-rose-500 rounded-xl px-6 py-0.5 text-4xl font-black tracking-widest">已成交</span>';
           const main = document.querySelector('main');
           if (main && main.parentNode) main.parentNode.insertBefore(bar, main);
-          const book = document.getElementById('bookOpen');
-          if (book) book.outerHTML = '<a href="/cases" class="flex-1 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold h-12 rounded-xl flex items-center justify-center text-sm">看類似物件</a>';
+          document.getElementById('noBtn')?.remove();
+          const fav3 = document.getElementById('favBtn3');
+          if (fav3) fav3.outerHTML = '<a href="/cases" class="flex-1 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold h-12 rounded-xl flex items-center justify-center text-sm">看類似物件</a>';
         } catch (e) { /* 查不到就維持原樣 */ }
       })();
     </script>

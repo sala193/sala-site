@@ -22,3 +22,10 @@ export const LIFF_ID = '2011832527-Bl1V96Jn';
 
 // 配案卡客人動作回報（Supabase Edge Function，只收有效追蹤短碼）
 export const SHARE_EVENT_URL = 'https://dlfleszjcfeickibjcee.supabase.co/functions/v1/share-event';
+
+// 店鋪來訪（2026-12-07 莎拉決定方案二）：客人從官方 LINE 點進店鋪時，用 LINE 登入（LIFF）認出是誰，
+// 記他最近有沒有來、看了哪幾間、按了愛心／不喜歡／LINE 傳給莎拉，莎拉在後台和 Discord 看得到。
+// 店鋪專用 LIFF 編號（不是祕密）：LINE 開發者網站「莎拉配案」頻道 → LIFF 分頁 → 「莎拉店鋪」。
+// 空字串＝還沒設定，/liff 頁會直接放行進店鋪（客人當匿名，其他功能照常）。
+export const STORE_LIFF_ID = '2011832527-zMNwJ1ef';
+export const STORE_VISIT_URL = 'https://dlfleszjcfeickibjcee.supabase.co/functions/v1/store-visit';
