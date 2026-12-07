@@ -80,15 +80,19 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     <p class="text-xs text-slate-600 mt-0.5">告訴我想看哪一間、什麼時候方便，我幫您安排。</p>
     <a href={AGENT.lineUrl} class="inline-block mt-2 bg-line text-white text-sm font-bold px-5 py-2 rounded-xl">LINE 通話／聊聊</a>
   </div>
-  <!-- 店鋪首圖（莎拉 2026-12-07 定案，GPT 畫）：標題字畫在圖裡（鶯歌・鳳鳴／好房找莎拉／住家・店面・土地・廠房 一站式服務），
-       要改字就得重畫。1、2、3 號店三間店名用程式押在圖左下角（她說「123店都押在照片上」），輪調店別也不用重畫。
+  <!-- 店鋪首圖（莎拉 2026-12-07 換成分享圖那張，GPT 畫，她說光線與表情最自然；同一張也是分享預覽圖 store-og.jpg）：
+       標題字畫在圖裡（鶯歌・鳳鳴／好房找莎拉／住家・店面・土地・廠房），要改字就得重畫。
+       1、2、3 號店三間店名用程式押在圖左下角（她說「123店都押在照片上」），輪調店別也不用重畫。
+       （舊首圖 store-hero.webp 已不用，檔案保留可回復。）
        看不見的 h1 留給搜尋引擎與語音讀。 -->
   <header class="bg-white border-b border-slate-200/80">
     <h1 class="sr-only">房仲莎拉的店鋪｜鶯歌・鳳鳴・八德，目前在賣的好房</h1>
     <div class="relative max-w-3xl mx-auto">
-      <img src="/images/store-hero.webp" srcset="/images/store-hero-800.webp 800w, /images/store-hero.webp 1672w" sizes="(min-width: 768px) 768px, 100vw" width="1672" height="941" alt="鶯歌・鳳鳴　好房找莎拉｜住家・店面・土地・廠房　一站式服務｜蔡莎拉" fetchpriority="high" decoding="async" class="block w-full h-auto" />
-      <ul class="absolute left-2 bottom-2 sm:left-3 sm:bottom-3 rounded-lg border border-amber-300 bg-white/90 px-2 py-1 text-[10px] sm:text-xs leading-[1.4] font-bold text-[#1f3a7a] shadow-sm" aria-label="服務門市">
-        {STORES.map((s) => <li>{s}</li>)}
+      <img src="/images/store-hero-v2.webp" srcset="/images/store-hero-v2-800.webp 800w, /images/store-hero-v2.webp 1734w" sizes="(min-width: 768px) 768px, 100vw" width="1734" height="907" alt="鶯歌・鳳鳴　好房找莎拉｜住家・店面・土地・廠房｜蔡莎拉" fetchpriority="high" decoding="async" class="block w-full h-auto" />
+      <!-- 三店名：貼在圖最底下的一條細字帶、一行排完（新首圖副標在圖的下三分之一，舊的三行標籤會蓋到副標）。
+           手機字級跟著畫面寬度走（約 2.55vw：375 寬≈9.6px、390 寬≈10px），三間店名剛好排成一行；電腦固定 12px。 -->
+      <ul class="absolute inset-x-0 bottom-0 flex flex-wrap justify-center gap-x-3 border-t border-amber-300 bg-white/90 px-2 py-1 text-[2.55vw] sm:text-xs leading-[1.4] font-bold text-[#1f3a7a]" aria-label="服務門市">
+        {STORES.map((s) => <li class="whitespace-nowrap">{s}</li>)}
       </ul>
     </div>
   </header>
