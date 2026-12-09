@@ -73,6 +73,12 @@ function featuresOf(desc) {
 }
 
 
+/** 單價：用自己的算法（資料庫 calc_unit_price，同後台單價計算機），不抄官網原文。莎拉店鋪可以帶；591 等行銷平台不帶（2026-12-09 莎拉決定） */
+function unitPriceOf(r) {
+  if (r.unit_price === null || r.unit_price === undefined) return undefined;
+  return `${Number(r.unit_price)}萬/坪`;
+}
+
 export function mapRow(r) {
   const shop = STORE_MAP[r.store] || null;
   const id = String(r.hid);
@@ -100,7 +106,7 @@ export function mapRow(r) {
     annexPing: ping2(r.attached_area) || undefined,
     landPing: ping2(r.land_area) || undefined,
     usage: r.registry_use || undefined,
-    // 單價不放進店鋪資料：單價是莎拉後台個人使用的（2026-12-09 莎拉決定），不給行銷網站看
+    unitPrice: unitPriceOf(r),
     parking: parkingOf(r),
     annexNote: r.attached_note || undefined,
     floorText: floorTextOf(r.floor_text) || undefined,
