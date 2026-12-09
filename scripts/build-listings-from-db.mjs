@@ -17,17 +17,6 @@ export const STORE_MAP = {
   中路向陽公園店: { shopCode: '033366776', storeName: '中路向陽公園加盟店' }
 };
 
-// 後台沒有縣市欄位時，用「區」推縣市（只收我們做的區域；推不出來就留空，不猜）
-const DISTRICT_CITY = {
-  鶯歌區: '新北市', 三峽區: '新北市', 樹林區: '新北市', 板橋區: '新北市', 土城區: '新北市',
-  桃園區: '桃園市', 八德區: '桃園市', 龜山區: '桃園市', 中壢區: '桃園市', 大溪區: '桃園市',
-  平鎮區: '桃園市', 楊梅區: '桃園市', 蘆竹區: '桃園市', 龍潭區: '桃園市', 大園區: '桃園市',
-  新屋區: '桃園市', 觀音區: '桃園市', 復興區: '桃園市',
-  石碇區: '新北市', 新莊區: '新北市', 中和區: '新北市', 永和區: '新北市', 淡水區: '新北市',
-  馬公市: '澎湖縣', 壽豐鄉: '花蓮縣', 金寧鄉: '金門縣',
-  斗南鎮: '雲林縣', 草屯鎮: '南投縣', 西屯區: '台中市', 湖口鄉: '新竹縣', 竹東鎮: '新竹縣', 林口區: '新北市', 大同鄉: '宜蘭縣'
-};
-
 /** 路名只留到路段，不放門牌巷弄：後台「路」欄偶爾連門牌樓層巷弄一起填（例：國中街55號6樓、中山路329巷6弄），店鋪對外不能出現。
  *  土地的「路」欄是地段名（例：尖山堆段），原樣保留；其他取到第一個「路／街／道／段」為止。 */
 function roadOnly(road, isLand) {
@@ -91,7 +80,7 @@ function unitPriceOf(r) {
 export function mapRow(r) {
   const shop = STORE_MAP[r.store] || null;
   const id = String(r.hid);
-  const city = r.city || DISTRICT_CITY[r.district] || '';
+  const city = r.city || '';
   const address = [city, r.district || '', roadOnly(r.road, typeOf(r.type_text) === '土地' || r.category === '土地')].join('') || null;
   const rawLayout = r.layout || null;
   const lm = rawLayout && rawLayout.match(/^(\d+)房(?:\(室\))?(\d+)廳(\d+)衛$/);
