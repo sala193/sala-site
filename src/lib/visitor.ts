@@ -37,8 +37,18 @@ function clearVk(): void {
   }
 }
 
+// 流量統計（Google 分析）：收藏、按「LINE 傳給莎拉」記成事件，方便看哪些房子最吸引人。
+// 沒載入 Google 分析（沒填編號、客人專屬頁、莎拉自己的裝置）時 gtag 不存在，什麼都不做；不管有沒有通行碼都會記。
+function gaEvent(act: VisitAct, house?: string): void {
+  const g = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
+  if (typeof g !== 'function' || !house) return;
+  if (act === 'like') g('event', 'add_to_wishlist', { items: [{ item_id: house }] });
+  else if (act === 'ask') g('event', 'generate_lead', { items: [{ item_id: house }] });
+}
+
 /** 回報一個動作；沒有通行碼就什麼都不做。失敗不影響看房 */
 export function track(act: VisitAct, house?: string): void {
+  gaEvent(act, house);
   const vk = getVk();
   if (!vk) return;
   void fetch(STORE_VISIT_URL, {

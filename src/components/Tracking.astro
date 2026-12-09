@@ -1,0 +1,30 @@
+---
+// 流量統計（Google 分析）：官網與店鋪頁共用，放在 <head>。
+// 沒填編號（src/lib/tracking.ts 的 GA_ID 是空字串）就什麼都不輸出。
+// 客人專屬的頁面（/share、/visit、/liff）不放這個元件；網址帶 s（配案短碼）或 t（看屋暗號）的也在瀏覽器裡擋掉。
+import { GA_ID } from '../lib/tracking';
+---
+{GA_ID && (
+  <script is:inline define:vars={{ gaId: GA_ID }}>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      // 莎拉自己的裝置：任何一頁網址後面加 ?notrack=1 開一次，這支裝置之後不被算進去（?notrack=0 取消）
+      try {
+        if (p.get('notrack') === '1') localStorage.setItem('sala:notrack', '1');
+        if (p.get('notrack') === '0') localStorage.removeItem('sala:notrack');
+        if (localStorage.getItem('sala:notrack') === '1') return;
+      } catch (e) { /* 無痕模式：照常 */ }
+      // 客人專屬網址（配案短碼 s、看屋確認暗號 t）不送給外部
+      if (p.has('s') || p.has('t')) return;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      // 不用在廣告：關掉 Google 信號與廣告個人化
+      window.gtag('config', gaId, { allow_google_signals: false, allow_ad_personalization_signals: false });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId);
+      document.head.appendChild(s);
+    })();
+  </script>
+)}

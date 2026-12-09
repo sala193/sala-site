@@ -1,6 +1,7 @@
 ---
 // 店鋪頁共用外框（/cases、/p/<id>）：Tailwind 樣式、字型、分享預覽（Open Graph）
 import '../styles/store.css';
+import Tracking from '../components/Tracking.astro';
 
 interface Props {
   title: string; description: string; path: string; noindex?: boolean;
@@ -8,8 +9,9 @@ interface Props {
   imageWidth?: number;  // 有給寬高，LINE／臉書第一次分享就能直接排好版
   imageHeight?: number;
   imageAlt?: string;
+  track?: boolean;      // false＝不載入流量統計（客人專屬頁、莎拉自用頁）
 }
-const { title, description, image, imageWidth, imageHeight, imageAlt, path, noindex } = Astro.props;
+const { title, description, image, imageWidth, imageHeight, imageAlt, path, noindex, track = true } = Astro.props;
 const url = new URL(path, Astro.site);
 // og:image 一定要完整網址（站內圖補上網域；外部圖片網址原樣）
 const imageUrl = image ? new URL(image, Astro.site).href : undefined;
@@ -37,6 +39,7 @@ const imageUrl = image ? new URL(image, Astro.site).href : undefined;
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    {track && <Tracking />}
     <slot name="head" />
   </head>
   <body class="store bg-slate-50 text-slate-800 antialiased pb-28">
