@@ -72,7 +72,6 @@ function featuresOf(desc) {
   return parts.length ? parts : null;
 }
 
-/** 單價：只用後台存的官網單價文字（官網有的案件寫「單價請洽業務」，不能自己算）。目前資料庫幾乎是空的，等每日同步補。 */
 
 export function mapRow(r) {
   const shop = STORE_MAP[r.store] || null;
