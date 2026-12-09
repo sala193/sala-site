@@ -38,11 +38,22 @@ function typeOf(t) {
   return x;
 }
 
-/** 後台車位型式「坡道/平面」→ 官網寫法「坡道平面固定車位」（官網多數是固定車位；其他寫法原樣保留） */
+/** 車位寫法（莎拉 2026-12-09 同意的規則）：
+ *  後台車位型式（坡道/平面）或車位欄（「(含車位7.814坪) 坡道平面車位」）統一成官網寫法。
+ *  ① 空白、「無」→ 沒有車位（店鋪「有車位」篩選不能把「無」當有車位）。
+ *  ② 認得出（坡道｜昇降）＋（平面｜機械）→「坡道平面固定車位」這種官網寫法。
+ *  ③ 只認得出機械／平面／獨立車庫 → 原樣的「機械車位」「平面車位」「獨立車庫」（不放車位編號等內部資訊）。
+ *  ④ 只知道有車位（例：只寫「含車位13.6坪」）、看不出型式 →「有車位」，不猜型式。 */
 function parkingOf(r) {
-  const t = r.parking_type;
-  if (t && /^[^/、]+[/、][^/、]+$/.test(t)) return t.replace(/[/、]/, '') + '固定車位';
-  return t || r.parking || undefined;
+  const t = [r.parking_type, r.parking].filter(Boolean).join(' ').trim();
+  if (!t || /^無$/.test(t)) return undefined;
+  const a = t.match(/坡道|昇降/);
+  const b = t.match(/平面|機械/);
+  if (a && b) return `${a[0]}${b[0]}固定車位`;
+  if (/獨立車庫/.test(t)) return '獨立車庫';
+  if (/機械/.test(t)) return '機械車位';
+  if (/平面/.test(t)) return '平面車位';
+  return '有車位';
 }
 
 const num = (v) => (v === null || v === undefined || v === '' ? null : Number(v));
