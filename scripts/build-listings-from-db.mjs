@@ -73,11 +73,6 @@ function featuresOf(desc) {
 }
 
 /** 單價：只用後台存的官網單價文字（官網有的案件寫「單價請洽業務」，不能自己算）。目前資料庫幾乎是空的，等每日同步補。 */
-function unitPriceOf(r) {
-  // 莎拉 2026-12-09 決定：單價用自己的算法（跟後台單價計算機同一套，資料庫函式 calc_unit_price 算好），不抄官網原文
-  if (r.unit_price === null || r.unit_price === undefined) return undefined;
-  return `${Number(r.unit_price)}萬/坪`;
-}
 
 export function mapRow(r) {
   const shop = STORE_MAP[r.store] || null;
@@ -106,7 +101,7 @@ export function mapRow(r) {
     annexPing: ping2(r.attached_area) || undefined,
     landPing: ping2(r.land_area) || undefined,
     usage: r.registry_use || undefined,
-    unitPrice: unitPriceOf(r),
+    // 單價不放進店鋪資料：單價是莎拉後台個人使用的（2026-12-09 莎拉決定），不給行銷網站看
     parking: parkingOf(r),
     annexNote: r.attached_note || undefined,
     floorText: floorTextOf(r.floor_text) || undefined,
