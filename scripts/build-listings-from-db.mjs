@@ -74,7 +74,9 @@ function featuresOf(desc) {
 
 /** 單價：只用後台存的官網單價文字（官網有的案件寫「單價請洽業務」，不能自己算）。目前資料庫幾乎是空的，等每日同步補。 */
 function unitPriceOf(r) {
-  return r.unit_price_text || undefined;
+  // 莎拉 2026-12-09 決定：單價用自己的算法（跟後台單價計算機同一套，資料庫函式 calc_unit_price 算好），不抄官網原文
+  if (r.unit_price === null || r.unit_price === undefined) return undefined;
+  return `${Number(r.unit_price)}萬/坪`;
 }
 
 export function mapRow(r) {
