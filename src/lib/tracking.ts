@@ -1,4 +1,4 @@
 // 流量統計（Google 分析）設定。
 // 莎拉 2026-12-09 決定：只用 Google 分析看「多少人來、從哪來」；不投廣告，所以不裝臉書像素、不開廣告相關功能。
 // GA_ID 填「評估 ID」（長得像 G-AB12CD34EF，不是祕密）。空字串＝完全不載入，網站行為跟沒裝一樣。
-export const GA_ID = '';
+export const GA_ID = 'G-7B5NYLB7BH';
