@@ -1,0 +1,255 @@
+/* ============================================
+   首頁專用樣式（紫＋金 Gamma 說故事風格）
+   只在首頁載入；所有選擇器都掛在 body.home-gamma 或 .gamma 底下，不影響其他頁。
+   色票：底 #03052B／重點字 #D8AFF8／按鈕金 #F2B42D／LINE #06C755／步驟橘 #DD785E
+   ============================================ */
+
+body.home-gamma {
+  background-color: #03052B;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* ---------- 全頁連貫背景：柔和多點光暈，每 1800px 重複一次，不切成黑白塊 ---------- */
+.gamma {
+  background-color: #03052B;
+  background-image:
+    radial-gradient(520px 520px at 14% 240px, rgba(72, 102, 230, 0.24), transparent 70%),
+    radial-gradient(480px 480px at 86% 520px, rgba(157, 32, 201, 0.18), transparent 70%),
+    radial-gradient(440px 440px at 20% 900px, rgba(242, 180, 45, 0.10), transparent 70%),
+    radial-gradient(500px 500px at 82% 1240px, rgba(72, 168, 226, 0.16), transparent 70%),
+    radial-gradient(460px 460px at 26% 1500px, rgba(215, 66, 94, 0.12), transparent 70%);
+  background-size: 100% 1800px;
+  background-repeat: repeat-y;
+  overflow-x: clip;
+}
+
+.g-wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.g-center { text-align: center; }
+
+/* 標題一律改回無襯線、白／薰衣草紫（蓋掉全站深色標題） */
+.gamma h1, .gamma h2, .gamma h3, .home-gamma .g-header h3 {
+  font-family: var(--font-body);
+  color: #fff;
+  letter-spacing: 0.01em;
+}
+.gamma h2 { color: #D8AFF8; font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 700; margin: 0 0 0.7em; }
+.gamma h3 { font-size: 1.05rem; font-weight: 700; margin: 0 0 0.35em; }
+.gamma p { color: rgba(255, 255, 255, 0.82); }
+.g-sub { margin: -0.2em 0 1.8em; color: rgba(255, 255, 255, 0.72) !important; }
+.g-gold { color: #F2B42D; }
+
+.g-section { padding: 56px 0; border-top: 1px solid rgba(255, 255, 255, 0.07); }
+.g-hero + .g-section { border-top: 0; }
+
+/* ---------- 按鈕 ---------- */
+.g-btn, .g-pill {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 11px 26px; border-radius: 999px;
+  font-weight: 700; font-size: 0.95rem; line-height: 1.2;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.g-btn:hover, .g-pill:hover { transform: translateY(-1px); }
+.g-btn-gold, .g-pill { background: #F2B42D; color: #000; }
+.g-btn-gold:hover, .g-pill:hover { box-shadow: 0 6px 18px rgba(242, 180, 45, 0.35); }
+.g-btn-line { background: #06C755; color: #fff; }
+.g-btn-line:hover { box-shadow: 0 6px 18px rgba(6, 199, 85, 0.35); }
+.g-btn-ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.35); }
+.g-btn-ghost:hover { background: rgba(255, 255, 255, 0.08); }
+.g-btn-big { padding: 15px 38px; font-size: 1.05rem; }
+.g-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.g-btns-center { justify-content: center; }
+
+/* ---------- 置頂導覽列 ---------- */
+.g-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(3, 5, 43, 0.82);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+.g-header-bar {
+  max-width: 1280px; margin: 0 auto; padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 18px;
+}
+.g-brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; color: #fff; }
+.g-brand-mark {
+  width: 42px; height: 42px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 0.78rem; letter-spacing: 0.02em; color: #fff;
+  background: linear-gradient(125deg, #3300D9 0%, #9D20C9 60%, #DF7A6C 100%);
+}
+.g-brand-text { font-weight: 700; font-size: 1.02rem; white-space: nowrap; }
+.g-brand-text small { font-weight: 500; font-size: 0.78rem; color: rgba(255, 255, 255, 0.65); margin-left: 4px; }
+.g-nav { display: none; align-items: center; gap: 4px; flex: 1; justify-content: center; }
+.g-nav a {
+  color: rgba(255, 255, 255, 0.86); font-size: 0.88rem; font-weight: 500;
+  padding: 7px 9px; border-radius: 8px; white-space: nowrap;
+}
+.g-nav a:hover { color: #D8AFF8; background: rgba(255, 255, 255, 0.06); }
+.g-nav a.current { color: #F2B42D; font-weight: 700; }
+.g-header-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.g-tel {
+  width: 38px; height: 38px; border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+}
+.g-tel:hover { color: #F2B42D; border-color: #F2B42D; }
+.g-tel svg { width: 18px; height: 18px; }
+.g-pill { padding: 9px 20px; font-size: 0.88rem; white-space: nowrap; }
+.g-menu-btn {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, 0.28);
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.g-menu-btn svg { width: 20px; height: 20px; }
+.g-nav-panel {
+  display: grid; grid-template-columns: 1fr 1fr;
+  max-height: 0; overflow: hidden;
+  background: rgba(3, 5, 43, 0.97);
+  transition: max-height 0.28s ease;
+}
+.g-nav-panel.open { max-height: 520px; border-top: 1px solid rgba(255, 255, 255, 0.09); padding: 8px 12px; }
+.g-nav-panel a { color: rgba(255, 255, 255, 0.9); padding: 12px; border-radius: 8px; font-size: 0.95rem; }
+.g-nav-panel a.current { color: #F2B42D; font-weight: 700; }
+
+@media (min-width: 1120px) {
+  .g-nav { display: flex; }
+  .g-menu-btn, .g-nav-panel { display: none; }
+}
+@media (max-width: 480px) {
+  .g-brand-text small { display: none; }
+  .g-header-bar { padding: 10px 16px; gap: 10px; }
+  .g-pill { padding: 9px 14px; }
+  .g-nav-panel { grid-template-columns: 1fr; }
+}
+
+/* ---------- 第 1 屏 ---------- */
+.g-hero { padding: 64px 0 48px; text-align: center; }
+.g-eyebrow { color: #D8AFF8 !important; font-weight: 500; letter-spacing: 0.12em; font-size: 0.92rem; margin: 0 0 14px; }
+.gamma h1 { font-size: clamp(2rem, 5.2vw, 3.6rem); font-weight: 700; line-height: 1.25; margin: 0 0 0.5em; }
+.gamma h1 em { font-style: normal; color: #D8AFF8; }
+.g-x { opacity: 0.55; font-weight: 400; }
+.g-lead { max-width: 640px; margin: 0 auto 1.6em; font-size: 1.02rem; }
+.g-hero .g-btns { justify-content: center; margin-bottom: 40px; }
+
+/* 圓角圖片 */
+.g-photo { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.18); box-shadow: 0 18px 48px rgba(0, 0, 0, 0.4); }
+.g-photo img { display: block; width: 100%; height: auto; }
+.g-photo-wide { max-width: 940px; margin: 0 auto; aspect-ratio: 16 / 9; }
+.g-photo-wide img { height: 100%; object-fit: cover; object-position: center top; }
+
+/* ---------- 左右分欄 ---------- */
+.g-split { display: grid; gap: 44px; align-items: center; }
+.g-split-7-5 { grid-template-columns: 7fr 5fr; }
+.g-split-5-7 { grid-template-columns: 5fr 7fr; }
+.g-split .g-photo { max-width: 460px; width: 100%; justify-self: center; }
+.g-photo-portrait img { object-position: center top; }
+
+/* ---------- 第 2 屏：1-2-3 ---------- */
+.g-reasons { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.g-reasons li { display: flex; gap: 16px; align-items: flex-start; }
+.g-badge { width: 46px; height: 64px; flex-shrink: 0; }
+.g-reasons p { margin: 0; font-size: 0.93rem; }
+
+/* ---------- 第 3 屏：三步 ---------- */
+.g-arrows { display: flex; margin-bottom: 18px; }
+.g-arrow { width: 35.9%; height: 76px; flex-shrink: 0; overflow: visible; }
+.g-arrow + .g-arrow { margin-left: -3.85%; }
+.g-step-texts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.g-step h3 { color: #DD785E !important; }
+.g-step p { margin: 0; font-size: 0.92rem; }
+.g-step-badge { display: none; }
+.g-callout {
+  margin-top: 30px; display: flex; align-items: center; gap: 14px;
+  padding: 18px 22px; border-radius: 16px;
+  background: rgba(2, 35, 73, 0.78); border: 1px solid rgba(72, 168, 226, 0.3);
+}
+.g-callout p { margin: 0; }
+.g-callout strong { color: #fff; }
+.g-dot { width: 10px; height: 10px; border-radius: 50%; background: #F2B42D; flex-shrink: 0; }
+
+/* ---------- 第 4 屏：左右交錯時間軸 ---------- */
+.g-timeline { list-style: none; margin: 0; padding: 0; position: relative; display: grid; gap: 26px; }
+.g-timeline::before {
+  content: ''; position: absolute; left: 50%; top: 4px; bottom: 4px; width: 1px;
+  background: rgba(255, 255, 255, 0.25); transform: translateX(-50%);
+}
+.g-timeline li { position: relative; display: grid; grid-template-columns: 1fr 1fr; }
+.g-timeline li a {
+  display: block; padding: 6px 40px; transition: transform 0.15s ease;
+}
+.g-timeline li a:hover { transform: translateY(-2px); }
+.g-timeline li a:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
+.g-timeline h3 { color: var(--c) !important; font-size: 1.12rem; }
+.g-timeline p { margin: 0; font-size: 0.9rem; }
+.g-timeline li.left a { grid-column: 1; text-align: right; }
+.g-timeline li.right a { grid-column: 2; text-align: left; }
+.g-node {
+  position: absolute; left: 50%; top: 14px; width: 15px; height: 15px; border-radius: 50%;
+  background: var(--c); transform: translateX(-50%);
+  box-shadow: 0 0 0 4px rgba(3, 5, 43, 0.9), 0 0 14px var(--c);
+}
+
+/* ---------- 第 5 屏 ---------- */
+.g-quote { font-style: italic; font-weight: 500; color: #F2B42D !important; font-size: 1.1rem; margin: 0 0 1em; }
+.g-list { margin: 0 0 1.6em; padding-left: 1.2em; display: grid; gap: 8px; color: rgba(255, 255, 255, 0.85); font-size: 0.95rem; }
+.g-list li::marker { color: #F2B42D; }
+
+/* ---------- 玻璃卡片 ---------- */
+.g-cards { display: grid; gap: 18px; }
+.g-cards-3 { grid-template-columns: repeat(3, 1fr); }
+.g-cards-2 { grid-template-columns: repeat(2, 1fr); }
+.g-card {
+  background: rgba(6, 10, 48, 0.72);
+  border: 1px solid rgba(230, 230, 230, 0.22);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  padding: 22px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.g-card h3 { color: #D8AFF8 !important; font-size: 1.08rem; }
+.g-card p { margin: 0 0 auto; font-size: 0.9rem; }
+.g-card-sm h3 { color: #fff !important; font-size: 1rem; }
+.g-more { color: #F2B42D; font-weight: 700; font-size: 0.9rem; margin-top: 10px; }
+.g-more:hover { text-decoration: underline; text-underline-offset: 4px; }
+.g-link-list { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 4px; flex: 1; align-content: start; }
+.g-link-list a { display: grid; gap: 1px; padding: 9px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.09); }
+.g-link-list a:hover b { color: #D8AFF8; }
+.g-link-list b { color: #fff; font-size: 0.95rem; font-weight: 700; line-height: 1.45; }
+.g-link-list span { color: rgba(255, 255, 255, 0.6); font-size: 0.8rem; }
+
+/* ---------- 第 8 屏 ---------- */
+.g-final { padding: 72px 0 80px; }
+.g-final .g-lead { margin-bottom: 1.8em; }
+
+/* ---------- 頁尾（首頁深色版；內容與字號不動） ---------- */
+body.home-gamma .site-footer { background: rgba(2, 3, 28, 0.96); border-top: 1px solid rgba(255, 255, 255, 0.09); }
+body.home-gamma .site-footer h4 { font-family: var(--font-body); color: #D8AFF8; }
+body.home-gamma .footer-grid a:hover { color: #F2B42D; }
+.foot-phone { width: 15px; height: 15px; vertical-align: -2px; margin-right: 4px; }
+
+/* ---------- 手機／平板 ---------- */
+@media (max-width: 860px) {
+  .g-section { padding: 40px 0; }
+  .g-hero { padding: 40px 0 32px; }
+  .g-split, .g-split-7-5, .g-split-5-7 { grid-template-columns: 1fr; gap: 28px; }
+  .g-split .g-photo { max-width: 420px; }
+  .g-cards-3, .g-cards-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  /* 第 3 屏手機版：左邊往下指的彩色小箭頭＋右邊文字（不把橫向大箭頭疊成直的） */
+  .g-arrows { display: none; }
+  .g-step-texts { grid-template-columns: 1fr; gap: 18px; }
+  .g-step { display: flex; gap: 14px; align-items: flex-start; }
+  .g-step-badge { display: block; width: 44px; height: 62px; flex-shrink: 0; }
+
+  /* 第 4 屏手機版：改左側直線時間軸 */
+  .g-timeline { gap: 22px; padding-left: 8px; }
+  .g-timeline::before { left: 14px; transform: none; }
+  .g-timeline li { display: block; padding-left: 40px; }
+  .g-timeline li a, .g-timeline li.left a, .g-timeline li.right a { padding: 2px 0; text-align: left; }
+  .g-node { left: 14px; top: 8px; }
+  .g-callout { align-items: flex-start; }
+  .g-dot { margin-top: 8px; }
+}

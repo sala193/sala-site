@@ -1,163 +1,248 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import CommunityCard from '../components/CommunityCard.astro';
 import { getCollection } from 'astro:content';
+import '../styles/home-gamma.css';
 
-const communities = (await getCollection('communities')).slice(0, 3);
+// 熱門社區、文章：只放網站上真的有的內容（不捏造）
+const communities = await getCollection('communities');
 const articles = (await getCollection('articles'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 3);
+
+const LINE_URL = 'https://line.me/ti/p/@saLa193';
+const TOOLS_URL = 'https://tools.salahome.tw';
+
+// 第 2 屏：三個找蔡莎拉的理由
+const reasons = [
+  { n: '1', color: '#F2B42D', title: '近 20 年在地深耕', text: '2005 年入行，鶯歌在地長大，現在也在這裡服務。熟悉的不只是行情，更是這片土地跟這裡的人。' },
+  { n: '2', color: '#D7425E', title: '住家、店面、廠房、土地一站式', text: '永慶誠輝三店聯賣體系。住家之外，也擅長廠房、工業地與農地等工商地產。' },
+  { n: '3', color: '#DD785E', title: '社區資料庫與免費計算機', text: '社區介紹、房貸、單坪價格、房地合一稅試算都放在網站上，簽約前先自己算一遍。' },
+];
+
+// 第 3 屏：買賣三步
+const steps = [
+  { title: 'STEP 1：先看懂行情與條件', text: '對照實價登錄、社區資料庫與使用分區，先確認價格合不合理、貸款與稅費怎麼算。', icon: 'search' },
+  { title: 'STEP 2：實地帶看抓細節', text: '現場看採光、屋況、車位動線，或廠房的路寬與電力。優點與抗性一起說清楚。', icon: 'home' },
+  { title: 'STEP 3：稅務貸款安心交屋', text: '代書、銀行鑑價、房地合一稅與議價，一步一步陪你確認。', icon: 'shield' },
+];
+
+// 第 4 屏：官網 6 大入口（可點擊）
+const entries = [
+  { color: '#F2B42D', title: '銷售中物件', text: '看目前銷售中的住家、店面、土地與廠房。', href: '/cases' },
+  { color: '#D7425E', title: '社區資料庫', text: '物件會下架，但社區介紹會留下來。每個社區都是蔡莎拉實際帶看過的第一手觀察。', href: '/communities' },
+  { color: '#DD785E', title: '廠房．土地', text: '工業地、廠房、農地、倉庫、商用不動產，一站式處理。', href: '/industrial' },
+  { color: '#48A8E2', title: '免費計算機', text: '房屋貸款、單坪價格、房地合一稅、鳳鳴重劃區生活地圖。免費、免註冊、不留個資。', href: TOOLS_URL, external: true },
+  { color: '#59ABA9', title: '莎拉說房市文章', text: '買房、賣房常碰到的問題，整理成可以直接讀的文章。', href: '/articles' },
+  { color: '#F2B42D', title: 'LINE 諮詢', text: '買方找房、屋主想知道行情，都可以直接用 LINE 聊。', href: LINE_URL, external: true },
+];
+
+// 第 7 屏：買賣方最常問的事（回答只指向網站上真的有的工具與服務，不放沒查證的數字）
+const faqs = [
+  { q: '我的房子現在大概值多少？', a: '行情要看同社區、同條件的成交與目前開價。把地址或社區名用 LINE 傳來，蔡莎拉再依資料回覆。', href: LINE_URL, label: 'LINE 問行情', external: true },
+  { q: '賣房子要繳多少稅？', a: '房地合一稅跟持有多久有關。先用免費計算機試算一次，再來談怎麼賣。', href: `${TOOLS_URL}/#capgain`, label: '房地合一稅試算', external: true },
+  { q: '這塊地、這間廠房能不能蓋、能做什麼？', a: '要先看使用分區與地目。把地號或地址傳來，先查清楚條件再談價格。', href: '/industrial', label: '土地．廠房' },
+  { q: '首購、換屋要怎麼貸、每月繳多少？', a: '先用房屋貸款計算機看 20、30、40 年的月繳，實際條件再向銀行確認。', href: `${TOOLS_URL}/#loan`, label: '房屋貸款試算', external: true },
+];
 ---
-<BaseLayout title="鶯歌．鳳鳴不動產 × 土地廠房顧問" image="/images/store-og.jpg" imageWidth={1200} imageHeight={630} imageAlt="鶯歌・鳳鳴 好房找莎拉｜住家・店面・土地・廠房｜蔡莎拉">
-  <section class="hero">
-    <div class="container">
-      <div>
-        <p class="hero-eyebrow">桃園・新北 在地不動產顧問</p>
-        <h1>鶯歌・鳳鳴買屋賣屋<br />找蔡莎拉</h1>
-        <p class="lead">
-          住家、店面、農地、廠房、工業地，2005年入行至今近20年，
-          把客戶當朋友、用心服務每一筆交易。鶯歌在地長大，現在也在這裡服務——
-          熟悉的不只是行情，更是這片土地跟這裡的人。
+<BaseLayout variant="home" title="鶯歌．鳳鳴不動產 × 土地廠房顧問" image="/images/store-og.jpg" imageWidth={1200} imageHeight={630} imageAlt="鶯歌・鳳鳴 好房找莎拉｜住家・店面・土地・廠房｜蔡莎拉">
+  <div class="gamma">
+
+    <!-- 第 1 屏 -->
+    <section class="g-hero">
+      <div class="g-wrap">
+        <p class="g-eyebrow">鶯歌．鳳鳴買屋賣屋找蔡莎拉</p>
+        <h1>住家社區 <span class="g-x">×</span> <em>廠房土地</em> <span class="g-x">×</span> 蔡莎拉</h1>
+        <p class="g-lead">
+          住家、店面、農地、廠房、工業地，2005 年入行至今近 20 年。
+          鶯歌在地長大，現在也在這裡服務，把客戶當朋友，用心服務每一筆交易。
         </p>
-        <div class="hero-cta">
-          <a class="btn btn-line" href="https://line.me/ti/p/@saLa193" target="_blank" rel="noopener">LINE 免費諮詢</a>
-          <a class="btn btn-gold" href="/cases">銷售中物件</a>
+        <div class="g-btns">
+          <a class="g-btn g-btn-gold" href="/cases">銷售中物件</a>
+          <a class="g-btn g-btn-line" href={LINE_URL} target="_blank" rel="noopener">LINE 免費諮詢</a>
+          <a class="g-btn g-btn-ghost" href={TOOLS_URL} target="_blank" rel="noopener">免費試算工具</a>
         </div>
-        <div class="hero-stats">
-          <div class="hero-stat"><b>近20年</b><span>成交經驗豐富．服務好．效率佳</span></div>
-          <div class="hero-stat"><b>5大商圈</b><span>鶯歌．鳳鳴．桃園後站．八德．龜山</span></div>
-          <div class="hero-stat"><b>住家～店面～農地</b><span>一站式服務</span></div>
+        <figure class="g-photo g-photo-wide">
+          <img src="/images/home/hero.webp" width="1344" height="756" alt="蔡莎拉首頁形象照" fetchpriority="high" decoding="async" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- 第 2 屏 -->
+    <section class="g-section">
+      <div class="g-wrap g-split g-split-7-5">
+        <div>
+          <h2>為什麼鶯歌．鳳鳴買賣要找蔡莎拉？</h2>
+          <ol class="g-reasons">
+            {reasons.map((r) => (
+              <li>
+                <svg class="g-badge" viewBox="0 0 64 88" aria-hidden="true">
+                  <polygon points="4,4 32,14 60,4 60,68 32,82 4,68" fill="rgba(4,7,42,0.6)" stroke={r.color} stroke-width="2.4" />
+                  <text x="32" y="52" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">{r.n}</text>
+                </svg>
+                <div>
+                  <h3 style={`color:${r.color}`}>{r.title}</h3>
+                  <p>{r.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
+        <figure class="g-photo">
+          <img src="/images/home/fengming-street.webp" width="832" height="1248" alt="鳳鳴重劃區街景" loading="lazy" decoding="async" />
+        </figure>
       </div>
-      <div class="hero-photo">
-        <img src="/images/sala-headshot.png" alt="蔡莎拉" />
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <div class="trust-bar">
-    <div class="container">
-      <span><strong>2005年</strong> 正式入行不動產</span>
-      <span><strong>永慶不動產</strong> 鶯歌建國捷運．鳳鳴站前 加盟店</span>
-      <span><strong>鶯歌在地成長</strong> 美基幼稚園．鶯歌國小．鶯歌國中</span>
-    </div>
-  </div>
+    <!-- 第 3 屏 -->
+    <section class="g-section">
+      <div class="g-wrap">
+        <h2>買賣房子的三步節奏</h2>
+        <p class="g-sub">把產權、行情、貸款拆成清楚三步，照著走就好。</p>
 
-  <section class="section section-alt">
-    <div class="container">
-      <div class="section-head">
-        <h2>蔡莎拉的工具箱</h2>
-        <a class="more" href="https://tools.salahome.tw" target="_blank" rel="noopener">看全部工具 →</a>
-      </div>
-      <p class="section-lead">
-        買房、賣房前，先自己算一遍。免費、免註冊、不留個資，點一張就能用。
-      </p>
-      <div class="tools-grid">
-        <a class="tool-tile" href="https://tools.salahome.tw/#loan" target="_blank" rel="noopener">
-          <span class="tool-tile-icon" aria-hidden="true">🏦</span>
-          <h3>房屋貸款</h3>
-          <p>貸多少、每月繳多少？20、30、40 年一次看。</p>
-          <span class="card-link">開始試算 →</span>
-        </a>
-        <a class="tool-tile" href="https://tools.salahome.tw/#unit-price" target="_blank" rel="noopener">
-          <span class="tool-tile-icon" aria-hidden="true">📐</span>
-          <h3>單坪價格計算機</h3>
-          <p>總價換算每坪單價，含車位、扣車位差多少。</p>
-          <span class="card-link">開始試算 →</span>
-        </a>
-        <a class="tool-tile" href="https://tools.salahome.tw/#capgain" target="_blank" rel="noopener">
-          <span class="tool-tile-icon" aria-hidden="true">🧾</span>
-          <h3>房地合一稅試算</h3>
-          <p>這間房賣掉要繳多少稅？持有多久稅率會降？</p>
-          <span class="card-link">開始試算 →</span>
-        </a>
-        <a class="tool-tile" href="https://tools.salahome.tw/#fengming-map" target="_blank" rel="noopener">
-          <span class="tool-tile-icon" aria-hidden="true">🗺️</span>
-          <h3>鳳鳴重劃區生活地圖</h3>
-          <p>社區、學校、交通、賣場，離你想看的位置多遠。</p>
-          <span class="card-link">打開地圖 →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2>熱門社區</h2>
-        <a class="more" href="/communities">看全部社區資料庫 →</a>
-      </div>
-      <p class="section-lead">
-        物件會下架，但社區介紹會留下來。每個社區都是蔡莎拉實際帶看過的第一手觀察。
-      </p>
-      <div class="grid">
-        {communities.map((c) => (
-          <CommunityCard
-            slug={c.slug}
-            community_name={c.data.community_name}
-            region={c.data.region}
-            cover_image={c.data.cover_image}
-          />
-        ))}
-        {communities.length === 0 && (
-          <p style="color: var(--text-soft);">社區內容準備中，敬請期待。</p>
-        )}
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-alt">
-    <div class="container">
-      <div class="section-head"><h2>蔡莎拉的三條服務主線</h2></div>
-      <div class="grid">
-        <div class="pillar">
-          <h3>🏠 鶯歌．鳳鳴在地</h3>
-          <p>社區、房價、生活圈、買賣攻略。在地成長，熟悉這裡的每一條巷弄。</p>
+        <!-- 電腦版：三支橫向箭頭 -->
+        <div class="g-arrows" aria-hidden="true">
+          {steps.map((s, i) => (
+            <svg class={`g-arrow ${i === 0 ? 'first' : ''}`} viewBox="0 0 280 84" preserveAspectRatio="none">
+              <polygon
+                points={i === 0 ? '4,4 252,4 274,42 252,80 4,80' : '4,4 252,4 274,42 252,80 4,80 26,42'}
+                fill="rgba(4,7,42,0.62)" stroke="rgba(216,175,248,0.7)" stroke-width="1.8" vector-effect="non-scaling-stroke" />
+              <text x={i === 0 ? 132 : 146} y="52" text-anchor="middle" fill="#D8AFF8" font-size="30" font-weight="700">{i + 1}</text>
+            </svg>
+          ))}
         </div>
-        <div class="pillar">
-          <h3>🏭 土地．廠房</h3>
-          <p>工業地、廠房、農地、倉庫、商用不動產。多年實務資源，一站式處理。</p>
-        </div>
-        <div class="pillar">
-          <h3>👩‍💼 關於蔡莎拉</h3>
-          <p>近20年經歷、服務理念、實務案例。好壞都說清楚，不只是把房子賣掉而已。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2>莎拉說房市</h2>
-        <a class="more" href="/articles">看全部文章 →</a>
-      </div>
-      <div class="grid">
-        {articles.map((a) => (
-          <a class="card" href={`/articles/${a.slug}`}>
-            <div class="card-body">
-              <p class="card-region">{a.data.category}{a.data.region ? `．${a.data.region}` : ''}</p>
-              <h3>{a.data.title}</h3>
-              <p>{a.data.description}</p>
-              <span class="card-link">閱讀全文 →</span>
+        <div class="g-step-texts">
+          {steps.map((s, i) => (
+            <div class="g-step">
+              <svg class="g-step-badge" viewBox="0 0 64 88" aria-hidden="true">
+                <polygon points="4,4 32,14 60,4 60,68 32,82 4,68" fill="rgba(4,7,42,0.6)" stroke={['#F2B42D', '#D7425E', '#DD785E'][i]} stroke-width="2.4" />
+                {s.icon === 'search' && <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="30" cy="38" r="9" /><path d="M37 45l8 8" /></g>}
+                {s.icon === 'home' && <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 40L32 26l16 14" /><path d="M20 37v18h24V37" /><path d="M28 55V45h8v10" /></g>}
+                {s.icon === 'shield' && <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 24l13 6v10c0 9-6 15-13 18-7-3-13-9-13-18V30z" /><path d="M26 41l5 5 8-9" /></g>}
+              </svg>
+              <div>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+              </div>
             </div>
-          </a>
-        ))}
-        {articles.length === 0 && (
-          <p style="color: var(--text-soft);">文章準備中，敬請期待。</p>
-        )}
-      </div>
-    </div>
-  </section>
+          ))}
+        </div>
 
-  <section class="cta-band">
-    <div class="container">
-      <h2>先誠實，再成交</h2>
-      <p>不知道房子現在值多少？想找適合的土地或廠房？歡迎直接跟蔡莎拉聊聊。</p>
-      <div class="hero-cta" style="justify-content:center;">
-        <a class="btn btn-line" href="https://line.me/ti/p/@saLa193" target="_blank" rel="noopener">LINE 免費諮詢</a>
-        <a class="btn btn-outline" style="border-color:#fff; color:#fff;" href="/contact">我要賣屋</a>
+        <div class="g-callout">
+          <span class="g-dot" aria-hidden="true"></span>
+          <p><strong>先誠實，再成交。</strong>買賣房子動輒上千萬，把客戶當朋友、好壞都說清楚，是蔡莎拉做這行一直守的原則。</p>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- 第 4 屏：6 節點時間軸 -->
+    <section class="g-section">
+      <div class="g-wrap">
+        <h2 class="g-center">在蔡莎拉官網，可以直接用這 6 樣</h2>
+        <p class="g-sub g-center">找房、查社區、算稅金、讀文章，點下面任何一項就能進去。</p>
+        <ol class="g-timeline">
+          {entries.map((e, i) => (
+            <li class={i % 2 === 0 ? 'left' : 'right'} style={`--c:${e.color}`}>
+              <a href={e.href} {...(e.external ? { target: '_blank', rel: 'noopener' } : {})}>
+                <h3>{e.title}</h3>
+                <p>{e.text}</p>
+              </a>
+              <span class="g-node" aria-hidden="true"></span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- 第 5 屏 -->
+    <section class="g-section">
+      <div class="g-wrap g-split g-split-5-7">
+        <figure class="g-photo g-photo-portrait">
+          <img src="/images/home/advisor.webp" width="864" height="1152" alt="蔡莎拉" loading="lazy" decoding="async" />
+        </figure>
+        <div>
+          <h2>在地實戰顧問：<span class="g-gold">蔡莎拉</span></h2>
+          <p class="g-quote">把客戶當朋友，先誠實，再成交。</p>
+          <ul class="g-list">
+            <li>2005 年入行，近 20 年不動產資歷，鶯歌在地長大。</li>
+            <li>永慶誠輝三店聯賣體系：鶯歌建國捷運、鳳鳴站前、中路向陽公園。</li>
+            <li>主要服務區域：鶯歌、鳳鳴、福德捷運站、八德、龜山、桃園後站、中路特區、小檜溪特區。</li>
+            <li>住家、店面、土地、廠房一站式，尤其擅長工商地產（廠房、土地）。</li>
+          </ul>
+          <a class="g-btn g-btn-gold" href="/about">關於蔡莎拉</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第 6 屏：熱門社區與莎拉說房市 -->
+    <section class="g-section">
+      <div class="g-wrap">
+        <h2>熱門社區與莎拉說房市</h2>
+        <div class="g-cards g-cards-3">
+          <div class="g-card">
+            <h3>熱門社區</h3>
+            <ul class="g-link-list">
+              {communities.map((c) => (
+                <li><a href={`/communities/${c.slug}`}><b>{c.data.community_name}</b><span>{c.data.region}</span></a></li>
+              ))}
+            </ul>
+            <a class="g-more" href="/communities">看全部社區資料庫 →</a>
+          </div>
+          <div class="g-card">
+            <h3>莎拉說房市</h3>
+            <ul class="g-link-list">
+              {articles.map((a) => (
+                <li><a href={`/articles/${a.slug}`}><b>{a.data.title}</b><span>{a.data.category}{a.data.region ? `．${a.data.region}` : ''}</span></a></li>
+              ))}
+            </ul>
+            <a class="g-more" href="/articles">看全部文章 →</a>
+          </div>
+          <div class="g-card">
+            <h3>免費試算工具</h3>
+            <ul class="g-link-list">
+              <li><a href={`${TOOLS_URL}/#loan`} target="_blank" rel="noopener"><b>房屋貸款</b><span>20、30、40 年月繳一次看</span></a></li>
+              <li><a href={`${TOOLS_URL}/#unit-price`} target="_blank" rel="noopener"><b>單坪價格計算機</b><span>總價換算每坪單價</span></a></li>
+              <li><a href={`${TOOLS_URL}/#capgain`} target="_blank" rel="noopener"><b>房地合一稅試算</b><span>持有多久稅率會降</span></a></li>
+              <li><a href={`${TOOLS_URL}/#fengming-map`} target="_blank" rel="noopener"><b>鳳鳴重劃區生活地圖</b><span>社區、學校、交通、賣場</span></a></li>
+            </ul>
+            <a class="g-more" href={TOOLS_URL} target="_blank" rel="noopener">看全部工具 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第 7 屏：買賣方最常問的事 -->
+    <section class="g-section">
+      <div class="g-wrap g-split g-split-5-7">
+        <figure class="g-photo g-photo-portrait">
+          <img src="/images/home/viewing.webp" width="864" height="1152" alt="蔡莎拉與客戶現場商談" loading="lazy" decoding="async" />
+        </figure>
+        <div>
+          <h2>買賣方最常問的事</h2>
+          <div class="g-cards g-cards-2">
+            {faqs.map((f) => (
+              <div class="g-card g-card-sm">
+                <h3>{f.q}</h3>
+                <p>{f.a}</p>
+                <a class="g-more" href={f.href} {...(f.external ? { target: '_blank', rel: 'noopener' } : {})}>{f.label} →</a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第 8 屏：收尾 -->
+    <section class="g-section g-final">
+      <div class="g-wrap g-center">
+        <h2>先誠實，再成交</h2>
+        <p class="g-lead">不知道房子現在值多少？想找適合的土地或廠房？歡迎直接跟蔡莎拉聊聊。</p>
+        <div class="g-btns g-btns-center">
+          <a class="g-btn g-btn-line g-btn-big" href={LINE_URL} target="_blank" rel="noopener">LINE 免費諮詢</a>
+          <a class="g-btn g-btn-gold g-btn-big" href="/contact">我要賣屋</a>
+          <a class="g-btn g-btn-ghost g-btn-big" href="/cases">銷售中物件</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
 </BaseLayout>
