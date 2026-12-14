@@ -106,6 +106,11 @@ export function mapRow(r) {
   const land = num(r.land_area);
   const price = num(r.list_price);
   const orig = num(r.original_price);
+  // 2026-12-14 切換：店鋪「✨新上架」改成看資料庫第一次匯入日（14 天內）；官網舊卡片的「新上」標記切換後不再有
+  const createdAt = r.created_at ? Date.parse(r.created_at) : NaN;
+  const isNew = Number.isFinite(createdAt) && Date.now() - createdAt < 14 * 86400000;
+  const discountPercent =
+    orig && price && orig > price ? Math.round(((orig - price) / orig) * 1000) / 10 : null;
   const detail = {
     title: r.name || undefined,
     features: featuresOf(r.description) || undefined,
@@ -141,8 +146,8 @@ export function mapRow(r) {
     landPing: land && land > 0 ? round(land, 2) : null,
     price,
     originalPrice: orig,
-    discountPercent: null,
-    isNew: false,
+    discountPercent,
+    isNew,
     isHot: !!r.flag_hot,
     url: `https://buy.yungching.com.tw/house/${id}`,
     detailAt: r.official_detail_at ? String(r.official_detail_at).slice(0, 10) : null,

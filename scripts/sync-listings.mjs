@@ -45,7 +45,10 @@ const STORES = [
   { shopCode: '033366776', storeName: '中路向陽公園加盟店' }
 ];
 
-const OUTPUT_PATH = path.join(__dirname, '..', 'src', 'data', 'listings.json');
+// 2026-12-14 資料自主切換：可用 SYNC_OUTPUT 指定輸出檔（對照期寫到 .sync-debug，不進店鋪）
+const OUTPUT_PATH = process.env.SYNC_OUTPUT
+  ? path.resolve(process.env.SYNC_OUTPUT)
+  : path.join(__dirname, '..', 'src', 'data', 'listings.json');
 const DEBUG_DIR = path.join(__dirname, '..', '.sync-debug');
 
 async function fetchPage(shopCode, pageNum) {
@@ -542,7 +545,8 @@ async function main() {
     } catch {
       /* 還沒有存檔檔也沒關係 */
     }
-    if (listings.length > 0) {
+    // 2026-12-14 切換後：官網抓取只做對照，不再動 archive.json（改由資料庫版接手）
+    if (listings.length > 0 && process.env.SYNC_NO_ARCHIVE !== '1') {
       const nowIds = new Set(listings.map((x) => x.id));
       const today = new Date().toISOString().slice(0, 10);
       for (const [id, item] of previous) {
