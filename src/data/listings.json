@@ -9414,7 +9414,7 @@
     "age": 29.9,
     "rooms": "1房1廳1衛",
     "buildingPing": 23.44,
-    "landPing": 1.65,
+    "landPing": 1.75,
     "price": 798,
     "originalPrice": null,
     "discountPercent": null,
@@ -9435,7 +9435,7 @@
       "mainPing": "13.62坪",
       "sharedPing": "8.60坪",
       "annexPing": "1.23坪",
-      "landPing": "1.65坪",
+      "landPing": "1.75坪",
       "usage": "住家用",
       "unitPrice": "26.37萬/坪",
       "parking": "機械車位",
@@ -9609,7 +9609,7 @@
     "age": 55.9,
     "rooms": "5房2廳3衛",
     "buildingPing": 27.38,
-    "landPing": 19.54,
+    "landPing": 21.69,
     "price": 1550,
     "originalPrice": null,
     "discountPercent": null,
@@ -9627,7 +9627,7 @@
       "layout": "5房(室)2廳3衛",
       "buildingPing": "27.38坪",
       "mainPing": "27.38坪",
-      "landPing": "19.54坪",
+      "landPing": "21.69坪",
       "usage": "住家用",
       "unitPrice": "56.61萬/坪",
       "floorText": "1~3／3樓",
@@ -9645,7 +9645,7 @@
     "age": 46.2,
     "rooms": null,
     "buildingPing": 49.55,
-    "landPing": 7.47,
+    "landPing": 9.44,
     "price": 3800,
     "originalPrice": null,
     "discountPercent": null,
@@ -9662,7 +9662,7 @@
       ],
       "buildingPing": "49.55坪",
       "mainPing": "24.78坪",
-      "landPing": "7.47坪",
+      "landPing": "9.44坪",
       "usage": "住家用",
       "unitPrice": "76.69萬/坪",
       "floorText": "B1~1／5樓",
@@ -12334,7 +12334,7 @@
     "age": null,
     "rooms": null,
     "buildingPing": null,
-    "landPing": 1000.07,
+    "landPing": 866.49,
     "price": 1538,
     "originalPrice": 2200,
     "discountPercent": 30.1,
@@ -12349,8 +12349,8 @@
       "features": [
         "光明山陵線步道旁 風景優美 有水 有電，開心農場"
       ],
-      "landPing": "1000.07坪",
-      "unitPrice": "1.54萬/坪",
+      "landPing": "866.49坪",
+      "unitPrice": "1.77萬/坪",
       "caseNo": "YC0269048"
     }
   },
@@ -12365,7 +12365,7 @@
     "age": null,
     "rooms": null,
     "buildingPing": null,
-    "landPing": 421.42,
+    "landPing": 499.18,
     "price": 6988,
     "originalPrice": null,
     "discountPercent": null,
@@ -12380,8 +12380,8 @@
       "features": [
         "近大湳交流道及未來鶯桃福德捷運站，稀有一般農地區的農地出售， 臨路6M 聯結車 大貨車 可通行，適合作農業產銷設施，加工廠，倉儲，綠能設施 廢棄物回收廠，幼兒園，土石方堆置場。"
       ],
-      "landPing": "421.42坪",
-      "unitPrice": "16.58萬/坪",
+      "landPing": "499.18坪",
+      "unitPrice": "14萬/坪",
       "caseNo": "YC0148114"
     }
   },
@@ -12396,7 +12396,7 @@
     "age": null,
     "rooms": null,
     "buildingPing": null,
-    "landPing": 821.1,
+    "landPing": 741.22,
     "price": 3200,
     "originalPrice": null,
     "discountPercent": null,
@@ -12411,8 +12411,8 @@
       "features": [
         "近八德重劃區的大溪區社角漂亮亞美釣魚池農地，風景優美，目前種水稻，開心農場！"
       ],
-      "landPing": "821.10坪",
-      "unitPrice": "3.9萬/坪",
+      "landPing": "741.22坪",
+      "unitPrice": "4.32萬/坪",
       "caseNo": "YC0152931"
     }
   },
