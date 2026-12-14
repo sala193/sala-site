@@ -1,6 +1,8 @@
 ---
 import Header from '../components/Header.astro';
+import HomeHeader from '../components/HomeHeader.astro';
 import Footer from '../components/Footer.astro';
+import Tracking from '../components/Tracking.astro';
 import '../styles/global.css';
 
 interface Props {
@@ -10,6 +12,7 @@ interface Props {
   imageWidth?: number;
   imageHeight?: number;
   imageAlt?: string;
+  variant?: 'home';     // 首頁專用外觀（紫＋金深色版）；其他頁不傳
 }
 
 const {
@@ -19,6 +22,7 @@ const {
   imageWidth,
   imageHeight,
   imageAlt,
+  variant,
 } = Astro.props;
 // og:image 一定要完整網址
 const imageUrl = image ? new URL(image, Astro.site).href : undefined;
@@ -70,12 +74,13 @@ const pageTitle = isHome
       telephone: '+886-986-793-193',
       url: 'https://www.salahome.tw',
     })} />
+    <Tracking />
   </head>
-  <body>
-    <Header />
+  <body class={variant === 'home' ? 'home-gamma' : undefined}>
+    {variant === 'home' ? <HomeHeader /> : <Header />}
     <main>
       <slot />
     </main>
-    <Footer />
+    <Footer variant={variant} />
   </body>
 </html>

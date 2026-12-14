@@ -4,7 +4,7 @@
 // 不給搜尋引擎。頁面只讀公開資料：看屋時間、地點、官網案號（案名與照片取自公開的 /cases.json）。
 import StoreLayout from '../layouts/StoreLayout.astro';
 ---
-<StoreLayout title="看屋確認｜蔡莎拉" description="確認看屋時間與要看的房子" path="/visit">
+<StoreLayout title="看屋確認｜蔡莎拉" description="確認看屋時間與要看的房子" path="/visit" track={false}>
   <meta slot="head" name="robots" content="noindex,nofollow" />
 
   <main class="max-w-md mx-auto min-h-screen bg-white p-5" id="app">
