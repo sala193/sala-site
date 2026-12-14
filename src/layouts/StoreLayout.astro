@@ -1,0 +1,48 @@
+---
+// 店鋪頁共用外框（/cases、/p/<id>）：Tailwind 樣式、字型、分享預覽（Open Graph）
+import '../styles/store.css';
+import Tracking from '../components/Tracking.astro';
+
+interface Props {
+  title: string; description: string; path: string; noindex?: boolean;
+  image?: string;       // 分享預覽圖：可給 /images/xxx.jpg 或完整網址
+  imageWidth?: number;  // 有給寬高，LINE／臉書第一次分享就能直接排好版
+  imageHeight?: number;
+  imageAlt?: string;
+  track?: boolean;      // false＝不載入流量統計（客人專屬頁、莎拉自用頁）
+}
+const { title, description, image, imageWidth, imageHeight, imageAlt, path, noindex, track = true } = Astro.props;
+const url = new URL(path, Astro.site);
+// og:image 一定要完整網址（站內圖補上網域；外部圖片網址原樣）
+const imageUrl = image ? new URL(image, Astro.site).href : undefined;
+---
+<!doctype html>
+<html lang="zh-Hant" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={url} />
+    <link rel="icon" href="/images/brand/favicon.png" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:url" content={url} />
+    {imageUrl && <meta property="og:image" content={imageUrl} />}
+    {imageUrl && imageWidth && <meta property="og:image:width" content={String(imageWidth)} />}
+    {imageUrl && imageHeight && <meta property="og:image:height" content={String(imageHeight)} />}
+    {imageUrl && imageAlt && <meta property="og:image:alt" content={imageAlt} />}
+    {imageUrl && <meta name="twitter:card" content="summary_large_image" />}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    {track && <Tracking />}
+    <slot name="head" />
+  </head>
+  <body class="store bg-slate-50 text-slate-800 antialiased pb-28">
+    <slot />
+  </body>
+</html>

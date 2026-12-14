@@ -1,9 +1,13 @@
 name: 同步永慶待售物件清單
 
+# 2026-12-14 資料自主切換（莎拉說「做」）：
+#   店鋪清單改成從「自己的資料庫」進貨；永慶官網抓取改成對照期（只寫 .sync-debug，不進店鋪）。
+#   舊版是 04:37／06:37／07:27 三次官網抓取；現在一天一次 07:40（等資料庫 06:10、06:50、07:30 都收完）。
+
 on:
   schedule:
-    # UTC 22:00 = 台灣時間隔天早上 06:00
-    - cron: "0 22 * * *"
+    # UTC 23:40 = 台灣時間 07:40
+    - cron: "40 23 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -21,14 +25,33 @@ jobs:
         with:
           node-version: 20
 
-      - name: 抓取永慶房仲網物件清單
-        run: node scripts/sync-listings.mjs
+      - name: 抓官網清單（對照期：只寫對照檔、不進店鋪；失敗不影響）
+        run: |
+          mkdir -p .sync-debug
+          SYNC_OUTPUT=.sync-debug/listings-official.json SYNC_NO_ARCHIVE=1 node scripts/sync-listings.mjs || echo "官網這次抓取失敗，對照報告留空"
+
+      - name: 從資料庫組店鋪清單（三道保險：連不上／少於 100／比昨天少 15 件就不更新）
+        run: node scripts/sync-listings-from-db.mjs
+
+      - name: 寫對照報告（官網 vs 資料庫；失敗不影響）
+        run: node scripts/sync-report.mjs .sync-debug/listings-official.json src/data/listings.json src/data/sync-report.json || echo "對照報告這次沒寫成"
+
+      - name: 抓取莎拉勾選的特色亮點與定稿金句
+        run: node scripts/sync-appeal.mjs
+
+      - name: 算各社區近 12 個月實價登錄成交筆數（內政部公開檔；失敗就保留舊檔）
+        run: python3 scripts/sync-lvr-counts.py || echo "實價登錄這次沒算成，保留舊檔"
+
+      - name: 店鋪封面避開格局圖（失敗就保留舊檔）
+        run: |
+          pip install --quiet pillow || true
+          python3 scripts/pick-covers.py || echo "封面這次沒算成，保留舊檔"
 
       - name: 提交並推送(若有變更)
         run: |
           git config user.name "sala-listings-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add src/data/listings.json .sync-debug 2>/dev/null || git add src/data/listings.json
+          git add src/data/listings.json src/data/appeal.json src/data/copy.json src/data/notes.json src/data/photo-manifest-sb.json src/data/archive.json src/data/archive-status.json src/data/sold.json src/data/community-stats.json src/data/lvr-counts.json src/data/cover-idx.json src/data/sync-report.json .sync-debug 2>/dev/null || git add src/data/listings.json src/data/appeal.json src/data/copy.json src/data/notes.json src/data/photo-manifest-sb.json src/data/archive.json src/data/archive-status.json src/data/sold.json src/data/community-stats.json src/data/lvr-counts.json src/data/cover-idx.json src/data/sync-report.json
           if git diff --staged --quiet; then
             echo "沒有變化,略過提交"
           else
