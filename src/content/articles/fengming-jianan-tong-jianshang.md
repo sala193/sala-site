@@ -26,7 +26,7 @@ faq:
     a: "戶數是住家加店面，有店面的都有標註。樓高是地上層數，多棟樓高不同的取最高的一棟；完工時間目前只到「季」。"
 sources: "資料來源：PLEX 等公開建案資料（2026 年 9 月）與蔡莎拉手繪的鳳鳴重劃區地圖。戶數含店面，樓高取地上層數最高的一棟，完工時間到季；實際內容以建案公開資訊與買賣契約為準。本文不含售價與實價登錄，資料更新日期 2026-09-20。"
 related:
-  - fengming-zhaiqu-zhide-mai
+  - fengming-1500-yusuan-jianan-zenme-tiao
 cta_tool:
   label: "開啟鳳鳴重劃區生活地圖"
   href: "https://tools.salahome.tw/#fengming-map"
