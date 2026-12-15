@@ -526,13 +526,23 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     }));
     // 進階選項展開／收起；展開時多一顆「確認」鍵可以收回去（面板很高，不收的話會一直擋著下面的房子）
     const advDone = document.getElementById('advDone')!;
+    let advOpenY = 0; // 進階打開當下的捲動位置，用來判斷「開始滑了」
     const setAdv = (open: boolean) => {
+      if (open) advOpenY = window.scrollY;
       advPanel.classList.toggle('hidden', !open);
       advDone.classList.toggle('hidden', !open);
       advBtn.setAttribute('aria-expanded', String(open));
     };
     advBtn.addEventListener('click', () => setAdv(advPanel.classList.contains('hidden')));
     advDone.addEventListener('click', () => setAdv(false));
+    // 進階打開後，只要開始滑動頁面就自動收起來，只剩上面的房數／條件鍵、件數與清除（莎拉 2026-12-15：往下看房子時進階不要一直擋著）。
+    // 正在輸入搜尋或選下拉時不收（手機叫出鍵盤會讓頁面移動，不能當成她在滑）；要滑超過 40px 才算，避免手指微動。
+    window.addEventListener('scroll', () => {
+      if (advPanel.classList.contains('hidden')) return;
+      const ae = document.activeElement;
+      if (ae && advPanel.contains(ae) && /^(INPUT|SELECT|TEXTAREA)$/.test(ae.tagName)) return;
+      if (Math.abs(window.scrollY - advOpenY) > 40) setAdv(false);
+    }, { passive: true });
     const priceMinSel = document.getElementById('priceMin') as HTMLSelectElement;
     const priceMaxSel = document.getElementById('priceMax') as HTMLSelectElement;
     const readPrice = () => {
