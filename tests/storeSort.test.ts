@@ -87,3 +87,22 @@ test('其他地區：市→區，新北、桃園排前面，鶯歌與八德不�
   assert.deepEqual(g[1].districts, ['桃園區', '中壢區'])
   assert.ok(isFeatured('鶯歌區') && isFeatured('八德區') && !isFeatured('桃園區'))
 })
+
+import { matchesQuery, queryTerms, searchText } from '../src/lib/caseSearch.ts'
+
+test('搜尋：多個詞都要有、台臺相同、全形半形相同、空白不限', () => {
+  const t = searchText(['鳳鳴重劃區學區旁深耕II全新透天', '電梯透天', '新北市鶯歌區鶯桃路', '深耕'])
+  assert.ok(matchesQuery(t, queryTerms('鶯桃路')))
+  assert.ok(matchesQuery(t, queryTerms('鳳鳴 電梯')))
+  assert.ok(matchesQuery(t, queryTerms('深耕ｉｉ'))) // 全形英文
+  assert.ok(matchesQuery(t, queryTerms('  ')))
+  assert.ok(!matchesQuery(t, queryTerms('鳳鳴 公寓')))
+  assert.ok(matchesQuery(searchText(['臺北市中山區']), queryTerms('台北')))
+})
+
+test('網址：搜尋關鍵字寫得進去、讀得回來，空白不寫', () => {
+  const base = { sel: emptySelection(), district: '', sort: 'new' as const, favOnly: false }
+  assert.equal(decodeView(encodeView({ ...base, q: '鶯桃路 電梯' })).q, '鶯桃路 電梯')
+  assert.equal(encodeView({ ...base, q: '   ' }).toString(), '')
+  assert.equal(decodeView(new URLSearchParams('')).q, '')
+})

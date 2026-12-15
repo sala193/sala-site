@@ -17,6 +17,7 @@ const cases = allCases().map((it) => {
     name: titleOf(it),
     district: districtOf(it),
     city: cityOf(it.address),
+    q: [titleOf(it), it.type, it.address, it.detail?.community].filter(Boolean).join(' '), // 搜尋框比對用的文字（路名到止，不含門牌）
     lid: it.id, // 官網編號：數字越大越晚刊登（排序「上架」用）
     road: roadOf(it),
     kind: kindOf(it),
@@ -117,6 +118,11 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
           ))}
         </div>
         <div id="advPanel" class="hidden space-y-2">
+          <!-- 搜尋：輸入路名、社區、案名、區名；多個詞用空格隔開，全部都要有（莎拉 2026-12-15） -->
+          <div class="flex items-center gap-2">
+            <span class="text-sm font-semibold text-slate-600 shrink-0">搜尋</span>
+            <input id="q" type="search" autocomplete="off" enterkeyhint="search" maxlength="40" placeholder="路名、社區、案名（空格隔開）" aria-label="搜尋" class="flex-1 min-w-0 h-9 text-sm px-3 rounded-xl border border-slate-200 bg-white" />
+          </div>
           {soldList.length > 0 && (
             <div class="flex flex-wrap items-center gap-2">
               <span class="text-sm font-semibold text-slate-600 shrink-0">成交紀錄</span>
@@ -208,7 +214,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
   <main class="max-w-5xl mx-auto px-4 py-4">
     <div id="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
       {cases.map((c, i) => (
-        <a href={`/p/${c.id}`} class="card block bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow" data-id={c.id} data-kind={c.kind} data-district={c.district} data-city={c.city} data-price={c.price} data-ping={c.ping || ''} data-lid={c.lid} data-i={i}
+        <a href={`/p/${c.id}`} class="card block bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow" data-id={c.id} data-kind={c.kind} data-district={c.district} data-city={c.city} data-q={c.q} data-price={c.price} data-ping={c.ping || ''} data-lid={c.lid} data-i={i}
           data-age={c.age ?? ''} data-rooms={c.flags.rooms ?? ''}data-parking={c.flags.parking ? '1' : ''} data-elevator={c.flags.elevator ? '1' : ''} data-apartment={c.flags.apartment ? '1' : ''} data-townhouse={c.flags.townhouse ? '1' : ''} data-factory={c.flags.factory ? '1' : ''} data-land={c.flags.land ? '1' : ''}>
           <div class="relative aspect-[4/3] bg-slate-100 grid place-items-center text-slate-300 text-sm">
             {c.cover ? <img src={c.cover} alt={c.name} class="w-full h-full object-cover" loading={i < 6 ? 'eager' : 'lazy'} decoding="async" /> : <span>照片整理中</span>}
@@ -330,6 +336,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     import { compareCards, nextSort, sortLabel, SORT_BUTTONS } from '../lib/storeSort';
     import type { SortKey } from '../lib/storeSort';
     import { isFeatured, OTHER_KEY } from '../lib/region';
+    import { matchesQuery, queryTerms, searchText } from '../lib/caseSearch';
     // 官方 LINE 點進來的客人（有通行碼）：記一次「進店鋪」，莎拉看得到他最近有來；匿名客人什麼都不會送
     track('visit');
     if (new URLSearchParams(location.search).get('act') === 'book') document.getElementById('bookNote')?.classList.remove('hidden');
@@ -342,6 +349,9 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     const sortBtn = document.getElementById('sortBtn')!;
     const sortList = document.getElementById('sortList')!;
     const sortLab = document.getElementById('sortLabel')!;
+    const qInput = document.getElementById('q') as HTMLInputElement; // 進階裡的搜尋框
+    const cardText = new WeakMap<HTMLElement, string>(); // 每張卡片的可搜尋文字（第一次用到才算）
+    const textOf = (c: HTMLElement) => { let t = cardText.get(c); if (t === undefined) { t = searchText([c.dataset.q]); cardText.set(c, t); } return t; };
     let sortKey: SortKey = 'new';
     const chipBtns = [...document.querySelectorAll<HTMLElement>('#chips [data-g]')];
     const advBtn = document.getElementById('advBtn')!;
@@ -429,7 +439,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
         b.setAttribute('aria-pressed', String(on));
       }
       const hasPrice = sel.priceMin !== null || sel.priceMax !== null;
-      const n = (['factory', 'land'] as TypeKey[]).filter((k) => sel.types.has(k)).length + (hasPrice ? 1 : 0) + (sel.deal ? 1 : 0) + (sel.ages.size ? 1 : 0) + (sel.areas.size ? 1 : 0);
+      const n = (['factory', 'land'] as TypeKey[]).filter((k) => sel.types.has(k)).length + (hasPrice ? 1 : 0) + (sel.deal ? 1 : 0) + (sel.ages.size ? 1 : 0) + (sel.areas.size ? 1 : 0) + (qInput.value.trim() ? 1 : 0);
       // 只看出租時，排序寫月租（出租沒有總價）
       const rentOnly = sel.deal === 'rent';
       paintSort(rentOnly);
@@ -437,12 +447,12 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
       advBtn.classList.remove(...(n > 0 ? ADV_IDLE : ON));
       advBtn.classList.add(...(n > 0 ? ON : ADV_IDLE));
       paintFab();
-      clearBtn.classList.toggle('hidden', !(hasSelection(sel) || favOnly));
+      clearBtn.classList.toggle('hidden', !(hasSelection(sel) || favOnly || qInput.value.trim()));
     }
     // 目前的篩選條件寫進網址（上一頁、重新整理、把網址傳給別人，條件都還在）；其他參數與 #sold 原樣保留
     function syncUrl() {
       try {
-        const q = encodeView({ sel, district: districtKey(), sort: sortKey, favOnly }, new URLSearchParams(location.search));
+        const q = encodeView({ sel, district: districtKey(), sort: sortKey, favOnly, q: qInput.value }, new URLSearchParams(location.search));
         const qs = q.toString();
         history.replaceState(history.state, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
       } catch { /* 網址寫不進去不影響篩選 */ }
@@ -478,8 +488,9 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     function apply() {
       let shown = 0;
       const favs = favOnly ? favSet() : null;
+      const terms = queryTerms(qInput.value);
       for (const c of cards) {
-        const ok = matches(cardFlags.get(c)!, sel) && matchDistrict(c) && (!favs || favs.has(c.dataset.id ?? ''));
+        const ok = matches(cardFlags.get(c)!, sel) && matchDistrict(c) && matchesQuery(textOf(c), terms) && (!favs || favs.has(c.dataset.id ?? ''));
         c.classList.toggle('hidden', !ok);
         if (ok) shown++;
       }
@@ -544,6 +555,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
       sel.ages.clear();
       sel.areas.clear();
       favOnly = false;
+      qInput.value = '';
       paint();
       apply();
     });
@@ -564,6 +576,13 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
       apply();
     });
     otherSel.addEventListener('change', apply);
+    // 搜尋框：邊打邊篩（注音、拼音還在組字時先不篩，打完字才篩）
+    let composing = false;
+    const onSearch = () => { if (!composing) { paint(); apply(); } };
+    qInput.addEventListener('compositionstart', () => { composing = true; });
+    qInput.addEventListener('compositionend', () => { composing = false; onSearch(); });
+    qInput.addEventListener('input', onSearch);
+    qInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') qInput.blur(); }); // 按「搜尋」鍵就收起鍵盤
     // 排序框：點開看三個選項；點一下低到高（上架是新到舊）、再點一下反過來、第三下取消；點框外或按 Esc 收起
     const setSortOpen = (open: boolean) => {
       sortList.classList.toggle('hidden', !open);
@@ -695,6 +714,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     sel.priceMax = urlView.sel.priceMax;
     sel.deal = urlView.sel.deal;
     favOnly = urlView.favOnly;
+    qInput.value = urlView.q ?? '';
     priceMinSel.value = sel.priceMin === null ? '' : String(sel.priceMin);
     priceMaxSel.value = sel.priceMax === null ? '' : String(sel.priceMax);
     setDistrict(urlView.district);

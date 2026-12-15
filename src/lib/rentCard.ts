@@ -44,7 +44,7 @@ export function rentCardHtml(r: Rental, index: number): string {
   const t = `${r.type ?? ''}${r.category ?? ''}`
   return (
     `<a href="${escapeHtml(url)}" class="card block bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow"` +
-    ` data-rent="1" data-kind="${escapeHtml(r.category ?? '')}" data-district="${escapeHtml(r.district ?? '')}" data-price="${r.rent ?? 0}" data-ping="${r.ping ?? ''}" data-i="${100000 + index}"` +
+    ` data-rent="1" data-kind="${escapeHtml(r.category ?? '')}" data-district="${escapeHtml(r.district ?? '')}" data-price="${r.rent ?? 0}" data-ping="${r.ping ?? ''}" data-q="${escapeHtml([r.name, r.type, r.district, r.road, r.community].filter(Boolean).join(' '))}" data-i="${100000 + index}"` +
     ` data-age="" data-rooms="" data-parking="${r.parking ? '1' : ''}" data-elevator="" data-apartment="" data-townhouse=""` +
     ` data-factory="${/廠房/.test(t) ? '1' : ''}" data-land="${/土地/.test(t) ? '1' : ''}">` +
     `<div class="relative aspect-[4/3] bg-slate-100 grid place-items-center text-slate-300 text-sm">` +

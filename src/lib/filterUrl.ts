@@ -11,6 +11,7 @@ export type ViewState = {
   district: string // ''＝全部區域；'其他地區'＝鶯歌、八德以外全部
   sort: SortKey
   favOnly: boolean // 只看「我的收藏」
+  q?: string // 進階裡的搜尋關鍵字（''＝沒搜尋）
 }
 
 const ROOMS: RoomKey[] = ['2', '3', '4+']
@@ -20,7 +21,7 @@ const AREAS = LIVING_AREAS.map((a) => a.key)
 const DEALS = ['rent', 'both']
 
 // 這些參數是店鋪篩選自己用的；寫網址時先清掉再依目前條件重寫
-export const FILTER_KEYS = ['rooms', 'types', 'parking', 'deal', 'ages', 'areas', 'pmin', 'pmax', 'd', 'sort', 'fav']
+export const FILTER_KEYS = ['rooms', 'types', 'parking', 'deal', 'ages', 'areas', 'pmin', 'pmax', 'd', 'sort', 'fav', 'q']
 
 const pick = <T extends string>(raw: string | null, allowed: readonly T[]): T[] =>
   (raw ?? '').split(',').filter((v): v is T => (allowed as readonly string[]).includes(v))
@@ -50,6 +51,7 @@ export function decodeView(q: URLSearchParams, districts: readonly string[] = []
     district: d && (districts.length === 0 || districts.includes(d)) ? d : '',
     sort: SORT_KEYS.includes(sort as SortKey) ? (sort as SortKey) : 'new',
     favOnly: q.get('fav') === '1',
+    q: (q.get('q') ?? '').slice(0, 40),
   }
 }
 
@@ -69,5 +71,6 @@ export function encodeView(v: ViewState, base: URLSearchParams = new URLSearchPa
   if (v.district) q.set('d', v.district)
   if (v.sort !== 'new') q.set('sort', v.sort)
   if (v.favOnly) q.set('fav', '1')
+  if (v.q && v.q.trim()) q.set('q', v.q.trim().slice(0, 40))
   return q
 }
