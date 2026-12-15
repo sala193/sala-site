@@ -5,6 +5,8 @@ import StoreLayout from '../layouts/StoreLayout.astro';
 import Icon from '../components/store/Icon.astro';
 import { AGENT, allCases, soldCases, photosOf, priceParts, districtOf, kindOf, roadOf, titleOf } from '../lib/store';
 import { AGE_BUCKETS, flagsOf, LIVING_AREAS, PRICE_STEPS, priceLabel } from '../lib/caseFilter';
+import { FEATURED_DISTRICTS, cityOf, otherGroups } from '../lib/region';
+import { SORT_BUTTONS } from '../lib/storeSort';
 
 // 預設排序固定「住宅優先」：住宅、透天在前，再來店面辦公、廠房、土地；同一類裡維持原本順序（莎拉 2026-11-07）
 const KIND_RANK: Record<string, number> = { 住宅: 0, 透天: 0, 店面辦公: 1, 廠房: 2, 土地: 3 };
@@ -14,6 +16,8 @@ const cases = allCases().map((it) => {
     id: it.id,
     name: titleOf(it),
     district: districtOf(it),
+    city: cityOf(it.address),
+    lid: it.id, // 官網編號：數字越大越晚刊登（排序「上架」用）
     road: roadOf(it),
     kind: kindOf(it),
     flags: flagsOf(it),
@@ -53,8 +57,8 @@ const soldList = soldCases().map((it) => {
   };
 });
 
-const districts = [...new Set(cases.map((c) => c.district))].sort((a, b) =>
-  cases.filter((c) => c.district === b).length - cases.filter((c) => c.district === a).length);
+// 區域框：只放鶯歌區、八德區；其他都收進「其他地區」，點了再選「市 → 區」（莎拉 2026-12-15）
+const otherList = otherGroups(cases.map((c) => ({ city: c.city, district: c.district })));
 // 篩選按鈕：兩排、不用左右滑（手機按鈕太多不好按）；廠房、土地收在「進階」裡
 const CHIP = 'chip h-9 px-3.5 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200';
 // 「進階」用品牌亮黃色，跟一般白色的篩選鈕分開（莎拉 2026-12-07 要換顏色）；選了進階條件時改成深色（見 script 的 paint）
@@ -157,14 +161,36 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
         </div>
       </div>
       <div class="flex gap-2">
-        <select id="district" autocomplete="off" aria-label="區域" class="flex-1 text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
+        <select id="district" autocomplete="off" aria-label="區域" class="flex-1 min-w-0 text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
           <option value="">全部區域</option>
-          {districts.map((d) => <option value={d}>{d}</option>)}
+          {FEATURED_DISTRICTS.map((d) => <option value={d}>{d}</option>)}
+          <option value="__other">其他地區</option>
         </select>
-        <select id="sort" autocomplete="off" aria-label="排序" class="flex-1 text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
-          <option value="new">預設排序</option>
-          <option value="asc">總價低到高</option>
-          <option value="desc">總價高到低</option>
+        <!-- 排序：一顆框，點開只有 總價／上架／建坪；點一下低到高（上架是新到舊），再點一下反過來，第三下取消（莎拉 2026-12-15） -->
+        <div class="relative flex-1 min-w-0" id="sortWrap">
+          <button type="button" id="sortBtn" aria-haspopup="listbox" aria-expanded="false" class="w-full flex items-center justify-between gap-1 text-left text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
+            <span id="sortLabel" class="truncate">排序：預設</span><span aria-hidden="true" class="text-slate-400 text-xs">▾</span>
+          </button>
+          <ul id="sortList" role="listbox" aria-label="排序方式" class="hidden absolute right-0 left-0 top-full mt-1 z-30 rounded-xl border border-slate-200 bg-white shadow-lg overflow-hidden">
+            {SORT_BUTTONS.map((b) => (
+              <li>
+                <button type="button" role="option" aria-selected="false" data-sort={b.id} class="sortItem w-full flex items-center justify-between px-3 py-2.5 text-sm text-slate-700">
+                  <span class="sortName">{b.label}</span><span class="sortArrow text-xs"></span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <!-- 選了「其他地區」才出現：市 → 區 -->
+      <div id="otherRow" class="hidden mt-2">
+        <select id="districtOther" autocomplete="off" aria-label="其他地區（市→區）" class="w-full text-sm px-3 py-2 rounded-xl border border-slate-200 bg-white">
+          <option value="">全部其他地區</option>
+          {otherList.map((g) => (
+            <optgroup label={g.city}>
+              {g.districts.map((d) => <option value={d}>{d === '其他' ? g.city : d}</option>)}
+            </optgroup>
+          ))}
         </select>
       </div>
       <div class="flex items-center justify-between mt-2">
@@ -182,7 +208,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
   <main class="max-w-5xl mx-auto px-4 py-4">
     <div id="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
       {cases.map((c, i) => (
-        <a href={`/p/${c.id}`} class="card block bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow" data-id={c.id} data-kind={c.kind} data-district={c.district} data-price={c.price} data-i={i}
+        <a href={`/p/${c.id}`} class="card block bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow" data-id={c.id} data-kind={c.kind} data-district={c.district} data-city={c.city} data-price={c.price} data-ping={c.ping || ''} data-lid={c.lid} data-i={i}
           data-age={c.age ?? ''} data-rooms={c.flags.rooms ?? ''}data-parking={c.flags.parking ? '1' : ''} data-elevator={c.flags.elevator ? '1' : ''} data-apartment={c.flags.apartment ? '1' : ''} data-townhouse={c.flags.townhouse ? '1' : ''} data-factory={c.flags.factory ? '1' : ''} data-land={c.flags.land ? '1' : ''}>
           <div class="relative aspect-[4/3] bg-slate-100 grid place-items-center text-slate-300 text-sm">
             {c.cover ? <img src={c.cover} alt={c.name} class="w-full h-full object-cover" loading={i < 6 ? 'eager' : 'lazy'} decoding="async" /> : <span>照片整理中</span>}
@@ -301,13 +327,22 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     import { decodeView, encodeView } from '../lib/filterUrl';
     import { favSet, markViewed, toggleFav, viewedSet } from '../lib/myList';
     import { track } from '../lib/visitor';
+    import { compareCards, nextSort, sortLabel, SORT_BUTTONS } from '../lib/storeSort';
+    import type { SortKey } from '../lib/storeSort';
+    import { isFeatured, OTHER_KEY } from '../lib/region';
     // 官方 LINE 點進來的客人（有通行碼）：記一次「進店鋪」，莎拉看得到他最近有來；匿名客人什麼都不會送
     track('visit');
     if (new URLSearchParams(location.search).get('act') === 'book') document.getElementById('bookNote')?.classList.remove('hidden');
     const grid = document.getElementById('grid')!;
     const cards: HTMLElement[] = [...grid.querySelectorAll<HTMLElement>('.card')];
     const districtSel = document.getElementById('district') as HTMLSelectElement;
-    const sortSel = document.getElementById('sort') as HTMLSelectElement;
+    const otherSel = document.getElementById('districtOther') as HTMLSelectElement; // 選了「其他地區」才出現的「市→區」
+    const otherRow = document.getElementById('otherRow')!;
+    const OTHER = '__other';
+    const sortBtn = document.getElementById('sortBtn')!;
+    const sortList = document.getElementById('sortList')!;
+    const sortLab = document.getElementById('sortLabel')!;
+    let sortKey: SortKey = 'new';
     const chipBtns = [...document.querySelectorAll<HTMLElement>('#chips [data-g]')];
     const advBtn = document.getElementById('advBtn')!;
     const advPanel = document.getElementById('advPanel')!;
@@ -353,6 +388,37 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
       favBadge.classList.toggle('hidden', favTotal === 0);
       favFilterBtn.setAttribute('aria-label', favTotal ? `我的收藏，共 ${favTotal} 間` : '我的收藏');
     }
+    // 排序框：框上寫目前的排序；選單裡目前選的那項反白、後面顯示箭頭（▲低到高／▼高到低；上架是▼新到舊）
+    function paintSort(rentOnly: boolean) {
+      sortLab.textContent = sortLabel(sortKey, rentOnly);
+      sortList.querySelectorAll<HTMLElement>('.sortItem').forEach((el) => {
+        const b = SORT_BUTTONS.find((x) => x.id === el.dataset.sort)!;
+        const on = sortKey === b.first || sortKey === b.second;
+        el.classList.toggle('bg-slate-900', on);
+        el.classList.toggle('text-white', on);
+        el.classList.toggle('font-bold', on);
+        el.setAttribute('aria-selected', String(on));
+        el.querySelector('.sortName')!.textContent = b.id === 'price' && rentOnly ? '月租' : b.label;
+        el.querySelector('.sortArrow')!.textContent = on ? (sortKey === b.first ? b.firstArrow : b.secondArrow) : '';
+      });
+    }
+    // 區域：目前選的區名（'' ＝ 全部；'其他地區' ＝ 鶯歌、八德以外全部），寫進網址的 d 就是這個
+    const districtKey = () => (districtSel.value === OTHER ? otherSel.value || OTHER_KEY : districtSel.value);
+    const matchDistrict = (c: HTMLElement) => {
+      const v = districtSel.value;
+      if (!v) return true;
+      if (v !== OTHER) return c.dataset.district === v;
+      return otherSel.value ? c.dataset.district === otherSel.value : !isFeatured(c.dataset.district ?? '');
+    };
+    function setDistrict(d: string) {
+      const hasOpt = (sel: HTMLSelectElement, v: string) => [...sel.options].some((o) => o.value === v);
+      if (!d) { districtSel.value = ''; otherSel.value = ''; }
+      else if (isFeatured(d)) { districtSel.value = d; otherSel.value = ''; }
+      else if (d === OTHER_KEY) { districtSel.value = OTHER; otherSel.value = ''; }
+      else if (hasOpt(otherSel, d)) { districtSel.value = OTHER; otherSel.value = d; }
+      else { districtSel.value = ''; otherSel.value = ''; }
+      otherRow.classList.toggle('hidden', districtSel.value !== OTHER);
+    }
     // 按鈕的亮暗、「進階（N）」的數字、「清除」要不要出現
     function paint() {
       for (const b of chipBtns) {
@@ -366,8 +432,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
       const n = (['factory', 'land'] as TypeKey[]).filter((k) => sel.types.has(k)).length + (hasPrice ? 1 : 0) + (sel.deal ? 1 : 0) + (sel.ages.size ? 1 : 0) + (sel.areas.size ? 1 : 0);
       // 只看出租時，排序寫月租（出租沒有總價）
       const rentOnly = sel.deal === 'rent';
-      sortSel.options[1].textContent = rentOnly ? '月租低到高' : '總價低到高';
-      sortSel.options[2].textContent = rentOnly ? '月租高到低' : '總價高到低';
+      paintSort(rentOnly);
       advBtn.textContent = n ? `進階（${n}）` : '進階';
       advBtn.classList.remove(...(n > 0 ? ADV_IDLE : ON));
       advBtn.classList.add(...(n > 0 ? ON : ADV_IDLE));
@@ -377,7 +442,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     // 目前的篩選條件寫進網址（上一頁、重新整理、把網址傳給別人，條件都還在）；其他參數與 #sold 原樣保留
     function syncUrl() {
       try {
-        const q = encodeView({ sel, district: districtSel.value, sort: sortSel.value as 'new' | 'asc' | 'desc', favOnly }, new URLSearchParams(location.search));
+        const q = encodeView({ sel, district: districtKey(), sort: sortKey, favOnly }, new URLSearchParams(location.search));
         const qs = q.toString();
         history.replaceState(history.state, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
       } catch { /* 網址寫不進去不影響篩選 */ }
@@ -414,16 +479,14 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
       let shown = 0;
       const favs = favOnly ? favSet() : null;
       for (const c of cards) {
-        const ok = matches(cardFlags.get(c)!, sel) && (!districtSel.value || c.dataset.district === districtSel.value) && (!favs || favs.has(c.dataset.id ?? ''));
+        const ok = matches(cardFlags.get(c)!, sel) && matchDistrict(c) && (!favs || favs.has(c.dataset.id ?? ''));
         c.classList.toggle('hidden', !ok);
         if (ok) shown++;
       }
-      // 出售與出租分開排：出售在前（依總價或預設順序），出租在後（依月租或預設順序）
-      const grp = (c: HTMLElement) => (c.dataset.rent === '1' ? 1 : 0);
-      const ordered = [...cards];
-      if (sortSel.value === 'asc') ordered.sort((a, b) => grp(a) - grp(b) || +a.dataset.price! - +b.dataset.price!);
-      else if (sortSel.value === 'desc') ordered.sort((a, b) => grp(a) - grp(b) || +b.dataset.price! - +a.dataset.price!);
-      else ordered.sort((a, b) => +a.dataset.i! - +b.dataset.i!);
+      // 出售與出租分開排：出售在前，出租在後；各自依選的排序（總價／上架／建坪）或預設順序
+      const num = (v: string | undefined) => (v === undefined || v === '' ? null : Number(v));
+      const sc = (c: HTMLElement) => ({ rent: c.dataset.rent === '1', price: +c.dataset.price!, ping: num(c.dataset.ping), lid: num(c.dataset.lid), i: +c.dataset.i! });
+      const ordered = [...cards].sort((a, b) => compareCards(sortKey, sc(a), sc(b)));
       ordered.forEach((c) => grid.appendChild(c));
       count.textContent = favOnly ? `共 ${shown} 間（我的收藏）` : `共 ${shown} 間`;
       empty.classList.toggle('hidden', shown > 0);
@@ -495,8 +558,29 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
       apply();
       window.scrollTo({ top: 0, behavior: 'instant' }); // 清單變了，回到最上面看
     });
-    districtSel.addEventListener('change', apply);
-    sortSel.addEventListener('change', apply);
+    districtSel.addEventListener('change', () => {
+      otherRow.classList.toggle('hidden', districtSel.value !== OTHER);
+      otherSel.value = '';
+      apply();
+    });
+    otherSel.addEventListener('change', apply);
+    // 排序框：點開看三個選項；點一下低到高（上架是新到舊）、再點一下反過來、第三下取消；點框外或按 Esc 收起
+    const setSortOpen = (open: boolean) => {
+      sortList.classList.toggle('hidden', !open);
+      sortBtn.setAttribute('aria-expanded', String(open));
+    };
+    sortBtn.addEventListener('click', () => setSortOpen(sortList.classList.contains('hidden')));
+    sortList.addEventListener('click', (e) => {
+      const el = (e.target as HTMLElement).closest<HTMLElement>('.sortItem');
+      if (!el) return;
+      sortKey = nextSort(sortKey, SORT_BUTTONS.find((b) => b.id === el.dataset.sort)!);
+      paint();
+      apply();
+    });
+    document.addEventListener('pointerdown', (e) => {
+      if (!document.getElementById('sortWrap')!.contains(e.target as Node)) setSortOpen(false);
+    });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setSortOpen(false); });
 
     // 出租案件：開頁面時去後台的公開窗口讀（只有租屋網上本來就公開的欄位），畫成卡片放在出售案件後面。
     // 預設不出現，要在「進階」選「出租」或「租和售」才會顯示。讀不到就維持現狀，選了出租會提示請直接 LINE。
@@ -512,7 +596,10 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
         if (!Array.isArray(list)) throw new Error('格式不對');
         const tpl = document.createElement('template');
         tpl.innerHTML = list.map((r, i) => rentCardHtml(r, i)).join('');
-        const known = new Set([...districtSel.options].map((o) => o.value));
+        const known = new Set([...otherSel.options].map((o) => o.value));
+        // 出租資料只有區名、沒有縣市：用出售案件的「區名→縣市」對照；對不到就放「其他縣市」
+        const cityOfDistrict = new Map<string, string>();
+        for (const c of cards) if (c.dataset.district && c.dataset.city) cityOfDistrict.set(c.dataset.district, c.dataset.city);
         const els = [...tpl.content.children] as HTMLElement[]; // 先收齊再搬：搬走一張，原本的順序會跟著變
         list.forEach((r, i) => {
           const el = els[i];
@@ -520,14 +607,19 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
           grid.appendChild(el);
           cards.push(el);
           cardFlags.set(el, rentFlagsOf(r));
-          if (r.district && !known.has(r.district)) {
+          if (r.district && !isFeatured(r.district) && !known.has(r.district)) {
             known.add(r.district);
-            districtSel.add(new Option(r.district, r.district));
+            const city = cityOfDistrict.get(r.district) ?? '其他縣市';
+            let grp = [...otherSel.querySelectorAll('optgroup')].find((g) => g.label === city);
+            if (!grp) { grp = document.createElement('optgroup'); grp.label = city; otherSel.appendChild(grp); }
+            grp.appendChild(new Option(r.district, r.district));
           }
         });
       } catch {
         rentalsFailed = true;
       }
+      // 網址指定的區如果是只有出租才有的，選項這時才加進來，補選一次
+      if (!districtKey() && urlView.district) setDistrict(urlView.district);
       apply();
     })();
 
@@ -605,8 +697,8 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     favOnly = urlView.favOnly;
     priceMinSel.value = sel.priceMin === null ? '' : String(sel.priceMin);
     priceMaxSel.value = sel.priceMax === null ? '' : String(sel.priceMax);
-    districtSel.value = urlView.district;
-    sortSel.value = urlView.sort;
+    setDistrict(urlView.district);
+    sortKey = urlView.sort;
     // 按上一頁回來：捲回剛才的位置（我們自己控制，不讓瀏覽器在資料還沒載完時亂捲）
     const navType = (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type;
     if (navType === 'back_forward') {

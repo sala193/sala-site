@@ -3,11 +3,13 @@
 // 純函式、不碰畫面，方便測試；只認得合法的值，網址被亂改也不會壞。其他不認識的參數（例如 act=book）原樣保留。
 import { AGE_BUCKETS, LIVING_AREAS, PRICE_STEPS } from './caseFilter.ts'
 import type { AgeKey, RoomKey, Selection, TypeKey } from './caseFilter.ts'
+import { SORT_KEYS } from './storeSort.ts'
+import type { SortKey } from './storeSort.ts'
 
 export type ViewState = {
   sel: Selection
-  district: string // ''＝全部區域
-  sort: 'new' | 'asc' | 'desc'
+  district: string // ''＝全部區域；'其他地區'＝鶯歌、八德以外全部
+  sort: SortKey
   favOnly: boolean // 只看「我的收藏」
 }
 
@@ -46,7 +48,7 @@ export function decodeView(q: URLSearchParams, districts: readonly string[] = []
     },
     // 區域：只收清單裡有的（出租案件的區域是後來才補進下拉的，沒給清單就照單全收）
     district: d && (districts.length === 0 || districts.includes(d)) ? d : '',
-    sort: sort === 'asc' || sort === 'desc' ? sort : 'new',
+    sort: SORT_KEYS.includes(sort as SortKey) ? (sort as SortKey) : 'new',
     favOnly: q.get('fav') === '1',
   }
 }
