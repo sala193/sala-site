@@ -103,7 +103,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
   </header>
 
   <div id="panelSale">
-  <section class="sticky top-0 z-30 bg-slate-50/95 backdrop-blur-md border-b border-slate-200/70">
+  <section id="filterBar" class="sticky top-0 z-30 bg-slate-50/95 backdrop-blur-md border-b border-slate-200/70 transition-transform duration-200">
     <div class="max-w-5xl mx-auto px-4 pt-3 pb-2">
       <div class="space-y-2 pb-2" id="chips">
         <div class="flex flex-wrap items-center gap-2">
@@ -199,7 +199,7 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
           ))}
         </select>
       </div>
-      <div class="flex items-center justify-between mt-2">
+      <div class="flex items-center justify-between mt-2" id="countRow">
         <p class="text-base font-extrabold text-slate-800" id="count">共 {cases.length} 間</p>
         <div class="flex items-center gap-3">
           <!-- 「確認」：把進階選項收起來，不擋住下面的房子（莎拉 2026-12-07）；只在進階打開時出現 -->
@@ -535,13 +535,48 @@ const desc = `${AGENT.brand}目前在賣的房子，共 ${cases.length} 間，�
     };
     advBtn.addEventListener('click', () => setAdv(advPanel.classList.contains('hidden')));
     advDone.addEventListener('click', () => setAdv(false));
-    // 進階打開後，只要開始滑動頁面就自動收起來，只剩上面的房數／條件鍵、件數與清除（莎拉 2026-12-15：往下看房子時進階不要一直擋著）。
-    // 正在輸入搜尋或選下拉時不收（手機叫出鍵盤會讓頁面移動，不能當成她在滑）；要滑超過 40px 才算，避免手指微動。
-    window.addEventListener('scroll', () => {
-      if (advPanel.classList.contains('hidden')) return;
+    // 往下滑看房子時，整塊篩選區（房數、車位、電梯、區域、排序、進階）自動收到畫面上方，只留「共幾間」和「清除」；
+    // 往回滑一點點再出現，回到頁面最上面一律顯示（莎拉 2026-12-15：手機太小，看不到整個銷售物件）。
+    // 用位移（transform）把上面幾排推出畫面，不改版面高度，下面的房子不會跟著跳動。
+    // 進階面板打開後只要開始滑動就先收起來；正在輸入搜尋或選下拉時不收（手機叫出鍵盤會讓頁面移動，不能當成她在滑）。
+    // 一次跳超過 400px 當成程式跳頁（回到上次位置、清單變短被瀏覽器拉回），維持原狀不動。
+    const filterBar = document.getElementById('filterBar')!;
+    const countRow = document.getElementById('countRow')!;
+    const panelSale = document.getElementById('panelSale')!;
+    // 篩選區還在頁面上方、沒貼到畫面頂端以前不收（不然會蓋到上面的大圖）；panelSale 的頂端＝篩選區原本的位置
+    const barStuck = () => panelSale.getBoundingClientRect().top <= -8;
+    let barHidden = false;
+    let barLastY = window.scrollY;
+    let barTicking = false;
+    const showBar = () => { barHidden = false; filterBar.style.transform = ''; };
+    const hideBar = () => {
+      // 往上推的距離＝「共幾間」那一排離篩選區頂端的距離，再留 6px 空隙
+      const off = countRow.getBoundingClientRect().top - filterBar.getBoundingClientRect().top - 6;
+      if (off <= 0) return;
+      barHidden = true;
+      filterBar.style.transform = `translateY(-${Math.round(off)}px)`;
+    };
+    const syncBar = () => {
+      barTicking = false;
+      const y = window.scrollY;
+      if (!barStuck()) { barLastY = y; if (barHidden) showBar(); return; }
       const ae = document.activeElement;
-      if (ae && advPanel.contains(ae) && /^(INPUT|SELECT|TEXTAREA)$/.test(ae.tagName)) return;
-      if (Math.abs(window.scrollY - advOpenY) > 40) setAdv(false);
+      const typing = !!ae && advPanel.contains(ae) && /^(INPUT|SELECT|TEXTAREA)$/.test(ae.tagName);
+      if (!advPanel.classList.contains('hidden')) {
+        if (typing) { barLastY = y; return; }
+        if (Math.abs(y - advOpenY) <= 40) return;
+        setAdv(false); // 先把進階收起來（版面高度會變），這一輪不再判斷方向
+        barLastY = window.scrollY;
+        return;
+      }
+      const dy = y - barLastY;
+      if (Math.abs(dy) > 400) { barLastY = y; return; }
+      if (dy > 6) { if (!barHidden) hideBar(); barLastY = y; }
+      else if (dy < -6) { if (barHidden) showBar(); barLastY = y; }
+    };
+    window.addEventListener('resize', () => { if (barHidden) showBar(); }); // 換方向、視窗大小變了，推開的距離就不準，先顯示回來
+    window.addEventListener('scroll', () => {
+      if (!barTicking) { barTicking = true; requestAnimationFrame(syncBar); }
     }, { passive: true });
     const priceMinSel = document.getElementById('priceMin') as HTMLSelectElement;
     const priceMaxSel = document.getElementById('priceMax') as HTMLSelectElement;
