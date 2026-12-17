@@ -741,6 +741,10 @@
     "v": "森碁營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 72 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "廖錦盈建築師事務所",
     "est": false
@@ -1032,6 +1036,10 @@
     "v": "洛城營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 57 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "閤康聯合建築師事務所",
     "est": false
@@ -1044,6 +1052,10 @@
     "v": "3 棟",
     "est": false
    },
+   "developer": {
+    "v": "益騏建設股份有限公司",
+    "est": false
+   },
    "floors_up": {
     "v": "15 層",
     "est": false
@@ -1051,12 +1063,17 @@
    "floors_down": {
     "v": "3 層",
     "est": false
+   },
+   "public_ratio": {
+    "v": "32%",
+    "est": false
    }
   },
   "lat": 24.940107,
   "lng": 121.337235,
   "address": "新北市鶯歌區中正三路137號等",
   "district": "鶯歌區",
+  "age_years": 9,
   "households": 98,
   "license_no": "106鶯使字第00555號",
   "onsale_ids": [
@@ -1118,6 +1135,10 @@
     "v": "洛城營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 58 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "上圓聯合建築師事務所",
     "est": false
@@ -1140,6 +1161,18 @@
    },
    "floors_down": {
     "v": "2 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "二橋國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "31.43%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "尖山國中",
     "est": false
    }
   },
@@ -1358,6 +1391,10 @@
     "v": "六大營造股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 66 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "王朝雍建築師事務所",
     "est": false
@@ -1380,6 +1417,10 @@
    },
    "floors_down": {
     "v": "1 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "22%",
     "est": false
    }
   },
@@ -1413,9 +1454,17 @@
     "v": "和發建設股份有限公司",
     "est": false
    },
+   "life_school": {
+    "v": "鳳鳴國小(雙語)",
+    "est": false
+   },
    "public_ratio": {
     "v": "約 31.18%",
     "est": true
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
+    "est": false
    }
   },
   "lat": 24.969387,
@@ -1600,12 +1649,24 @@
  },
  "公園堡": {
   "p": {
+   "builder": {
+    "v": "台成營造",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 85 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 819.30 坪",
     "est": false
    },
    "buildings": {
     "v": "6 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "新月建設股份有限公司",
     "est": false
    },
    "floors_up": {
@@ -1676,10 +1737,41 @@
   "parking_total": 1
  },
  "合家歡": {
+  "p": {
+   "builder": {
+    "v": "大協進工程",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 35 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
+   "architect": {
+    "v": "國泰建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "名村建設",
+    "est": false
+   },
+   "life_school": {
+    "v": "昌福國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "11.46%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
+    "est": false
+   }
+  },
   "lat": 24.956896,
   "lng": 121.342065,
   "address": "鶯歌鎮西湖街2－9號",
   "district": "鶯歌區",
+  "households": 144,
   "license_no": "84鶯使字第 0179 號",
   "onsale_ids": [
    "7519135",
@@ -1716,6 +1808,10 @@
  },
  "大觀園": {
   "p": {
+   "builder": {
+    "v": "仲力工程",
+    "est": false
+   },
    "life_bus": {
     "v": "尖山公園站",
     "est": false
@@ -1724,12 +1820,20 @@
     "v": "每坪每月約 46 元（推算：樂屋在售單筆月管理費 2,000 元、總坪 41.38 坪、車位 8.9 坪，統一扣汽車位 500 後計算）",
     "est": true
    },
+   "architect": {
+    "v": "孟繁宏建築師事務所",
+    "est": false
+   },
    "base_area": {
     "v": "約 1310.93 坪",
     "est": false
    },
    "buildings": {
     "v": "3 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "全陽建設",
     "est": false
    },
    "elevators": {
@@ -1837,12 +1941,28 @@
  },
  "山河戀": {
   "p": {
+   "builder": {
+    "v": "宏裕營造",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 29 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
+   "architect": {
+    "v": "郭銘晴建築師事務所",
+    "est": false
+   },
    "base_area": {
     "v": "約 1358.83 坪",
     "est": false
    },
    "buildings": {
     "v": "2 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "溪福建設股份有限公司",
     "est": false
    },
    "floors_up": {
@@ -1852,12 +1972,25 @@
    "floors_down": {
     "v": "2 層",
     "est": false
+   },
+   "life_school": {
+    "v": "鶯歌國小(雙語)",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "29.95%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
+    "est": false
    }
   },
   "lat": 24.957335,
   "lng": 121.358803,
   "address": "鶯歌鎮成功街6巷6號",
   "district": "鶯歌區",
+  "age_years": 20,
   "households": 299,
   "license_no": "96鶯使字第0151號",
   "onsale_ids": [
@@ -1871,6 +2004,10 @@
     "v": "新憶營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 48 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "楊振植建築師事務所",
     "est": false
@@ -1881,6 +2018,10 @@
    },
    "buildings": {
     "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "巨東開發建設",
     "est": false
    },
    "floors_up": {
@@ -2030,6 +2171,10 @@
     "v": "萬鎰營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 55 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "陳鴻明建築師事務所",
     "est": false
@@ -2042,6 +2187,10 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "堡佳園建設",
+    "est": false
+   },
    "floors_up": {
     "v": "12 層",
     "est": false
@@ -2050,8 +2199,16 @@
     "v": "3 層",
     "est": false
    },
+   "life_school": {
+    "v": "鶯歌國小(雙語)",
+    "est": false
+   },
    "public_ratio": {
     "v": "32.0%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中、尖山國中",
     "est": false
    }
   },
@@ -2074,6 +2231,10 @@
     "v": "萬代福營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 63 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "林大俊建築師事務所",
     "est": false
@@ -2082,9 +2243,17 @@
     "v": "寶誠建設股份有限公司",
     "est": false
    },
+   "life_school": {
+    "v": "鳳鳴國小",
+    "est": false
+   },
    "public_ratio": {
     "v": "約 32.84%",
     "est": true
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
+    "est": false
    }
   },
   "lat": 24.973787,
@@ -2294,6 +2463,10 @@
  },
  "樂活市": {
   "p": {
+   "builder": {
+    "v": "安全營造",
+    "est": false
+   },
    "life_bus": {
     "v": "L117藍乙線",
     "est": false
@@ -2308,6 +2481,10 @@
    },
    "buildings": {
     "v": "2 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "康百力建設",
     "est": false
    },
    "elevators": {
@@ -2336,6 +2513,10 @@
    },
    "life_school": {
     "v": "市立建國國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "29.96%",
     "est": false
    },
    "life_school_junior": {
@@ -2369,6 +2550,10 @@
     "v": "永裕泰工程股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月 50 元",
+    "est": false
+   },
    "architect": {
     "v": "周劍平建築師事務所",
     "est": false
@@ -2381,6 +2566,10 @@
     "v": "3 棟",
     "est": false
    },
+   "developer": {
+    "v": "海山大地建設",
+    "est": false
+   },
    "floors_up": {
     "v": "14 層",
     "est": false
@@ -2388,12 +2577,25 @@
    "floors_down": {
     "v": "3 層",
     "est": false
+   },
+   "life_school": {
+    "v": "二橋國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "34~36%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "尖山國中",
+    "est": false
    }
   },
   "lat": 24.93939,
   "lng": 121.33703,
   "address": "新北市鶯歌區二橋街1號",
   "district": "鶯歌區",
+  "age_years": 10,
   "households": 91,
   "license_no": "105鶯使字第00282號",
   "onsale_ids": [
@@ -2516,10 +2718,14 @@
   "onsale_ids": [],
   "parking_total": 118
  },
- "立謹綻": {
+ "立瑾綻": {
   "p": {
    "builder": {
     "v": "鴻駿營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "蔡廷芳建築師事務所",
     "est": false
    },
    "base_area": {
@@ -2532,6 +2738,18 @@
    },
    "floors_up": {
     "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "鳳鳴國小(雙語)",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
     "est": false
    }
   },
@@ -2551,6 +2769,10 @@
   "p": {
    "builder": {
     "v": "松銘營造股份有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月 60 元",
     "est": false
    },
    "architect": {
@@ -2584,6 +2806,10 @@
    "public_ratio": {
     "v": "31～35%",
     "est": false
+   },
+   "life_school_junior": {
+    "v": "尖山國中",
+    "est": false
    }
   },
   "lat": 24.942165,
@@ -2609,6 +2835,10 @@
     "v": "新盛嘉工程有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 27 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "聖高地建築師事務所",
     "est": false
@@ -2621,12 +2851,20 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "誠邦國際建設有限公司",
+    "est": false
+   },
    "floors_up": {
     "v": "5 層",
     "est": false
    },
    "floors_down": {
     "v": "0 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "33.5%",
     "est": false
    }
   },
@@ -2644,6 +2882,10 @@
  },
  "蘋果村": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 37 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 635.30 坪",
     "est": false
@@ -2714,6 +2956,12 @@
   "parking_total": 5
  },
  "輕鬆住": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 50 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "lat": 24.952684,
   "lng": 121.351892,
   "address": "鶯歌鎮重慶街13.15.17號",
@@ -2754,6 +3002,14 @@
  },
  "金鳳凰": {
   "p": {
+   "builder": {
+    "v": "國恭工程",
+    "est": false
+   },
+   "architect": {
+    "v": "陳文禮建築師事務所",
+    "est": false
+   },
    "base_area": {
     "v": "約 181.70 坪",
     "est": false
@@ -2762,12 +3018,28 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "玉祥建設",
+    "est": false
+   },
    "floors_up": {
     "v": "12 層",
     "est": false
    },
    "floors_down": {
     "v": "2 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "鶯歌國小(雙語)",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "17~20%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
     "est": false
    }
   },
@@ -2788,6 +3060,10 @@
     "v": "國王營造股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 70 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "黃昇墀建築師事務所",
     "est": false
@@ -2800,12 +3076,28 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "景品建設、景冠機構",
+    "est": false
+   },
    "floors_up": {
     "v": "14 層",
     "est": false
    },
    "floors_down": {
     "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建國國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.02%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
     "est": false
    }
   },
@@ -2864,6 +3156,10 @@
     "v": "國王營造股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 67 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "黃昇墀建築師事務所",
     "est": false
@@ -2874,6 +3170,10 @@
    },
    "buildings": {
     "v": "4 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "景冠建設",
     "est": false
    },
    "elevators": {
@@ -2894,6 +3194,10 @@
    },
    "life_school": {
     "v": "市立鶯歌國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "30.66%",
     "est": false
    },
    "life_school_junior": {
@@ -3015,6 +3319,12 @@
   "onsale_ids": []
  },
  "陶花園": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 31 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "lat": 24.953747,
   "lng": 121.337846,
   "address": "鶯歌鎮鶯桃路129巷21弄2.6~84－(雙)號",
@@ -3093,6 +3403,10 @@
     "v": "宏濱營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月 85 元",
+    "est": false
+   },
    "architect": {
     "v": "呂建勳建築師事務所",
     "est": false
@@ -3101,9 +3415,17 @@
     "v": "定泰建設股份有限公司",
     "est": false
    },
+   "life_school": {
+    "v": "鳳鳴國小(雙語)",
+    "est": false
+   },
    "public_ratio": {
     "v": "約 33.89%",
     "est": true
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
+    "est": false
    }
   },
   "lat": 24.971801,
@@ -3360,6 +3682,10 @@
     "v": "F651",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 52 元（推算：我們經手案件後台登記，3 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "林重陽建築師事務所",
     "est": false
@@ -3398,6 +3724,10 @@
    },
    "life_school": {
     "v": "市立二橋國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.39%",
     "est": false
    },
    "life_school_junior": {
@@ -3501,6 +3831,10 @@
    "life_bus": {
     "v": "851.F651",
     "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 40 元（推算：我們經手案件後台登記，3 筆；汽車位統一扣 500／位）",
+    "est": true
    },
    "base_area": {
     "v": "約 266.48 坪",
@@ -3653,6 +3987,10 @@
     "v": "京富祥營造",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月 70 元",
+    "est": false
+   },
    "architect": {
     "v": "李兆嘉建築師事務所",
     "est": false
@@ -3661,9 +3999,17 @@
     "v": "三發地產",
     "est": false
    },
+   "life_school": {
+    "v": "鳳鳴國小(雙語)",
+    "est": false
+   },
    "public_ratio": {
     "v": "約 33.95%",
     "est": true
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
+    "est": false
    }
   },
   "lat": 24.968248,
@@ -3706,8 +4052,12 @@
   "license_no": "83鶯使字第166號",
   "onsale_ids": []
  },
- "三鶯帝王": {
+ "三鶯第王": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 49 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 426.53 坪",
     "est": false
@@ -3924,6 +4274,18 @@
  },
  "中正新都": {
   "p": {
+   "builder": {
+    "v": "全家福工程",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 59 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
+   "architect": {
+    "v": "國泰建築師事務所",
+    "est": false
+   },
    "base_area": {
     "v": "約 288.59 坪",
     "est": false
@@ -3938,6 +4300,18 @@
    },
    "floors_down": {
     "v": "1 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建國國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "10~11%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
     "est": false
    }
   },
@@ -4014,6 +4388,10 @@
     "v": "協侑營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月 65 元",
+    "est": false
+   },
    "architect": {
     "v": "拓璞聯合建築師事務所",
     "est": false
@@ -4026,12 +4404,28 @@
     "v": "2 棟",
     "est": false
    },
+   "developer": {
+    "v": "佳展建設、寶佳機構",
+    "est": false
+   },
    "floors_up": {
     "v": "14 層",
     "est": false
    },
    "floors_down": {
     "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "二橋國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "31~32%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "尖山國中",
     "est": false
    }
   },
@@ -4168,6 +4562,10 @@
    "builder": {
     "v": "合昱營造股份有限公司",
     "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 77 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
    },
    "architect": {
     "v": "許義明建築師事務所",
@@ -4558,6 +4956,10 @@
     "v": "冠軍營造工程股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 80 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "謝賜賢建築師事務所",
     "est": false
@@ -4570,6 +4972,10 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "大同建設開發",
+    "est": false
+   },
    "floors_up": {
     "v": "19 層",
     "est": false
@@ -4578,8 +4984,16 @@
     "v": "2 層",
     "est": false
    },
+   "life_school": {
+    "v": "昌福國小",
+    "est": false
+   },
    "public_ratio": {
     "v": "33.9%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
     "est": false
    }
   },
@@ -4626,6 +5040,12 @@
   "parking_total": 15
  },
  "台北新都": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 35 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "address": "桃園區桃鶯路296巷16號4樓",
   "district": "桃園區",
   "license_no": "(82)桃縣建使字第00593號",
@@ -4641,6 +5061,10 @@
    },
    "buildings": {
     "v": "26 棟（2 幢）",
+    "est": false
+   },
+   "developer": {
+    "v": "昌龍建設",
     "est": false
    },
    "floors_up": {
@@ -4666,6 +5090,10 @@
  },
  "合雄新站": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 77 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "elevators": {
     "v": "2",
     "est": false
@@ -4779,6 +5207,10 @@
    "builder": {
     "v": "萬代福營造有限公司",
     "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 53 元（推算：我們經手案件後台登記，3 筆；汽車位統一扣 500／位）",
+    "est": true
    },
    "architect": {
     "v": "閤康聯合建築師事務所",
@@ -4955,8 +5387,24 @@
  },
  "四季陽光": {
   "p": {
+   "builder": {
+    "v": "台成營造",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 38 元（推算：我們經手案件後台登記，4 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
+   "architect": {
+    "v": "國泰建築師事務所",
+    "est": false
+   },
    "buildings": {
     "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "麥當勞建設",
     "est": false
    },
    "floors_up": {
@@ -4965,6 +5413,18 @@
    },
    "floors_down": {
     "v": "1 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "昌福國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "21.49%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
     "est": false
    }
   },
@@ -5141,6 +5601,10 @@
     "v": "宏鎰工程股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 40 元（推算：我們經手案件後台登記，4 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "王明勝建築師事務所",
     "est": false
@@ -5223,6 +5687,10 @@
     "v": "協泰營造股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月 70 元",
+    "est": false
+   },
    "architect": {
     "v": "賴良政建築師事務所",
     "est": false
@@ -5235,12 +5703,20 @@
     "v": "6 棟",
     "est": false
    },
+   "developer": {
+    "v": "鴻光開發建設",
+    "est": false
+   },
    "floors_up": {
     "v": "14 層",
     "est": false
    },
    "floors_down": {
     "v": "3 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "35%",
     "est": false
    }
   },
@@ -5387,6 +5863,12 @@
   "parking_total": 30
  },
  "富貴及第": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 49 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "district": "三峽區",
   "onsale_ids": [
    "7172807"
@@ -5394,8 +5876,24 @@
  },
  "富貴吉祥": {
   "p": {
+   "builder": {
+    "v": "李仲記工程",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 41 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
+   "architect": {
+    "v": "許烈嘉建築師事務所",
+    "est": false
+   },
    "buildings": {
     "v": "3 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "名凱建設",
     "est": false
    },
    "floors_up": {
@@ -5404,6 +5902,18 @@
    },
    "floors_down": {
     "v": "2 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建國國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "9.88%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
     "est": false
    }
   },
@@ -5483,6 +5993,10 @@
     "v": "宏裕營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 65 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "富昱建築師事務所",
     "est": false
@@ -5510,9 +6024,7 @@
   "district": "鶯歌區",
   "households": 45,
   "license_no": "105鶯使字第00334號",
-  "onsale_ids": [
-   "6856763"
-  ],
+  "onsale_ids": [],
   "parking_total": 46
  },
  "寶錸大廈": {
@@ -5811,9 +6323,17 @@
     "v": "悅大建設股份有限公司（海悅國際開發）",
     "est": false
    },
+   "life_school": {
+    "v": "鳳鳴國小(雙語)",
+    "est": false
+   },
    "public_ratio": {
     "v": "約 36.61%",
     "est": true
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
+    "est": false
    }
   },
   "lat": 24.972967,
@@ -6104,6 +6624,10 @@
  },
  "新御花園": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 33 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 378.83 坪",
     "est": false
@@ -6232,9 +6756,17 @@
     "v": "景程建設股份有限公司",
     "est": false
    },
+   "life_school": {
+    "v": "鳳鳴國小(雙語)",
+    "est": false
+   },
    "public_ratio": {
     "v": "約 33.20%",
     "est": true
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
+    "est": false
    }
   },
   "lat": 24.972465,
@@ -6281,6 +6813,10 @@
  },
  "智慧龍門": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 40 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "buildings": {
     "v": "1 棟",
     "est": false
@@ -6449,6 +6985,10 @@
  },
  "歡喜就好": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 45 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "buildings": {
     "v": "1 棟",
     "est": false
@@ -6539,6 +7079,12 @@
   "parking_total": 7
  },
  "福利旺A.B": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 37 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "district": "三峽區",
   "onsale_ids": [
    "7511143"
@@ -6595,6 +7141,10 @@
  },
  "第一花園": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 28 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "public_ratio": {
     "v": "10.2%",
     "est": true
@@ -6849,6 +7399,10 @@
     "v": "長佑營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 92 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "江繼明建築師事務所",
     "est": false
@@ -6861,12 +7415,20 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "華登建設股份有限公司",
+    "est": false
+   },
    "floors_up": {
     "v": "15 層",
     "est": false
    },
    "floors_down": {
     "v": "2 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.98%",
     "est": false
    }
   },
@@ -6885,6 +7447,10 @@
  },
  "藝品世家": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 24 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 650.38 坪",
     "est": false
@@ -6943,6 +7509,12 @@
   "onsale_ids": []
  },
  "豐田大郡": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 73 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "address": "桃園區莊敬路一段210巷1號",
   "district": "桃園區",
   "license_no": "(86)桃縣建使字第00102號",
@@ -6986,8 +7558,20 @@
     "v": "頌揚營造股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月 70 元",
+    "est": false
+   },
    "architect": {
     "v": "王銘鴻建築師事務所",
+    "est": false
+   },
+   "life_school": {
+    "v": "鳳鳴國小(雙語)",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
     "est": false
    }
   },
@@ -7096,6 +7680,10 @@
     "v": "大業工程股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 40 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "丁茂盛建築師事務所",
     "est": false
@@ -7108,6 +7696,10 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "豐采建業",
+    "est": false
+   },
    "floors_up": {
     "v": "7 層",
     "est": false
@@ -7115,12 +7707,25 @@
    "floors_down": {
     "v": "1 層",
     "est": false
+   },
+   "life_school": {
+    "v": "鶯歌國小(雙語)",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.60%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
+    "est": false
    }
   },
   "lat": 24.956172,
   "lng": 121.353455,
   "address": "新北市鶯歌區行政路89號等",
   "district": "鶯歌區",
+  "age_years": 12,
   "households": 14,
   "license_no": "104鶯使字第00115號",
   "onsale_ids": [
@@ -7322,6 +7927,10 @@
     "v": "國王營造股份有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月 65 元",
+    "est": false
+   },
    "architect": {
     "v": "黃昇墀建築師事務所",
     "est": false
@@ -7334,12 +7943,28 @@
     "v": "3 棟（2 幢）",
     "est": false
    },
+   "developer": {
+    "v": "景冠建設",
+    "est": false
+   },
    "floors_up": {
     "v": "13 層",
     "est": false
    },
    "floors_down": {
     "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "鶯歌國小(雙語)",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.49%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "尖山國中",
     "est": false
    }
   },
@@ -7436,6 +8061,10 @@
     "v": "銘晟營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 56 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "何熊崇建築師事務所",
     "est": false
@@ -7448,6 +8077,10 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "鋒勳建設",
+    "est": false
+   },
    "floors_up": {
     "v": "13 層",
     "est": false
@@ -7455,12 +8088,25 @@
    "floors_down": {
     "v": "3 層",
     "est": false
+   },
+   "life_school": {
+    "v": "鶯歌國小(雙語)",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
+    "est": false
    }
   },
   "lat": 24.956131,
   "lng": 121.352981,
   "address": "新北市鶯歌區行政路65號等",
   "district": "鶯歌區",
+  "age_years": 9,
   "households": 52,
   "license_no": "106鶯使字第00483號",
   "onsale_ids": [
@@ -7472,6 +8118,10 @@
   "p": {
    "builder": {
     "v": "宏林營造廠股份有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月 85 元",
     "est": false
    },
    "architect": {
@@ -7486,6 +8136,10 @@
     "v": "2 棟",
     "est": false
    },
+   "developer": {
+    "v": "長虹建設",
+    "est": false
+   },
    "floors_up": {
     "v": "22 層",
     "est": false
@@ -7493,12 +8147,25 @@
    "floors_down": {
     "v": "5 層",
     "est": false
+   },
+   "life_school": {
+    "v": "建國國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.75%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
+    "est": false
    }
   },
   "lat": 24.95663,
   "lng": 121.348802,
   "address": "新北市鶯歌區中山路151號2樓等",
   "district": "鶯歌區",
+  "age_years": 9,
   "households": 196,
   "license_no": "106鶯使字第00587號",
   "onsale_ids": [
@@ -7509,6 +8176,10 @@
  },
  "阿鴻當家": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 36 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 2393.68 坪",
     "est": false
@@ -7600,6 +8271,10 @@
  },
  "雙喜臨門": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 31 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "buildings": {
     "v": "1 棟",
     "est": false
@@ -7626,12 +8301,20 @@
  },
  "高峰園墅": {
   "p": {
+   "builder": {
+    "v": "嘉益營造",
+    "est": false
+   },
    "base_area": {
     "v": "約 891.16 坪",
     "est": false
    },
    "buildings": {
     "v": "30 棟（3 幢）",
+    "est": false
+   },
+   "developer": {
+    "v": "大瑾建設",
     "est": false
    },
    "floors_up": {
@@ -7906,6 +8589,10 @@
  },
  "龍比金鑽": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 45 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 224.72 坪",
     "est": false
@@ -7936,8 +8623,28 @@
  },
  "龍鳳呈祥": {
   "p": {
+   "builder": {
+    "v": "冠昇營造",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 23 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
+   "architect": {
+    "v": "林長勳建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 365 坪",
+    "est": false
+   },
    "buildings": {
     "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "宏奕建設",
     "est": false
    },
    "floors_up": {
@@ -7946,6 +8653,18 @@
    },
    "floors_down": {
     "v": "1 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "二橋國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "20~21%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "尖山國中",
     "est": false
    }
   },
@@ -7965,6 +8684,12 @@
   ]
  },
  "龍鳳天地": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 47 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "address": "桃園區樹仁三街103巷28號",
   "district": "桃園區",
   "license_no": "(93)桃縣工建使字第桃01175號",
@@ -8124,6 +8849,12 @@
   "parking_total": 83
  },
  "中正新天地": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 39 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "lat": 24.95422,
   "lng": 121.338673,
   "address": "鶯歌鎮鶯桃路97巷1~18號1~9樓",
@@ -8177,6 +8908,12 @@
   "parking_total": 21
  },
  "別墅唐寧街": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 41 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "lat": 24.95458,
   "lng": 121.340131,
   "address": "鶯歌鎮永明街60巷58弄28號",
@@ -8251,6 +8988,10 @@
    },
    "buildings": {
     "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "法邑建設有限公司、君邑建設",
     "est": false
    },
    "floors_up": {
@@ -8513,6 +9254,12 @@
   "parking_total": 155
  },
  "皇翔峇里島": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 69 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "district": "三峽區",
   "onsale_ids": []
  },
@@ -8746,6 +9493,12 @@
   ]
  },
  "山水綠庭 - 1": {
+  "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 50 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   }
+  },
   "lat": 24.967088,
   "lng": 121.332597,
   "address": "鶯歌鎮永福街1.5－1~6號",
@@ -8861,6 +9614,10 @@
     "v": "10 棟（2 幢）",
     "est": false
    },
+   "developer": {
+    "v": "華登建設",
+    "est": false
+   },
    "floors_up": {
     "v": "5 層",
     "est": false
@@ -8868,12 +9625,21 @@
    "floors_down": {
     "v": "1 層",
     "est": false
+   },
+   "life_school": {
+    "v": "鶯歌國小(雙語)",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中、尖山國中",
+    "est": false
    }
   },
   "lat": 24.949517,
   "lng": 121.347423,
   "address": "新北市鶯歌區尖山路86巷15號等",
   "district": "鶯歌區",
+  "age_years": 13,
   "households": 13,
   "license_no": "103鶯使字第027號",
   "onsale_ids": [
@@ -9114,12 +9880,28 @@
  },
  "安家凱薩會館": {
   "p": {
+   "builder": {
+    "v": "王工南營造",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 56 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
+   "architect": {
+    "v": "賴良政建築師事務所",
+    "est": false
+   },
    "base_area": {
     "v": "約 939.87 坪",
     "est": false
    },
    "buildings": {
     "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "安家國際企業",
     "est": false
    },
    "floors_up": {
@@ -9130,8 +9912,16 @@
     "v": "2 層",
     "est": false
    },
+   "life_school": {
+    "v": "二橋國小",
+    "est": false
+   },
    "public_ratio": {
     "v": "29.2%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "尖山國中",
     "est": false
    }
   },
@@ -9206,6 +9996,10 @@
     "v": "長佑營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 63 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "謝樹林建築師事務所",
     "est": false
@@ -9218,12 +10012,20 @@
     "v": "1 棟",
     "est": false
    },
+   "developer": {
+    "v": "竣園開發建設有限公司",
+    "est": false
+   },
    "floors_up": {
     "v": "9 層",
     "est": false
    },
    "floors_down": {
     "v": "2 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.34%",
     "est": false
    }
   },
@@ -9325,6 +10127,10 @@
     "v": "森碁營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 75 元（推算：我們經手案件後台登記，2 筆；汽車位統一扣 500／位）",
+    "est": true
+   },
    "architect": {
     "v": "廖錦盈建築師事務所",
     "est": false
@@ -9333,9 +10139,17 @@
     "v": "文森建設股份有限公司（森聯機構）",
     "est": false
    },
+   "life_school": {
+    "v": "鳳鳴國小(雙語)",
+    "est": false
+   },
    "public_ratio": {
     "v": "約 31.81%",
     "est": true
+   },
+   "life_school_junior": {
+    "v": "鳳鳴國中",
+    "est": false
    }
   },
   "lat": 24.968482,
@@ -9373,6 +10187,10 @@
     "v": "16 棟（4 幢）",
     "est": false
    },
+   "developer": {
+    "v": "華登建設",
+    "est": false
+   },
    "floors_up": {
     "v": "5 層",
     "est": false
@@ -9386,6 +10204,7 @@
   "lng": 121.345244,
   "address": "新北市鶯歌區育智路25號",
   "district": "鶯歌區",
+  "age_years": 15,
   "households": 16,
   "license_no": "100鶯使字第567號",
   "onsale_ids": [
@@ -9573,12 +10392,20 @@
  },
  "紅透天花園別墅": {
   "p": {
+   "mgmt_fee": {
+    "v": "每坪每月約 24 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 2066.98 坪",
     "est": false
    },
    "buildings": {
     "v": "83 棟（7 幢）",
+    "est": false
+   },
+   "developer": {
+    "v": "興揚建設股份有限公司",
     "est": false
    },
    "floors_up": {
@@ -9834,6 +10661,10 @@
     "v": "D651",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月約 34 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "buildings": {
     "v": "1 棟",
     "est": false
@@ -9954,6 +10785,14 @@
  },
  "豐采人生 - Ｂ區": {
   "p": {
+   "builder": {
+    "v": "大業工程",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 41 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
+   },
    "base_area": {
     "v": "約 431.97 坪",
     "est": false
@@ -9975,6 +10814,7 @@
   "lng": 121.339316,
   "address": "鶯歌鎮中正三路福德巷2弄17號3樓",
   "district": "鶯歌區",
+  "age_years": 21,
   "households": 39,
   "license_no": "95鶯使字第0037號",
   "onsale_ids": [
@@ -10028,12 +10868,24 @@
     "v": "36 棟（8 幢）",
     "est": false
    },
+   "developer": {
+    "v": "華登建設",
+    "est": false
+   },
    "floors_up": {
     "v": "6 層",
     "est": false
    },
    "floors_down": {
     "v": "1 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建國國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "鶯歌國中",
     "est": false
    }
   },
@@ -10054,6 +10906,10 @@
    "life_bus": {
     "v": "908.910.F628",
     "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 65 元（推算：我們經手案件後台登記，1 筆，僅一筆待下一筆對照；汽車位統一扣 500／位）",
+    "est": true
    },
    "elevators": {
     "v": "1",
@@ -10175,6 +11031,10 @@
     "v": "洛城營造有限公司",
     "est": false
    },
+   "mgmt_fee": {
+    "v": "每坪每月 55 元",
+    "est": false
+   },
    "architect": {
     "v": "閤康聯合建築師事務所",
     "est": false
@@ -10187,6 +11047,10 @@
     "v": "4 棟（2 幢）",
     "est": false
    },
+   "developer": {
+    "v": "合嘉建設",
+    "est": false
+   },
    "floors_up": {
     "v": "15 層",
     "est": false
@@ -10195,8 +11059,16 @@
     "v": "4 層",
     "est": false
    },
+   "life_school": {
+    "v": "鶯歌國小(雙語)、二橋國小",
+    "est": false
+   },
    "public_ratio": {
     "v": "32.0%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "尖山國中",
     "est": false
    }
   },
