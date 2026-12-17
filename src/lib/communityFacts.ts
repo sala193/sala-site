@@ -34,7 +34,7 @@ export function isRich(f: Facts): boolean {
 
 const unclear = /591|永慶|樂屋|後台|待確認|推算：/;
 /** 取 profile 的值：夾帶多來源或內部說明的不輸出 */
-function pv(f: Facts, key: string, cutParen = false): { v: string; est: boolean } | null {
+export function pv(f: Facts, key: string, cutParen = false): { v: string; est: boolean } | null {
   const o = f.p?.[key];
   if (!o?.v) return null;
   const v = (cutParen ? o.v.split('（')[0] : o.v).trim();
@@ -95,4 +95,10 @@ export function summaryOf(name: string, f: Facts): string {
     f.parking_total ? `${f.parking_total} 個車位` : '',
   ].filter(Boolean);
   return `${name}社區資料：${parts.join('、')}。目前在售案件、建商營造與生活機能一頁看完。`;
+}
+
+/** 莎拉開箱文的社區名（例：森睦）對應資料庫裡的社區名（例：森聯LIFE森睦）：名稱相同，或資料庫名稱包含它 */
+export function factsKeyFor(name: string): string | undefined {
+  if (allFacts[name]) return name;
+  return Object.keys(allFacts).find((k) => k.includes(name));
 }

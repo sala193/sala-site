@@ -2,12 +2,12 @@
 import { getCollection } from 'astro:content';
 import CommunityLayout from '../../layouts/CommunityLayout.astro';
 import CommunityFactsPage from '../../components/CommunityFactsPage.astro';
-import { allFacts, isRich, slugOf } from '../../lib/communityFacts';
+import { allFacts, isRich, slugOf, factsKeyFor } from '../../lib/communityFacts';
 
 // 兩種頁面：①莎拉親筆的開箱文（src/content/communities）②只有資料卡的社區（後台資料庫，資料夠多才做）
 export async function getStaticPaths() {
   const communities = await getCollection('communities');
-  const written = new Set(communities.map((c) => c.data.community_name));
+  const written = new Set(communities.map((c) => factsKeyFor(c.data.community_name)).filter(Boolean));
   const cards = Object.entries(allFacts)
     .filter(([name, f]) => !written.has(name) && isRich(f))
     .map(([name, facts]) => ({ params: { slug: slugOf(name) }, props: { name, facts } }));

@@ -1,71 +1,121 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import CommunityCard from '../../components/CommunityCard.astro';
+import CommunityTile from '../../components/CommunityTile.astro';
 import { getCollection } from 'astro:content';
-import { allFacts, isRich, slugOf } from '../../lib/communityFacts';
+import { allFacts, isRich, slugOf, factsKeyFor } from '../../lib/communityFacts';
+import { cardInfoOf } from '../../lib/communityCards';
 
-const all = await getCollection('communities');
-const regions = [...new Set(all.map((c) => c.data.region))];
+const written = await getCollection('communities');
+const writtenKeys = new Set(written.map((c) => factsKeyFor(c.data.community_name)).filter(Boolean));
 
-// 只有資料卡的社區（莎拉還沒寫開箱文的）：依行政區分組，有在售的排前面
-const written = new Set(all.map((c) => c.data.community_name));
-const cardList = Object.entries(allFacts)
-  .filter(([name, f]) => !written.has(name) && isRich(f))
-  .map(([name, f]) => ({ name, f, onsale: f.onsale_ids.length }));
-const districts = [...new Set(cardList.map((c) => c.f.district || '其他'))].sort((a, b) => cardList.filter((c) => (c.f.district || '其他') === b).length - cardList.filter((c) => (c.f.district || '其他') === a).length);
+// 一張卡片一個社區：莎拉親筆開箱文的社區排最前面，其餘依在售件數、戶數排
+const tiles = [
+  ...written.map((c) => {
+    const f = allFacts[factsKeyFor(c.data.community_name) || ''];
+    return { name: c.data.community_name, href: `/communities/${c.slug}`, facts: f, info: cardInfoOf(f), written: true, cover: c.data.cover_image || '' };
+  }),
+  ...Object.entries(allFacts)
+    .filter(([name, f]) => !writtenKeys.has(name) && isRich(f))
+    .map(([name, f]) => ({ name, href: `/communities/${slugOf(name)}`, facts: f, info: cardInfoOf(f), written: false, cover: '' })),
+].sort(
+  (a, b) =>
+    Number(b.written) - Number(a.written) ||
+    b.info.items.length - a.info.items.length ||
+    (b.facts?.households || 0) - (a.facts?.households || 0)
+);
+
+const districts = [...new Set(tiles.map((t) => t.facts?.district).filter(Boolean))] as string[];
+districts.sort((a, b) => tiles.filter((t) => t.facts?.district === b).length - tiles.filter((t) => t.facts?.district === a).length);
+const totalOnsale = tiles.reduce((s, t) => s + t.info.items.length, 0);
 ---
-<BaseLayout title="社區資料庫" description="蔡莎拉整理的鶯歌、鳳鳴社區完整介紹，物件會下架，社區介紹會留下來。">
-  <section class="section">
+<BaseLayout title="社區資料庫" description="鶯歌、鳳鳴與周邊社區一張卡片一個社區：戶數、屋齡、車位、目前在售的房子，蔡莎拉整理。">
+  <section class="section cdb">
     <div class="container">
       <h1>社區資料庫</h1>
       <p class="section-lead">
-        每個社區一個永久頁面，收錄基本資料、生活機能、實價行情，跟蔡莎拉實際帶看的第一手觀察。
+        一張卡片一個社區。戶數、屋齡、建商、車位、目前在售的房子，點進去一頁看完；標「莎拉開箱」的，是我親自走過、寫過的社區。
       </p>
 
-      {regions.map((region) => {
-        const items = all.filter((c) => c.data.region === region);
-        return (
-          <div style="margin-bottom: 48px;">
-            <h2>{region}</h2>
-            <div class="grid">
-              {items.map((c) => (
-                <CommunityCard
-                  slug={c.slug}
-                  community_name={c.data.community_name}
-                  region={c.data.region}
-                  cover_image={c.data.cover_image}
-                />
-              ))}
-            </div>
-          </div>
-        );
-      })}
-
-      {cardList.length > 0 && (
-        <div style="margin-bottom: 48px;">
-          <h2>更多社區資料卡</h2>
-          <p class="section-lead">每個社區一頁：戶數、屋齡、建商、車位、生活機能，以及目前在售的房子。</p>
-          {districts.map((dist) => {
-            const list = cardList.filter((c) => (c.f.district || '其他') === dist).sort((a, b) => b.onsale - a.onsale || a.name.localeCompare(b.name, 'zh-TW'));
-            return (
-              <details open={list.length <= 40} style="margin-bottom: 16px;">
-                <summary style="cursor: pointer; font-weight: 700; padding: 8px 0;">{dist}（{list.length} 個社區）</summary>
-                <ul style="display: flex; flex-wrap: wrap; gap: 8px 12px; list-style: none; padding: 0; margin: 8px 0 0;">
-                  {list.map((c) => (
-                    <li>
-                      <a href={`/communities/${slugOf(c.name)}`}>
-                        {c.name}{c.onsale > 0 && <span style="color: var(--text-soft); font-size: 0.85rem;">（在售 {c.onsale}）</span>}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            );
-          })}
+      <div class="cdb-tools">
+        <input id="cdb-q" type="search" placeholder="輸入社區名稱，例如：景程禾雅" aria-label="搜尋社區" />
+        <div class="cdb-chips" role="group" aria-label="行政區">
+          <button type="button" class="chip on" data-d="">全部 {tiles.length}</button>
+          {districts.map((d) => <button type="button" class="chip" data-d={d}>{d} {tiles.filter((t) => t.facts?.district === d).length}</button>)}
         </div>
-      )}
+        <label class="cdb-only"><input id="cdb-only" type="checkbox" /> 只看目前有在售（共 {totalOnsale} 件）</label>
+      </div>
 
-      {all.length === 0 && <p style="color: var(--text-soft);">社區內容準備中，敬請期待。</p>}
+      <p id="cdb-count" class="cdb-count"></p>
+      <div class="cdb-grid" id="cdb-grid">
+        {tiles.map((t) => <CommunityTile name={t.name} href={t.href} facts={t.facts} info={t.info} written={t.written} cover={t.cover} />)}
+      </div>
+      <div class="cdb-more"><button type="button" id="cdb-more" class="btn btn-outline">顯示更多社區</button></div>
+      <p id="cdb-empty" class="cdb-empty" hidden>找不到符合的社區。你想了解的社區沒在這裡，直接 LINE 告訴莎拉，我幫你查。</p>
     </div>
   </section>
+
+  <script is:inline>
+    (function () {
+      var PAGE = 36;
+      var grid = document.getElementById('cdb-grid');
+      var tiles = Array.prototype.slice.call(grid.children);
+      var q = document.getElementById('cdb-q');
+      var only = document.getElementById('cdb-only');
+      var chips = Array.prototype.slice.call(document.querySelectorAll('.cdb-chips .chip'));
+      var more = document.getElementById('cdb-more');
+      var count = document.getElementById('cdb-count');
+      var empty = document.getElementById('cdb-empty');
+      var district = '';
+      var shown = PAGE;
+      function render() {
+        var kw = q.value.trim().toLowerCase();
+        var hit = tiles.filter(function (t) {
+          if (district && t.dataset.district !== district) return false;
+          if (only.checked && Number(t.dataset.onsale) < 1) return false;
+          if (kw && t.dataset.name.toLowerCase().indexOf(kw) < 0) return false;
+          return true;
+        });
+        tiles.forEach(function (t) { t.style.display = 'none'; });
+        hit.slice(0, shown).forEach(function (t) { t.style.display = ''; });
+        count.textContent = '共 ' + hit.length + ' 個社區';
+        more.parentNode.style.display = hit.length > shown ? '' : 'none';
+        empty.hidden = hit.length > 0;
+      }
+      function reset() { shown = PAGE; render(); }
+      q.addEventListener('input', reset);
+      only.addEventListener('change', reset);
+      chips.forEach(function (c) {
+        c.addEventListener('click', function () {
+          chips.forEach(function (x) { x.classList.remove('on'); });
+          c.classList.add('on');
+          district = c.dataset.d;
+          reset();
+        });
+      });
+      more.addEventListener('click', function () { shown += PAGE; render(); });
+      render();
+    })();
+  </script>
 </BaseLayout>
+
+<style>
+  .cdb-tools { display: grid; gap: 14px; margin: 8px 0 18px; }
+  #cdb-q {
+    width: 100%; max-width: 460px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 999px;
+    font: inherit; background: var(--white);
+  }
+  #cdb-q:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
+  .cdb-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip {
+    font: inherit; font-size: .9rem; padding: 6px 16px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--white); color: var(--ink);
+  }
+  .chip.on { background: var(--ink); color: var(--gold-soft); border-color: var(--ink); font-weight: 700; }
+  .cdb-only { font-size: .92rem; color: var(--text-soft); cursor: pointer; }
+  .cdb-count { color: var(--text-soft); font-size: .9rem; margin-bottom: 14px; }
+  .cdb-grid { display: grid; gap: 22px; grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .cdb-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+  @media (max-width: 520px) { .cdb-grid { gap: 10px; } }
+  .cdb-more { text-align: center; margin-top: 28px; }
+  .cdb-empty { text-align: center; color: var(--text-soft); margin-top: 24px; }
+</style>

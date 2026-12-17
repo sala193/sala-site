@@ -1,20 +1,31 @@
 ---
-// 只有「社區資料卡」的社區頁（沒有莎拉親筆開箱文的社區）。資料來源與規則見 src/lib/communityFacts.ts。
-// 這一頁只放事實：不寫「可以買嗎」這類看法；莎拉寫了開箱文的社區，用 src/content/communities 的文章頁。
+// 只有「社區資料卡」的社區頁（莎拉還沒寫開箱文的社區）。這一頁只放事實，不寫「可以買嗎」這類看法；
+// 莎拉寫了開箱文的社區，用 src/content/communities 的文章頁。資料來源與規則見 src/lib/communityFacts.ts。
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SOURCE_NOTICE } from '../lib/pageNotice';
-import { rowsOf, lifeRowsOf, summaryOf, type Facts } from '../lib/communityFacts';
+import { rowsOf, lifeRowsOf, summaryOf, pv, type Facts } from '../lib/communityFacts';
+import { cardInfoOf, metaLine } from '../lib/communityCards';
 import { photosOf, titleOf, priceParts, roadOf, districtOf } from '../lib/store';
-import listings from '../data/listings.json';
 
 const { name, facts } = Astro.props as { name: string; facts: Facts };
-const rows = rowsOf(facts);
-const life = lifeRowsOf(facts);
+const info = cardInfoOf(facts);
+const items = info.items;
 const summary = summaryOf(name, facts);
+const addrRest = (facts.address || '').replace(/^.*?[市縣]/, '').replace(/^.{1,3}?[區鄉鎮市]/, '');
 
-// 在售案件：資料庫說這個社區有哪些永慶編號，再對照官網店鋪清單（沒進店鋪的，例如屋主不要廣告的，不顯示）
-const byId = new Map((listings as any[]).map((i) => [String(i.id), i]));
-const items = facts.onsale_ids.map((id) => byId.get(String(id))).filter(Boolean) as any[];
+// 大數字格：最多四格，有資料的才出現
+const stats: { n: string; u: string; l: string }[] = [];
+if (facts.households) stats.push({ n: String(facts.households), u: '戶', l: '總戶數' });
+if (facts.age_years != null) stats.push({ n: facts.age_years < 1 ? '< 1' : String(facts.age_years), u: '年', l: '屋齡（約）' });
+if (facts.parking_total) stats.push({ n: String(facts.parking_total), u: '個', l: '車位' });
+const pr = pv(facts, 'public_ratio');
+if (pr) stats.push({ n: pr.v.replace(/^約\s*/, '').replace('%', ''), u: '%', l: pr.est ? '公設比（推算）' : '公設比' });
+
+// 社區檔案：小卡片，一格一項
+const rows = rowsOf(facts).filter((r) => !['區域', '戶數', '屋齡', '車位', '公設比'].includes(r.label));
+const life = lifeRowsOf(facts);
+const hero = info.cover;
+const mapUrl = facts.lat && facts.lng ? `https://www.google.com/maps/search/?api=1&query=${facts.lat},${facts.lng}` : '';
 
 const placeSchema = {
   '@context': 'https://schema.org',
@@ -22,73 +33,160 @@ const placeSchema = {
   name,
   address: facts.address,
   ...(facts.lat && facts.lng ? { geo: { '@type': 'GeoCoordinates', latitude: facts.lat, longitude: facts.lng } } : {}),
-  additionalProperty: rows.map((r) => ({ '@type': 'PropertyValue', name: r.label, value: r.value })),
+  additionalProperty: rowsOf(facts).map((r) => ({ '@type': 'PropertyValue', name: r.label, value: r.value })),
 };
 ---
 <BaseLayout title={`${name}｜${facts.district || ''}社區資料與在售房屋`} description={summary}>
-  <article class="section">
-    <div class="container article-layout">
-      <div class="prose">
-        <p class="card-region">{facts.district}．社區資料</p>
+  <section class="cf-hero">
+    <div class="container cf-hero-in">
+      <div class="cf-hero-text">
+        <a class="cf-back" href="/communities">← 社區資料庫</a>
+        <p class="cf-place">{facts.district}{addrRest ? `・${addrRest}` : ''}</p>
         <h1>{name}</h1>
-        <p style="color: var(--text-soft); font-size: 0.95rem;">{summary}</p>
+        <p class="cf-meta">{metaLine(facts)}</p>
+        <div class="cf-hero-actions">
+          <a class="btn btn-line" href="https://line.me/ti/p/@saLa193" target="_blank" rel="noopener">LINE 問莎拉 {name}</a>
+          {mapUrl && <a class="btn btn-outline-light" href={mapUrl} target="_blank" rel="noopener">在地圖上看</a>}
+        </div>
+      </div>
+      <div class="cf-hero-photo">
+        {hero ? <img src={hero} alt={`${name}在售案件照片`} decoding="async" /> : (
+          <svg viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 66h104M20 66V28l16-8v46M36 66V14l22-8v60M58 66V30l20-6v42M78 66V38l18-6v34" />
+          </svg>
+        )}
+      </div>
+    </div>
+  </section>
 
-        <h2>{name}目前在售</h2>
-        {items.length > 0 ? (
-          <div class="grid">
-            {items.map((it) => {
-              const [pn, pu] = priceParts(it.price);
-              const cover = photosOf(it)[0] || '';
-              const spec = [it.type, it.rooms, it.buildingPing || it.landPing ? `${it.buildingPing || it.landPing} 坪` : ''].filter(Boolean).join('｜');
-              return (
-                <a class="card" href={`/p/${it.id}`}>
-                  <div class="card-media">{cover ? <img src={cover} alt={titleOf(it)} loading="lazy" decoding="async" /> : '照片整理中'}</div>
-                  <div class="card-body">
-                    <p class="card-region">{districtOf(it)}{roadOf(it) ? `・${roadOf(it)}` : ''}</p>
-                    <h3>{titleOf(it)}</h3>
-                    <p>{spec}</p>
-                    <p><strong>{pn}</strong> {pu}</p>
-                  </div>
-                </a>
-              );
-            })}
+  <section class="section cf-body">
+    <div class="container">
+      {stats.length > 0 && (
+        <div class="cf-stats" style={`--n:${stats.length}`}>
+          {stats.map((s) => (
+            <div class="cf-stat"><p class="cf-stat-n">{s.n}<small>{s.u}</small></p><p class="cf-stat-l">{s.l}</p></div>
+          ))}
+        </div>
+      )}
+
+      <h2 class="cf-h">目前在售{items.length > 0 && <span class="cf-count">{items.length} 件</span>}</h2>
+      {items.length > 0 ? (
+        <div class="cf-listings">
+          {items.map((it) => {
+            const [pn, pu] = priceParts(it.price);
+            const cover = photosOf(it)[0] || '';
+            const spec = [it.type, it.rooms, it.buildingPing || it.landPing ? `${it.buildingPing || it.landPing} 坪` : ''].filter(Boolean).join('｜');
+            return (
+              <a class="cf-item" href={`/p/${it.id}`}>
+                <div class="cf-item-media">{cover ? <img src={cover} alt={titleOf(it)} loading="lazy" decoding="async" /> : <span>照片整理中</span>}</div>
+                <div class="cf-item-body">
+                  <p class="cf-item-place">{districtOf(it)}{roadOf(it) ? `・${roadOf(it)}` : ''}</p>
+                  <h3>{titleOf(it)}</h3>
+                  <p class="cf-item-spec">{spec}</p>
+                  <p class="cf-item-price"><strong>{pn}</strong>{pu}</p>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      ) : (
+        <div class="cf-none">
+          <p>目前沒有這個社區的在售案件。</p>
+          <p>想等有人釋出時第一時間知道，加 LINE 跟莎拉說一聲，有符合的我先通知你。</p>
+        </div>
+      )}
+
+      {rows.length > 0 && (
+        <>
+          <h2 class="cf-h">社區檔案</h2>
+          <div class="cf-files">
+            {rows.map((r) => <div class="cf-file"><p class="cf-file-l">{r.label}</p><p class="cf-file-v">{r.value}</p></div>)}
           </div>
-        ) : (
-          <p>目前沒有這個社區的在售案件。想等有人釋出時第一時間通知你，加 LINE 跟莎拉說一聲。</p>
-        )}
+        </>
+      )}
 
-        {life.length > 0 && (
-          <>
-            <h2>生活機能</h2>
-            <dl class="facts-dl">
-              {life.map((r) => <div class="row"><dt>{r.label}</dt><dd>{r.value}</dd></div>)}
-            </dl>
-          </>
-        )}
+      {life.length > 0 && (
+        <>
+          <h2 class="cf-h">生活機能</h2>
+          <div class="cf-files">
+            {life.map((r) => <div class="cf-file"><p class="cf-file-l">{r.label}</p><p class="cf-file-v">{r.value}</p></div>)}
+          </div>
+        </>
+      )}
 
-        <p class="page-notice">{SOURCE_NOTICE}</p>
+      <div class="cf-cta">
+        <div>
+          <h3>想買或想賣 {name}？</h3>
+          <p>行情、稅費、貸款、帶看，莎拉一起幫你看。</p>
+        </div>
+        <div class="cf-cta-btns">
+          <a class="btn btn-line" href="https://line.me/ti/p/@saLa193" target="_blank" rel="noopener">我想買 {name}</a>
+          <a class="btn btn-outline-light" href="/contact">我有 {name} 要出售</a>
+        </div>
       </div>
 
-      <aside>
-        <div class="info-card">
-          <h3 style="margin-bottom: 14px;">{name}．社區資訊</h3>
-          <dl>
-            {rows.map((r) => <div class="row"><dt>{r.label}</dt><dd>{r.value}</dd></div>)}
-          </dl>
-        </div>
-
-        <div class="info-card" style="margin-top: 20px; text-align: center;">
-          <p style="margin-bottom: 14px; font-weight: 700;">關注這個社區？</p>
-          <a class="btn btn-line" style="width: 100%; justify-content: center; margin-bottom: 10px;"
-             href="https://line.me/ti/p/@saLa193" target="_blank" rel="noopener">
-            📍 我想買{name}
-          </a>
-          <a class="btn btn-outline" style="width: 100%; justify-content: center;" href="/contact">
-            📍 我有{name}要出售
-          </a>
-        </div>
-      </aside>
+      <p class="page-notice">{SOURCE_NOTICE}</p>
     </div>
-  </article>
+  </section>
   <script type="application/ld+json" set:html={JSON.stringify(placeSchema)} />
 </BaseLayout>
+
+<style>
+  :global(.cf-hero .btn-outline-light), :global(.cf-cta .btn-outline-light) { background: transparent; border: 1px solid rgba(255, 255, 255, .55); color: #fff; }
+  :global(.cf-hero .btn-outline-light:hover), :global(.cf-cta .btn-outline-light:hover) { background: rgba(255, 255, 255, .1); }
+  .cf-hero { background: linear-gradient(135deg, var(--ink) 0%, var(--ink-soft) 100%); color: #fff; padding: 36px 0 44px; }
+  .cf-hero-in { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: center; }
+  .cf-back { color: var(--gold-soft); font-size: .88rem; }
+  .cf-place { color: var(--gold-soft); font-size: .9rem; margin: 18px 0 6px; }
+  .cf-hero h1 { color: #fff; margin-bottom: 10px; }
+  .cf-meta { color: #d7d2c6; margin-bottom: 22px; }
+  .cf-hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .cf-hero-photo {
+    aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden; display: grid; place-items: center;
+    background: radial-gradient(circle at 30% 20%, #3a435c 0%, #232a3b 70%); color: var(--gold-soft);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .35); border: 1px solid rgba(217, 184, 118, .35);
+  }
+  .cf-hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cf-hero-photo svg { width: 50%; opacity: .7; }
+  @media (max-width: 860px) { .cf-hero-in { grid-template-columns: 1fr; gap: 22px; } .cf-hero-photo { order: -1; } }
+
+  .cf-body { padding-top: 30px; }
+  .cf-stats { display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 12px; margin: -62px 0 30px; position: relative; }
+  .cf-stat { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 16px 12px; text-align: center; box-shadow: 0 8px 22px rgba(26, 31, 43, .1); }
+  .cf-stat-n { margin: 0; font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 700; color: var(--ink); line-height: 1.2; }
+  .cf-stat-n small { font-size: .9rem; color: var(--gold); margin-left: 3px; font-weight: 700; }
+  .cf-stat-l { margin: 4px 0 0; color: var(--text-soft); font-size: .82rem; }
+  @media (max-width: 520px) { .cf-stats { grid-template-columns: repeat(2, 1fr); margin-top: -40px; } }
+
+  .cf-h { margin: 34px 0 16px; display: flex; align-items: center; gap: 10px; }
+  .cf-h::before { content: ''; width: 4px; height: 1.1em; background: var(--gold); border-radius: 2px; }
+  .cf-count { font-family: var(--font-body); font-size: .8rem; background: var(--gold); color: #fff; padding: 2px 10px; border-radius: 999px; }
+
+  .cf-listings { display: grid; gap: 18px; grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .cf-listings { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+  @media (max-width: 520px) { .cf-listings { grid-template-columns: 1fr; } }
+  .cf-item { background: var(--white); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform .18s, box-shadow .18s, border-color .18s; }
+  .cf-item:hover { transform: translateY(-3px); border-color: var(--gold); box-shadow: 0 10px 24px rgba(26, 31, 43, .12); }
+  .cf-item-media { aspect-ratio: 4 / 3; background: var(--paper-deep); display: grid; place-items: center; color: #b8ad97; font-size: .85rem; overflow: hidden; }
+  .cf-item-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cf-item-body { padding: 12px 14px 16px; }
+  .cf-item-place { font-size: .78rem; color: var(--text-soft); margin: 0 0 2px; }
+  .cf-item-body h3 { font-size: 1rem; line-height: 1.5; margin: 0 0 4px; }
+  .cf-item-spec { font-size: .85rem; color: var(--text-soft); margin: 0 0 6px; }
+  .cf-item-price { margin: 0; color: var(--brick); font-weight: 700; }
+  .cf-item-price strong { font-size: 1.4rem; font-family: var(--font-display); margin-right: 2px; }
+  .cf-none { background: var(--white); border: 1px dashed var(--gold); border-radius: 12px; padding: 22px; color: var(--text-soft); }
+  .cf-none p { margin: 0 0 6px; }
+
+  .cf-files { display: grid; gap: 12px; grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .cf-files { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .cf-files { grid-template-columns: 1fr; } }
+  .cf-file { background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 8px; padding: 12px 14px; }
+  .cf-file-l { margin: 0 0 2px; font-size: .78rem; color: var(--gold); font-weight: 700; letter-spacing: .04em; }
+  .cf-file-v { margin: 0; color: var(--ink); font-weight: 600; line-height: 1.5; }
+
+  .cf-cta { margin-top: 44px; background: linear-gradient(135deg, var(--ink), var(--ink-soft)); color: #fff; border-radius: 14px; padding: 26px 28px; display: flex; gap: 20px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+  .cf-cta h3 { color: #fff; margin-bottom: 4px; }
+  .cf-cta p { margin: 0; color: #d7d2c6; }
+  .cf-cta-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+</style>
