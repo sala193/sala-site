@@ -51,7 +51,7 @@ jobs:
         run: |
           git config user.name "sala-listings-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add src/data/listings.json src/data/appeal.json src/data/copy.json src/data/notes.json src/data/photo-manifest-sb.json src/data/archive.json src/data/archive-status.json src/data/sold.json src/data/community-stats.json src/data/lvr-counts.json src/data/cover-idx.json src/data/sync-report.json .sync-debug 2>/dev/null || git add src/data/listings.json src/data/appeal.json src/data/copy.json src/data/notes.json src/data/photo-manifest-sb.json src/data/archive.json src/data/archive-status.json src/data/sold.json src/data/community-stats.json src/data/lvr-counts.json src/data/cover-idx.json src/data/sync-report.json
+          git add src/data/listings.json src/data/appeal.json src/data/copy.json src/data/notes.json src/data/photo-manifest-sb.json src/data/archive.json src/data/archive-status.json src/data/sold.json src/data/community-stats.json src/data/community-facts.json src/data/lvr-counts.json src/data/cover-idx.json src/data/sync-report.json .sync-debug 2>/dev/null || git add src/data/listings.json src/data/appeal.json src/data/copy.json src/data/notes.json src/data/photo-manifest-sb.json src/data/archive.json src/data/archive-status.json src/data/sold.json src/data/community-stats.json src/data/community-facts.json src/data/lvr-counts.json src/data/cover-idx.json src/data/sync-report.json
           if git diff --staged --quiet; then
             echo "沒有變化,略過提交"
           else

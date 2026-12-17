@@ -2,6 +2,7 @@
 //  ‧ appeal.json：莎拉在後台勾的特色亮點（官網案號 → 詞）
 //  ‧ copy.json：定稿的「物件特色」一句話（官網案號 → 三個版本＋預設用哪一個）
 //  ‧ community-stats.json：各社區目前在售件數（社區文章自動更新用）
+//  ‧ community-facts.json：各社區可公開的基本資料與在售永慶編號（社區資料卡頁用，2026-12-17 新增）
 //  ‧ notes.json：定稿的「莎拉筆記・必看重點」（官網案號 → 重點卡 [{title, text}]）
 // 兩個函式都只回傳公開要用的內容，沒有任何私人資料。抓不到就保留舊檔，不讓官網壞掉。
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
@@ -41,3 +42,4 @@ if (process.env.SOLD_FORCE === '1' || taiwanWeekday === 1 || soldMissing) {
 }
 await grab('store_cover_manual', 'cover-manual.json', '莎拉自選首圖');
 await grab('store_community_stats', 'community-stats.json', '社區目前在售件數');
+await grab('store_community_facts', 'community-facts.json', '社區資料卡（可公開基本資料＋在售編號）');

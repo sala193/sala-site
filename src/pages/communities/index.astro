@@ -2,9 +2,17 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CommunityCard from '../../components/CommunityCard.astro';
 import { getCollection } from 'astro:content';
+import { allFacts, isRich, slugOf } from '../../lib/communityFacts';
 
 const all = await getCollection('communities');
 const regions = [...new Set(all.map((c) => c.data.region))];
+
+// 只有資料卡的社區（莎拉還沒寫開箱文的）：依行政區分組，有在售的排前面
+const written = new Set(all.map((c) => c.data.community_name));
+const cardList = Object.entries(allFacts)
+  .filter(([name, f]) => !written.has(name) && isRich(f))
+  .map(([name, f]) => ({ name, f, onsale: f.onsale_ids.length }));
+const districts = [...new Set(cardList.map((c) => c.f.district || '其他'))].sort((a, b) => cardList.filter((c) => (c.f.district || '其他') === b).length - cardList.filter((c) => (c.f.district || '其他') === a).length);
 ---
 <BaseLayout title="社區資料庫" description="蔡莎拉整理的鶯歌、鳳鳴社區完整介紹，物件會下架，社區介紹會留下來。">
   <section class="section">
@@ -32,6 +40,30 @@ const regions = [...new Set(all.map((c) => c.data.region))];
           </div>
         );
       })}
+
+      {cardList.length > 0 && (
+        <div style="margin-bottom: 48px;">
+          <h2>更多社區資料卡</h2>
+          <p class="section-lead">每個社區一頁：戶數、屋齡、建商、車位、生活機能，以及目前在售的房子。</p>
+          {districts.map((dist) => {
+            const list = cardList.filter((c) => (c.f.district || '其他') === dist).sort((a, b) => b.onsale - a.onsale || a.name.localeCompare(b.name, 'zh-TW'));
+            return (
+              <details open={list.length <= 40} style="margin-bottom: 16px;">
+                <summary style="cursor: pointer; font-weight: 700; padding: 8px 0;">{dist}（{list.length} 個社區）</summary>
+                <ul style="display: flex; flex-wrap: wrap; gap: 8px 12px; list-style: none; padding: 0; margin: 8px 0 0;">
+                  {list.map((c) => (
+                    <li>
+                      <a href={`/communities/${slugOf(c.name)}`}>
+                        {c.name}{c.onsale > 0 && <span style="color: var(--text-soft); font-size: 0.85rem;">（在售 {c.onsale}）</span>}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            );
+          })}
+        </div>
+      )}
 
       {all.length === 0 && <p style="color: var(--text-soft);">社區內容準備中，敬請期待。</p>}
     </div>

@@ -1,0 +1,10383 @@
+{
+ "京采": {
+  "address": "桃園區永安北路450號等",
+  "district": "桃園區",
+  "license_no": "(91)桃縣工建使字第桃00227號",
+  "onsale_ids": [
+   "7582738"
+  ]
+ },
+ "信源": {
+  "p": {
+   "builder": {
+    "v": "嘉貴營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "盧芬芬建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 247.64 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.95362,
+  "lng": 121.340193,
+  "address": "新北市鶯歌區鶯桃路76號",
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 3,
+  "license_no": "108鶯使字第00453號",
+  "onsale_ids": [],
+  "parking_total": 8
+ },
+ "凱暉": {
+  "p": {
+   "builder": {
+    "v": "宏海營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "凌啟豪建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1504.43 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.933206,
+  "lng": 121.34211,
+  "address": "新北市鶯歌區環河路190號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 7,
+  "license_no": "109鶯使字第376號",
+  "onsale_ids": [],
+  "parking_total": 30
+ },
+ "原墅": {
+  "p": {
+   "base_area": {
+    "v": "約 207.82 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.948929,
+  "lng": 121.353399,
+  "address": "鶯歌鎮文化路473號",
+  "district": "鶯歌區",
+  "age_years": 21,
+  "households": 10,
+  "license_no": "95鶯使字第0051號",
+  "onsale_ids": [],
+  "parking_total": 14
+ },
+ "吾老": {
+  "p": {
+   "builder": {
+    "v": "金鼎營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳信全建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 336.81 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "6 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.95195,
+  "lng": 121.336173,
+  "address": "新北市鶯歌區永昌里18鄰建國路405巷11號3樓",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 6,
+  "license_no": "110鶯使字第00328號",
+  "onsale_ids": [],
+  "parking_total": 13
+ },
+ "嘉輝": {
+  "p": {
+   "builder": {
+    "v": "榮廷營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "顯榮建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 251.68 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.940425,
+  "lng": 121.333153,
+  "address": "新北市鶯歌區中正三路156巷8-10號等",
+  "district": "鶯歌區",
+  "age_years": 13,
+  "households": 3,
+  "license_no": "103鶯使字第021號",
+  "onsale_ids": [],
+  "parking_total": 3
+ },
+ "學豐": {
+  "p": {
+   "builder": {
+    "v": "日勝營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃毓彰建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 92.35 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.950146,
+  "lng": 121.344819,
+  "address": "新北市鶯歌區同慶里12鄰尖山埔路225號4樓",
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 12,
+  "license_no": "113鶯使字第00055號",
+  "onsale_ids": [],
+  "parking_total": 0
+ },
+ "家讚": {
+  "p": {
+   "builder": {
+    "v": "協侑營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "拓璞聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 546.82 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.941278,
+  "lng": 121.339898,
+  "address": "新北市鶯歌區中正三路福德巷7-2號",
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 75,
+  "license_no": "108鶯使字第00299號",
+  "onsale_ids": [],
+  "parking_total": 69
+ },
+ "尊邸": {
+  "lat": 24.952619,
+  "lng": 121.347181,
+  "address": "鶯歌鎮育英街53~63－(單)號",
+  "district": "鶯歌區",
+  "license_no": "90鶯使字第 0493 號",
+  "onsale_ids": []
+ },
+ "山姆": {
+  "p": {
+   "builder": {
+    "v": "前衛營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "何一信建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 249.45 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.95484,
+  "lng": 121.353836,
+  "address": "新北市鶯歌區仁愛路66號等",
+  "district": "鶯歌區",
+  "age_years": 15,
+  "households": 2,
+  "license_no": "100鶯使字第542號",
+  "onsale_ids": [],
+  "parking_total": 6
+ },
+ "山豬": {
+  "p": {
+   "builder": {
+    "v": "萬泰營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "何熊崇建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 142.48 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.954262,
+  "lng": 121.351663,
+  "address": "新北市鶯歌區建國路132號",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "households": 5,
+  "license_no": "113鶯使字第00286號",
+  "onsale_ids": [],
+  "parking_total": 10
+ },
+ "幸福": {
+  "p": {
+   "builder": {
+    "v": "力佑國際營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "凌啟豪建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 152.52 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.947571,
+  "lng": 121.343389,
+  "address": "新北市鶯歌區尖山路212巷10號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 4,
+  "license_no": "108鶯使字第00143號",
+  "onsale_ids": [],
+  "parking_total": 4
+ },
+ "康橋": {
+  "p": {
+   "base_area": {
+    "v": "約 490.05 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.940628,
+  "lng": 121.339715,
+  "address": "新北市鶯歌區中正三路福德巷21-1號5樓",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 83,
+  "license_no": "85鶯使字第212號",
+  "onsale_ids": []
+ },
+ "廷元": {
+  "p": {
+   "builder": {
+    "v": "鑑真營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "施振華建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 251.41 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.951813,
+  "lng": 121.33676,
+  "address": "新北市鶯歌區建國路405巷20號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 4,
+  "license_no": "108鶯使字第00189號",
+  "onsale_ids": [],
+  "parking_total": 13
+ },
+ "德蘭": {
+  "p": {
+   "builder": {
+    "v": "林立事業有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李幸芳建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 35.08 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.950239,
+  "lng": 121.344858,
+  "address": "新北市鶯歌區尖山埔路223號",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 4,
+  "license_no": "106鶯使字第00583號",
+  "onsale_ids": [],
+  "parking_total": 0
+ },
+ "慕嵐": {
+  "p": {
+   "builder": {
+    "v": "群越營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "富昱建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 752.67 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.941264,
+  "lng": 121.341648,
+  "address": "新北市鶯歌區國中街113號",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 98,
+  "license_no": "106鶯使字第00443號",
+  "onsale_ids": [],
+  "parking_total": 113
+ },
+ "新城": {
+  "p": {
+   "builder": {
+    "v": "偉宏營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "凌啟豪建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1443.46 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "5 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.940982,
+  "lng": 121.333754,
+  "address": "新北市鶯歌區中正三路156巷8-11號等",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 5,
+  "license_no": "106鶯使字第00504號",
+  "onsale_ids": [],
+  "parking_total": 31
+ },
+ "旺樓": {
+  "p": {
+   "base_area": {
+    "v": "約 60.97 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.954137,
+  "lng": 121.3513,
+  "address": "新北市鶯歌區國慶街115巷14號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 22,
+  "license_no": "82鶯使字第01283號",
+  "onsale_ids": []
+ },
+ "東泰": {
+  "p": {
+   "builder": {
+    "v": "立源營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李肇基建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1326.16 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.979596,
+  "lng": 121.345056,
+  "address": "新北市鶯歌區中湖街329號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 3,
+  "license_no": "108鶯使字第00170號",
+  "onsale_ids": [],
+  "parking_total": 11
+ },
+ "森悅": {
+  "p": {
+   "builder": {
+    "v": "森碁營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 63～73 元（推算：樂屋在售單筆月管理費 4,150 元、總坪 64.46 坪、車位共 14.13 坪，車位數不確定以 1～2 個計，統一扣汽車位 500／位）",
+    "est": true
+   },
+   "architect": {
+    "v": "廖錦盈建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.970209,
+  "lng": 121.334652,
+  "address": "新北市鶯歌區鶯歌路158號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 62,
+  "license_no": "110鶯使字第300號",
+  "onsale_ids": [],
+  "parking_total": 58
+ },
+ "森晴": {
+  "p": {
+   "builder": {
+    "v": "森碁營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 70 元以下（推算：樂屋在售單筆月管理費 5,370 元、總坪 77.02 坪，該筆未寫車位坪數、未扣車位費，實際會稍低）",
+    "est": true
+   },
+   "architect": {
+    "v": "廖錦盈建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.972057,
+  "lng": 121.335575,
+  "address": "新北市鶯歌區鳳七路282號等",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 60,
+  "license_no": "109鶯使字第419號",
+  "onsale_ids": [],
+  "parking_total": 56
+ },
+ "森朗": {
+  "p": {
+   "builder": {
+    "v": "森碁營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "廖錦盈建築師事務所",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟（2 幢）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 34.91～35.48%",
+    "est": true
+   }
+  },
+  "lat": 24.971003,
+  "lng": 121.330996,
+  "address": "新北市鶯歌區鳳鳴里24鄰鳳七路96號",
+  "district": "鶯歌區",
+  "age_years": 1,
+  "facilities": [
+   "中庭花園",
+   "飯店式大廳",
+   "交誼廳",
+   "健身房",
+   "兒童遊戲室",
+   "廚藝教室",
+   "24 小時警衛",
+   "總幹事室",
+   "清潔人員",
+   "社區秘書",
+   "代收包裹"
+  ],
+  "households": 115,
+  "license_no": "114鶯使字第00408號",
+  "onsale_ids": [],
+  "parking_total": 130
+ },
+ "森朵": {
+  "p": {
+   "builder": {
+    "v": "森碁營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 77 元以下（推算：樂屋在售單筆月管理費 2,711 元、總坪 35.12 坪，該筆未寫車位坪數、未扣車位費，實際會稍低）",
+    "est": true
+   },
+   "architect": {
+    "v": "廖錦盈建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.970917,
+  "lng": 121.334636,
+  "address": "新北市鶯歌區鶯歌路281號等",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 48,
+  "license_no": "110鶯使字第004號",
+  "onsale_ids": [],
+  "parking_total": 48
+ },
+ "森闊": {
+  "p": {
+   "builder": {
+    "v": "森碁營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "廖錦盈建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "森聯國際股份有限公司（森聯機構）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 34.15%",
+    "est": true
+   }
+  },
+  "lat": 24.968504,
+  "lng": 121.332706,
+  "address": "新北市鶯歌區鳳鳴里017鄰鳳七路20號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 98,
+  "license_no": "111鶯使字第0004號",
+  "onsale_ids": [],
+  "parking_total": 98
+ },
+ "永春": {
+  "p": {
+   "builder": {
+    "v": "興榮春營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "輝池建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 189.90 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "1 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.971266,
+  "lng": 121.335046,
+  "address": "新北市鶯歌區鳳三路25號",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "households": 2,
+  "license_no": "113鶯使字第00233號",
+  "onsale_ids": [],
+  "parking_total": 1
+ },
+ "泰區": {
+  "p": {
+   "builder": {
+    "v": "立源營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李肇基建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1240.92 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.957254,
+  "lng": 121.333133,
+  "address": "新北市鶯歌區德昌二街82號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 2,
+  "license_no": "107鶯使字第00236號",
+  "onsale_ids": [],
+  "parking_total": 48
+ },
+ "璋聯": {
+  "p": {
+   "builder": {
+    "v": "立源營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "凌啟豪建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 386.24 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.951452,
+  "lng": 121.33632,
+  "address": "鶯歌區建國路405巷7號等",
+  "district": "鶯歌區",
+  "age_years": 4,
+  "households": 4,
+  "license_no": "112鶯使字第00026號",
+  "onsale_ids": [],
+  "parking_total": 13
+ },
+ "璞石": {
+  "p": {
+   "base_area": {
+    "v": "約 99.56 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.950558,
+  "lng": 121.345613,
+  "address": "鶯歌鎮尖山埔路183號",
+  "district": "鶯歌區",
+  "age_years": 19,
+  "households": 4,
+  "license_no": "97鶯使字第0049號",
+  "onsale_ids": [],
+  "parking_total": 3
+ },
+ "皇帝": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "紅人建設有限公司",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.947341,
+  "lng": 121.344597,
+  "address": "新北市鶯歌區尖山路183號3樓",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 71,
+  "license_no": "82鶯使字第01541號",
+  "onsale_ids": []
+ },
+ "福居": {
+  "p": {
+   "builder": {
+    "v": "吉村營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "賴澤君建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 99.42 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.947561,
+  "lng": 121.34396,
+  "address": "新北市鶯歌區尖山路196-2號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 5,
+  "license_no": "108鶯使字第00194號",
+  "onsale_ids": [],
+  "parking_total": 4
+ },
+ "育智": {
+  "p": {
+   "base_area": {
+    "v": "約 87.72 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.954432,
+  "lng": 121.345171,
+  "address": "新北市鶯歌區育智路73,73-1號",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 14,
+  "license_no": "85鶯使字第251號",
+  "onsale_ids": []
+ },
+ "良家": {
+  "p": {
+   "base_area": {
+    "v": "約 655.51 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.957675,
+  "lng": 121.341503,
+  "address": "台北縣鶯歌鎮國光街96號8樓",
+  "district": "鶯歌區",
+  "age_years": 17,
+  "households": 88,
+  "license_no": "98鶯使字第451號",
+  "onsale_ids": [],
+  "parking_total": 69
+ },
+ "謙學": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 746.34 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "15 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.940107,
+  "lng": 121.337235,
+  "address": "新北市鶯歌區中正三路137號等",
+  "district": "鶯歌區",
+  "households": 98,
+  "license_no": "106鶯使字第00555號",
+  "onsale_ids": [
+   "7443798"
+  ],
+  "parking_total": 118
+ },
+ "豐采": {
+  "p": {
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.942005,
+  "lng": 121.341967,
+  "address": "鶯歌鎮國中街80號之1~19",
+  "district": "鶯歌區",
+  "age_years": 23,
+  "households": 18,
+  "license_no": "92鶯使字第 0574 號",
+  "onsale_ids": []
+ },
+ "豪鑽": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.9539,
+  "lng": 121.353189,
+  "address": "鶯歌鎮建國路85號3樓之1",
+  "district": "鶯歌區",
+  "age_years": 30,
+  "households": 153,
+  "license_no": "85鶯使字第 0968 號",
+  "onsale_ids": []
+ },
+ "陶哲": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "上圓聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 646.23 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "協和建設",
+    "est": false
+   },
+   "floors_up": {
+    "v": "15 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.942157,
+  "lng": 121.342374,
+  "address": "新北市鶯歌區國中街55號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 87,
+  "license_no": "107鶯使字第00389號",
+  "onsale_ids": [
+   "7510361"
+  ],
+  "parking_total": 59
+ },
+ "陶璽": {
+  "p": {
+   "base_area": {
+    "v": "約 855.17 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.942224,
+  "lng": 121.340289,
+  "address": "鶯歌鎮高職東街3巷36號",
+  "district": "鶯歌區",
+  "age_years": 21,
+  "households": 69,
+  "license_no": "94鶯使字第0313號",
+  "onsale_ids": [],
+  "parking_total": 65
+ },
+ "震瀚": {
+  "p": {
+   "builder": {
+    "v": "寶玖營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "謝樹林建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 119.69 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.949716,
+  "lng": 121.343953,
+  "address": "新北市鶯歌區尖山埔路275號等",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "households": 5,
+  "license_no": "113鶯使字第00240",
+  "onsale_ids": [],
+  "parking_total": 3
+ },
+ "青山": {
+  "p": {
+   "base_area": {
+    "v": "約 157.91 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "2 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.963813,
+  "lng": 121.333557,
+  "address": "鶯歌鎮鶯桃路400號",
+  "district": "鶯歌區",
+  "age_years": 23,
+  "households": 3,
+  "license_no": "93鶯使字第0236號",
+  "onsale_ids": [],
+  "parking_total": 1
+ },
+ "騰昱": {
+  "p": {
+   "builder": {
+    "v": "金鼎營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "凌啟豪建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 522.58 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.951415,
+  "lng": 121.336949,
+  "address": "新北市鶯歌區建國路405巷12號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 8,
+  "license_no": "110鶯使字第111號",
+  "onsale_ids": [],
+  "parking_total": 16
+ },
+ "龍騰": {
+  "p": {
+   "base_area": {
+    "v": "約 106.69 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.950397,
+  "lng": 121.351086,
+  "address": "新北市鶯歌區尖山路38號2樓",
+  "district": "鶯歌區",
+  "age_years": 28,
+  "households": 15,
+  "license_no": "88鶯使字第00212號",
+  "onsale_ids": []
+ },
+ "i幸福": {
+  "p": {
+   "builder": {
+    "v": "松銘營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "盧聖曄建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 207.51 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.942648,
+  "lng": 121.340451,
+  "address": "新北市鶯歌區中正三路5巷60號",
+  "district": "鶯歌區",
+  "age_years": 12,
+  "households": 22,
+  "license_no": "104鶯使字第00111號",
+  "onsale_ids": [],
+  "parking_total": 21
+ },
+ "深耕II": {
+  "p": {
+   "builder": {
+    "v": "六大營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "王朝雍建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1347.01 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "39 棟（9 幢）",
+    "est": false
+   },
+   "developer": {
+    "v": "冠奕建設",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.968285,
+  "lng": 121.334212,
+  "address": "新北市鶯歌區永和街80號",
+  "district": "鶯歌區",
+  "age_years": 10,
+  "households": 38,
+  "license_no": "106鶯使字第00248號",
+  "onsale_ids": [
+   "6222631"
+  ],
+  "parking_total": 70
+ },
+ "雙捷A+": {
+  "p": {
+   "builder": {
+    "v": "國城營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪約 43 元（依 1 件案件推算）",
+    "est": true
+   },
+   "architect": {
+    "v": "林大俊建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "和發建設股份有限公司",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 31.18%",
+    "est": true
+   }
+  },
+  "lat": 24.969387,
+  "lng": 121.333967,
+  "address": "新北市鶯歌區鳳鳴路265號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 273,
+  "license_no": "108鶯使字第00227號",
+  "onsale_ids": [
+   "7556449",
+   "7627431"
+  ],
+  "parking_total": 254
+ },
+ "鶯歌88": {
+  "p": {
+   "builder": {
+    "v": "金鼎營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "蔡錦勝建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 328.83 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.952293,
+  "lng": 121.348541,
+  "address": "新北市鶯歌區重慶街88號",
+  "district": "鶯歌區",
+  "age_years": 10,
+  "households": 5,
+  "license_no": "105鶯使字第00318號",
+  "onsale_ids": [],
+  "parking_total": 20
+ },
+ "THE QUEEN": {
+  "p": {
+   "builder": {
+    "v": "青見營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "蕭家福聯合建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.972531,
+  "lng": 121.334823,
+  "address": "新北市鶯歌區龍五路250號等",
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 105,
+  "license_no": "112鶯使字第00187號",
+  "onsale_ids": [],
+  "parking_total": 116
+ },
+ "中湖苑": {
+  "p": {
+   "builder": {
+    "v": "台成營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳聰亨建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 206.91 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.973531,
+  "lng": 121.349459,
+  "address": "新北市鶯歌區中湖街55號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 26,
+  "license_no": "110鶯使字第27號",
+  "onsale_ids": [],
+  "parking_total": 21
+ },
+ "傑比西": {
+  "p": {
+   "builder": {
+    "v": "立源營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李肇基建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 857.59 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.979465,
+  "lng": 121.345262,
+  "address": "新北市鶯歌區中湖街327號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 3,
+  "license_no": "108鶯使字第00169號",
+  "onsale_ids": [],
+  "parking_total": 10
+ },
+ "僑駿響": {
+  "p": {
+   "builder": {
+    "v": "建全工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "富昱建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "僑駿建設股份有限公司",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 34.52%",
+    "est": true
+   }
+  },
+  "lat": 24.9761,
+  "lng": 121.330481,
+  "address": "新北市鶯歌區鳳福里5鄰鳳吉一街231號",
+  "district": "鶯歌區",
+  "age_years": 1,
+  "facilities": [
+   "全部用 IH 爐"
+  ],
+  "households": 72,
+  "license_no": "114鶯使字第00306號",
+  "onsale_ids": [
+   "7340392",
+   "7623638"
+  ],
+  "parking_total": 78
+ },
+ "公園堡": {
+  "p": {
+   "base_area": {
+    "v": "約 819.30 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "6 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "24.7%",
+    "est": false
+   }
+  },
+  "lat": 24.951937,
+  "lng": 121.350467,
+  "address": "鶯歌鎮重慶街28號4樓",
+  "district": "鶯歌區",
+  "age_years": 19,
+  "facilities": [
+   "資源回收區",
+   "開放式垃圾集中（子母車）"
+  ],
+  "households": 192,
+  "license_no": "96鶯使字第0397號",
+  "onsale_ids": [
+   "6902610",
+   "6904621"
+  ],
+  "parking_total": 133
+ },
+ "卓公館": {
+  "p": {
+   "builder": {
+    "v": "成鴻營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李幸芳建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 109.56 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.950113,
+  "lng": 121.340634,
+  "address": "新北市鶯歌區永昌街118號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 3,
+  "license_no": "110鶯使字第330號",
+  "onsale_ids": [],
+  "parking_total": 1
+ },
+ "合家歡": {
+  "lat": 24.956896,
+  "lng": 121.342065,
+  "address": "鶯歌鎮西湖街2－9號",
+  "district": "鶯歌區",
+  "license_no": "84鶯使字第 0179 號",
+  "onsale_ids": [
+   "7519135",
+   "7597799"
+  ]
+ },
+ "向陽第": {
+  "p": {
+   "base_area": {
+    "v": "約 128.87 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955703,
+  "lng": 121.343955,
+  "address": "新北市鶯歌區光明街167號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 21,
+  "license_no": "82鶯使字第1064號",
+  "onsale_ids": []
+ },
+ "大觀園": {
+  "p": {
+   "life_bus": {
+    "v": "尖山公園站",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 46 元（推算：樂屋在售單筆月管理費 2,000 元、總坪 41.38 坪、車位 8.9 坪，統一扣汽車位 500 後計算）",
+    "est": true
+   },
+   "base_area": {
+    "v": "約 1310.93 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "尖山公園/尖山2號公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "鶯歌公有市場/全聯",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鶯歌國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "20.1%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立尖山國中",
+    "est": false
+   }
+  },
+  "lat": 24.948903,
+  "lng": 121.345946,
+  "address": "鶯歌鎮尖山路156巷1至69－(單)號",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 254,
+  "license_no": "85鶯使字第 0239 號",
+  "onsale_ids": [
+   "7429653",
+   "7490984"
+  ]
+ },
+ "宜誠賦": {
+  "district": "大園區",
+  "onsale_ids": [
+   "7582533"
+  ]
+ },
+ "家樂福": {
+  "p": {
+   "base_area": {
+    "v": "約 414.33 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.947584,
+  "lng": 121.347352,
+  "address": "新北市鶯歌區尖山路137巷25弄1號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 49,
+  "license_no": "84鶯使字第632號",
+  "onsale_ids": []
+ },
+ "富御昕": {
+  "p": {
+   "builder": {
+    "v": "松銘營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李承洋建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.970809,
+  "lng": 121.331371,
+  "district": "鶯歌區",
+  "age_years": 1,
+  "households": 40,
+  "license_no": "115鶯使字第00056號",
+  "onsale_ids": [],
+  "parking_total": 41
+ },
+ "山河戀": {
+  "p": {
+   "base_area": {
+    "v": "約 1358.83 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.957335,
+  "lng": 121.358803,
+  "address": "鶯歌鎮成功街6巷6號",
+  "district": "鶯歌區",
+  "households": 299,
+  "license_no": "96鶯使字第0151號",
+  "onsale_ids": [
+   "7510355"
+  ],
+  "parking_total": 192
+ },
+ "巨東藏": {
+  "p": {
+   "builder": {
+    "v": "新憶營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "楊振植建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 147.69 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "34.0%",
+    "est": false
+   }
+  },
+  "lat": 24.958041,
+  "lng": 121.340895,
+  "address": "239新北市鶯歌區中湖里27鄰國光街56號",
+  "district": "鶯歌區",
+  "age_years": 1,
+  "households": 19,
+  "license_no": "114鶯使字第00270號",
+  "onsale_ids": [
+   "7161395",
+   "7290785"
+  ],
+  "parking_total": 14
+ },
+ "得意居": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.940703,
+  "lng": 121.338563,
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 20,
+  "license_no": "87鶯使字第00160號",
+  "onsale_ids": [
+   "6783658"
+  ]
+ },
+ "御之墅": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.941731,
+  "lng": 121.341007,
+  "address": "鶯歌鎮高職東街19巷46弄18號",
+  "district": "鶯歌區",
+  "age_years": 23,
+  "households": 25,
+  "license_no": "92鶯使字第0554號",
+  "onsale_ids": []
+ },
+ "御陶園": {
+  "p": {
+   "base_area": {
+    "v": "約 573.84 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.957908,
+  "lng": 121.357337,
+  "address": "鶯歌鎮中正一路345巷29號",
+  "district": "鶯歌區",
+  "age_years": 20,
+  "households": 20,
+  "license_no": "96鶯使字第0269號",
+  "onsale_ids": [],
+  "parking_total": 26
+ },
+ "悅榕居": {
+  "p": {
+   "builder": {
+    "v": "達億營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "盧昱宏建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 779.43 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "32 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.946966,
+  "lng": 121.344905,
+  "address": "新北市鶯歌區尖山路191巷19號",
+  "district": "鶯歌區",
+  "age_years": 15,
+  "households": 32,
+  "license_no": "101鶯使字第002號",
+  "onsale_ids": [],
+  "parking_total": 33
+ },
+ "成發居": {
+  "p": {
+   "builder": {
+    "v": "萬鎰營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳鴻明建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 467.36 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.0%",
+    "est": false
+   }
+  },
+  "lat": 24.953095,
+  "lng": 121.354015,
+  "address": "新北市鶯歌區文化路233號",
+  "district": "鶯歌區",
+  "age_years": 11,
+  "households": 47,
+  "license_no": "104鶯使字第00307號",
+  "onsale_ids": [
+   "7194894",
+   "7414547"
+  ],
+  "parking_total": 48
+ },
+ "捷市匯": {
+  "p": {
+   "builder": {
+    "v": "萬代福營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "林大俊建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "寶誠建設股份有限公司",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 32.84%",
+    "est": true
+   }
+  },
+  "lat": 24.973787,
+  "lng": 121.327843,
+  "address": "新北市鶯歌區鳳福里11鄰鳳吉四街65號9樓",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "facilities": [
+   "兒童遊戲室",
+   "健身房",
+   "微笑單車站",
+   "會議室"
+  ],
+  "households": 108,
+  "license_no": "111鶯使字第00125號",
+  "onsale_ids": [
+   "7354005"
+  ],
+  "parking_total": 130
+ },
+ "文化城": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.942864,
+  "lng": 121.34165,
+  "address": "鶯歌鎮國中街70巷14號",
+  "district": "鶯歌區",
+  "age_years": 28,
+  "households": 9,
+  "license_no": "88鶯使字第0374號",
+  "onsale_ids": []
+ },
+ "文華居": {
+  "p": {
+   "builder": {
+    "v": "展暉營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "蘇丞斌建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 227.78 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.956725,
+  "lng": 121.343935,
+  "address": "新北市鶯歌區中山路319號等",
+  "district": "鶯歌區",
+  "age_years": 10,
+  "households": 33,
+  "license_no": "106鶯使字第00110號",
+  "onsale_ids": [],
+  "parking_total": 29
+ },
+ "新天地": {
+  "p": {
+   "life_school": {
+    "v": "市立建國國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立福豐國中",
+    "est": false
+   }
+  },
+  "district": "八德區",
+  "onsale_ids": []
+ },
+ "新天母": {
+  "p": {
+   "base_area": {
+    "v": "約 949.55 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "5 棟（3 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.939444,
+  "lng": 121.338789,
+  "address": "鶯歌鎮國中街175至199號",
+  "district": "鶯歌區",
+  "age_years": 20,
+  "households": 99,
+  "license_no": "96鶯使字第0117號",
+  "onsale_ids": [],
+  "parking_total": 121
+ },
+ "新由田": {
+  "p": {
+   "builder": {
+    "v": "嘉益營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳朱平建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 2014.31 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "1 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.947529,
+  "lng": 121.338534,
+  "address": "新北市鶯歌區八德路3-8號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 4,
+  "license_no": "107鶯使字第428號",
+  "onsale_ids": [],
+  "parking_total": 15
+ },
+ "昕和序": {
+  "district": "龍潭區",
+  "onsale_ids": []
+ },
+ "景德鎮": {
+  "p": {
+   "base_area": {
+    "v": "約 505.18 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.940461,
+  "lng": 121.340176,
+  "address": "鶯歌鎮國中街104~114號",
+  "district": "鶯歌區",
+  "households": 84,
+  "license_no": "86鶯使字第 0678 號",
+  "onsale_ids": [
+   "7493123"
+  ]
+ },
+ "森鉅承": {
+  "p": {
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   }
+  },
+  "lat": 24.974136,
+  "lng": 121.328368,
+  "district": "鶯歌區",
+  "households": 218,
+  "onsale_ids": []
+ },
+ "樂活市": {
+  "p": {
+   "life_bus": {
+    "v": "L117藍乙線",
+    "est": false
+   },
+   "architect": {
+    "v": "曹昌勝建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 585.54 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10",
+    "est": false
+   },
+   "life_park": {
+    "v": "大仁公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "4",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2",
+    "est": false
+   },
+   "life_market": {
+    "v": "桃鶯商圈/樹仁商圈",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立建國國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "福豐(桃園區)、鳳鳴(鶯歌區)",
+    "est": false
+   }
+  },
+  "address": "八德區和平路1490號等",
+  "district": "八德區",
+  "age_years": 16,
+  "facilities": [
+   "健身房",
+   "獨立垃圾集中室",
+   "資源回收區",
+   "舊衣回收箱",
+   "門禁／刷卡進出",
+   "監視系統"
+  ],
+  "households": 78,
+  "license_no": "(99)桃縣工建使字第德01285號",
+  "onsale_ids": [
+   "7514507",
+   "7514826",
+   "7514909",
+   "7515826"
+  ]
+ },
+ "樂陶陶": {
+  "p": {
+   "builder": {
+    "v": "永裕泰工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "周劍平建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 607.04 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.93939,
+  "lng": 121.33703,
+  "address": "新北市鶯歌區二橋街1號",
+  "district": "鶯歌區",
+  "households": 91,
+  "license_no": "105鶯使字第00282號",
+  "onsale_ids": [
+   "7346441"
+  ],
+  "parking_total": 79
+ },
+ "步雲居": {
+  "p": {
+   "builder": {
+    "v": "宏晟營造工程有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "劉旭堯建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 102.79 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.966985,
+  "lng": 121.332037,
+  "address": "新北市鶯歌區永和街8號",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "households": 4,
+  "license_no": "113鶯使字第358號",
+  "onsale_ids": [],
+  "parking_total": 2
+ },
+ "益成居": {
+  "p": {
+   "builder": {
+    "v": "嵩盛營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "盧聖曄建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 65.34 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "6 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955139,
+  "lng": 121.348389,
+  "address": "新北市鶯歌區育才街36號等",
+  "district": "鶯歌區",
+  "age_years": 15,
+  "households": 6,
+  "license_no": "101鶯使字第194號",
+  "onsale_ids": [],
+  "parking_total": 2
+ },
+ "福臨居": {
+  "p": {
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.959824,
+  "lng": 121.334489,
+  "address": "鶯桃路295巷2~52號",
+  "district": "鶯歌區",
+  "age_years": 24,
+  "households": 21,
+  "license_no": "91鶯使字第 0289 號",
+  "onsale_ids": []
+ },
+ "立瑾way": {
+  "p": {
+   "builder": {
+    "v": "鴻駿營造有限公司",
+    "est": false
+   }
+  },
+  "lat": 24.976663,
+  "lng": 121.331348,
+  "address": "新北市鶯歌區鳳福里2鄰鳳吉一街267號",
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 118,
+  "license_no": "113鶯使字第00080號",
+  "onsale_ids": [],
+  "parking_total": 118
+ },
+ "立謹綻": {
+  "p": {
+   "builder": {
+    "v": "鴻駿營造有限公司",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 370.69 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "10 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   }
+  },
+  "lat": 24.976858,
+  "lng": 121.330968,
+  "address": "新北市鶯歌區鳳福里2鄰鳳吉一街250號",
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 10,
+  "license_no": "112鶯使字第00195號",
+  "onsale_ids": [
+   "7343898"
+  ],
+  "parking_total": 10
+ },
+ "第芬尼": {
+  "p": {
+   "builder": {
+    "v": "松銘營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李承洋建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 337.54 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "良將建設有限公司（自建自售）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "二橋國小（步行約 3 分鐘）、尖山國中（車程約 3 分鐘）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "31～35%",
+    "est": false
+   }
+  },
+  "lat": 24.942165,
+  "lng": 121.337936,
+  "address": "新北市鶯歌區高職西街9號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "facilities": [
+   "健身房",
+   "韻律教室",
+   "獨立垃圾集中室"
+  ],
+  "households": 45,
+  "license_no": "111鶯使字第00035號",
+  "onsale_ids": [
+   "7601418"
+  ],
+  "parking_total": 30
+ },
+ "精品苑": {
+  "p": {
+   "builder": {
+    "v": "新盛嘉工程有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "聖高地建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 86.89 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.958795,
+  "lng": 121.337032,
+  "address": "新北市鶯歌區永吉里15鄰鶯桃路211號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 9,
+  "license_no": "111鶯使字第00177號",
+  "onsale_ids": [
+   "7639228"
+  ],
+  "parking_total": 1
+ },
+ "蘋果村": {
+  "p": {
+   "base_area": {
+    "v": "約 635.30 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "36.3%",
+    "est": false
+   }
+  },
+  "lat": 24.942563,
+  "lng": 121.338162,
+  "address": "鶯歌鎮高職西街8號C",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 82,
+  "license_no": "84鶯使字第01556號",
+  "onsale_ids": [
+   "6781573"
+  ]
+ },
+ "豪葳居": {
+  "p": {
+   "builder": {
+    "v": "崧賀營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "游鉑益建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 274.16 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.949171,
+  "lng": 121.346592,
+  "address": "新北市鶯歌區尖山里尖山路140巷6-1號",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 2,
+  "license_no": "106鶯使字第00528號",
+  "onsale_ids": [],
+  "parking_total": 5
+ },
+ "輕鬆住": {
+  "lat": 24.952684,
+  "lng": 121.351892,
+  "address": "鶯歌鎮重慶街13.15.17號",
+  "district": "鶯歌區",
+  "license_no": "89鶯使字第 0749 號",
+  "onsale_ids": [
+   "7312096"
+  ]
+ },
+ "金富貴": {
+  "p": {
+   "base_area": {
+    "v": "約 653.10 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "20 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955989,
+  "lng": 121.342794,
+  "address": "新北市鶯歌區國華路26號",
+  "district": "鶯歌區",
+  "age_years": 19,
+  "households": 20,
+  "license_no": "97鶯使字第331號",
+  "onsale_ids": [],
+  "parking_total": 40
+ },
+ "金鳳凰": {
+  "p": {
+   "base_area": {
+    "v": "約 181.70 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.956829,
+  "lng": 121.353933,
+  "address": "鶯歌鎮中正路226－2號4樓",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 45,
+  "license_no": "84鶯使字第 1127 號",
+  "onsale_ids": [
+   "7174710"
+  ]
+ },
+ "金鶯家": {
+  "p": {
+   "builder": {
+    "v": "國王營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃昇墀建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 177.26 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.956576,
+  "lng": 121.350721,
+  "address": "新北市鶯歌區光復街69-1號等",
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 13,
+  "license_no": "108鶯使字第00355號",
+  "onsale_ids": [
+   "7465595"
+  ],
+  "parking_total": 15
+ },
+ "金鶯居": {
+  "p": {
+   "builder": {
+    "v": "國王營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃昇墀建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 57.85 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.946139,
+  "lng": 121.342579,
+  "address": "新北市鶯歌區尖山路215號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 4,
+  "license_no": "109鶯使字第00300號",
+  "onsale_ids": [],
+  "parking_total": 0
+ },
+ "金鶯鎮": {
+  "p": {
+   "builder": {
+    "v": "國王營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃昇墀建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1054.70 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鶯歌國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立尖山國中",
+    "est": false
+   }
+  },
+  "lat": 24.947934,
+  "lng": 121.343423,
+  "address": "新北市鶯歌區尖山路212巷12號等",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "facilities": [
+   "健身房",
+   "視聽室",
+   "中庭花園",
+   "獨立垃圾集中室",
+   "垃圾冷藏庫",
+   "冷藏廚餘機",
+   "資源回收區",
+   "舊衣回收箱",
+   "24 小時警衛"
+  ],
+  "households": 97,
+  "license_no": "106鶯使字第00349號",
+  "onsale_ids": [
+   "7577660",
+   "7579080"
+  ],
+  "parking_total": 154
+ },
+ "陶之尊": {
+  "p": {
+   "base_area": {
+    "v": "約 107.22 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.950589,
+  "lng": 121.351051,
+  "address": "新北市鶯歌區文化路136巷52弄1號等",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 14,
+  "license_no": "083鶯使字第01443號",
+  "onsale_ids": []
+ },
+ "陶墅館": {
+  "p": {
+   "builder": {
+    "v": "宏易營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳炎樂建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 2624.16 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "89 棟（11 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.959143,
+  "lng": 121.331556,
+  "address": "新北市鶯歌區德昌街197巷63號等",
+  "district": "鶯歌區",
+  "age_years": 14,
+  "households": 89,
+  "license_no": "101鶯使字第469號",
+  "onsale_ids": [],
+  "parking_total": 90
+ },
+ "陶瓷園": {
+  "p": {
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.940486,
+  "lng": 121.336134,
+  "address": "鶯歌鎮高職西街105~113－(單)號1~7樓",
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 41,
+  "license_no": "87鶯使字第 0157 號",
+  "onsale_ids": []
+ },
+ "陶花園": {
+  "lat": 24.953747,
+  "lng": 121.337846,
+  "address": "鶯歌鎮鶯桃路129巷21弄2.6~84－(雙)號",
+  "district": "鶯歌區",
+  "license_no": "88鶯使字第 0035 號",
+  "onsale_ids": [
+   "6914707"
+  ]
+ },
+ "陶花源": {
+  "p": {
+   "base_area": {
+    "v": "約 1580.49 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.93956,
+  "lng": 121.338517,
+  "address": "鶯歌鎮國中街170號1樓",
+  "district": "鶯歌區",
+  "age_years": 21,
+  "households": 177,
+  "license_no": "95鶯使字第0241號",
+  "onsale_ids": [],
+  "parking_total": 205
+ },
+ "青年城": {
+  "p": {
+   "base_area": {
+    "v": "約 418.16 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "28.0%",
+    "est": false
+   }
+  },
+  "lat": 24.950626,
+  "lng": 121.346748,
+  "address": "新北市鶯歌區尖山埔路165巷3弄12號",
+  "district": "鶯歌區",
+  "age_years": 28,
+  "households": 45,
+  "license_no": "88鶯使字第056號",
+  "onsale_ids": [
+   "7421158"
+  ]
+ },
+ "青松翫": {
+  "p": {
+   "builder": {
+    "v": "宏濱營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "呂建勳建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "定泰建設股份有限公司",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 33.89%",
+    "est": true
+   }
+  },
+  "lat": 24.971801,
+  "lng": 121.334336,
+  "address": "新北市鶯歌區鳳鳴里24鄰龍七路237號",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "facilities": [
+   "垃圾冷藏庫",
+   "獨立垃圾集中室",
+   "資源回收區",
+   "充電樁"
+  ],
+  "households": 86,
+  "license_no": "113鶯使字第00193號",
+  "onsale_ids": [
+   "7503506"
+  ],
+  "parking_total": 88
+ },
+ "青花瓷": {
+  "p": {
+   "builder": {
+    "v": "安住營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "天禾建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 356.90 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "6 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.945515,
+  "lng": 121.341086,
+  "address": "新北市鶯歌區尖山里5鄰尖山路270-1號",
+  "district": "鶯歌區",
+  "age_years": 11,
+  "households": 19,
+  "license_no": "105鶯使字第00107號",
+  "onsale_ids": [],
+  "parking_total": 19
+ },
+ "馥春居": {
+  "p": {
+   "builder": {
+    "v": "春越營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李肇基建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 515.13 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "16 棟（4 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.96795,
+  "lng": 121.333896,
+  "address": "239新北市鶯歌區永和街56巷3號",
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 16,
+  "license_no": "113鶯使字第00108號",
+  "onsale_ids": [],
+  "parking_total": 16
+ },
+ "鳳凰城": {
+  "p": {
+   "builder": {
+    "v": "唯秀營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "施振華建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 559.10 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "1 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.969987,
+  "lng": 121.333117,
+  "address": "新北市鶯歌區鳳鳴里17鄰鶯歌路161號",
+  "district": "鶯歌區",
+  "age_years": 1,
+  "households": 4,
+  "license_no": "114鶯使字第00287號",
+  "onsale_ids": [],
+  "parking_total": 4
+ },
+ "鳳鳴園": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.969616,
+  "lng": 121.329636,
+  "address": "鶯歌鎮鶯桃路658巷17~23－(單)號",
+  "district": "鶯歌區",
+  "age_years": 35,
+  "households": 61,
+  "license_no": "80鶯使字第 0858 號",
+  "onsale_ids": [],
+  "parking_total": 0
+ },
+ "鴻宇堂": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 716.62 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟（3 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.946694,
+  "lng": 121.344118,
+  "address": "新北市鶯歌區尖山路211巷5號等",
+  "district": "鶯歌區",
+  "age_years": 10,
+  "households": 87,
+  "license_no": "105鶯使字第00457號",
+  "onsale_ids": [],
+  "parking_total": 87
+ },
+ "黃金田": {
+  "p": {
+   "buildings": {
+    "v": "4 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956168,
+  "lng": 121.340605,
+  "address": "新北市鶯歌區永明街67號",
+  "district": "鶯歌區",
+  "age_years": 23,
+  "households": 71,
+  "license_no": "92鶯使字第257號",
+  "onsale_ids": []
+ },
+ "京華CITY": {
+  "p": {
+   "base_area": {
+    "v": "約 524.03 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.942191,
+  "lng": 121.338323,
+  "address": "鶯歌鎮二橋里高職西街1之6號7樓",
+  "district": "鶯歌區",
+  "age_years": 22,
+  "households": 64,
+  "license_no": "93鶯使字第 0264 號",
+  "onsale_ids": [],
+  "parking_total": 36
+ },
+ "悅讀MIHO": {
+  "p": {
+   "builder": {
+    "v": "信益建築無限公司",
+    "est": false
+   },
+   "life_bus": {
+    "v": "F651",
+    "est": false
+   },
+   "architect": {
+    "v": "林重陽建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 849.12 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟（3 幢）",
+    "est": false
+   },
+   "developer": {
+    "v": "聖俯建設股份有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "11 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "尖山公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立二橋國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立尖山國中",
+    "est": false
+   }
+  },
+  "lat": 24.941855,
+  "lng": 121.335858,
+  "address": "新北市鶯歌區高職西街86號等",
+  "district": "鶯歌區",
+  "age_years": 14,
+  "facilities": [
+   "監視系統",
+   "警衛",
+   "門禁／刷卡進出"
+  ],
+  "households": 103,
+  "license_no": "101鶯使字第302號",
+  "onsale_ids": [
+   "7243073",
+   "7575283",
+   "7582241"
+  ],
+  "parking_total": 103
+ },
+ "易居邦1": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 652.04 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.940698,
+  "lng": 121.341038,
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 98,
+  "license_no": "106鶯使字第00566號",
+  "onsale_ids": [],
+  "parking_total": 73
+ },
+ "易居邦2": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 684.78 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.940433,
+  "lng": 121.34076,
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 98,
+  "license_no": "107鶯使字第00278號",
+  "onsale_ids": [],
+  "parking_total": 73
+ },
+ "滿庭芳1": {
+  "p": {
+   "life_bus": {
+    "v": "851.F651",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 266.48 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "尖山公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "富市多蔬果超市",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立二橋國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "13.7%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立尖山國中",
+    "est": false
+   }
+  },
+  "lat": 24.949691,
+  "lng": 121.346451,
+  "address": "新北市鶯歌區尖山路140巷12弄14號",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 48,
+  "license_no": "84鶯使字第00502號",
+  "onsale_ids": [
+   "7020607",
+   "7469461",
+   "7504739"
+  ]
+ },
+ "鳳茗HOYA": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "life_bus": {
+    "v": "臺北客運981",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪約 80 元（依 1 件案件推算）",
+    "est": true
+   },
+   "architect": {
+    "v": "張智穗建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "協和建設股份有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "2",
+    "est": false
+   },
+   "life_park": {
+    "v": "鳳鳴公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "4",
+    "est": false
+   },
+   "life_market": {
+    "v": "新三沅市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鳳鳴國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 33.04%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.969392,
+  "lng": 121.33212,
+  "address": "新北市鶯歌區鶯歌路101號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 31,
+  "license_no": "110鶯使字第186號",
+  "onsale_ids": [
+   "7354050"
+  ],
+  "parking_total": 34
+ },
+ "三代同堂": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955055,
+  "lng": 121.35392,
+  "address": "239新北市鶯歌區中鶯里仁愛路62號",
+  "district": "鶯歌區",
+  "age_years": 30,
+  "households": 14,
+  "license_no": "86鶯使字第00516號",
+  "onsale_ids": []
+ },
+ "三發丰悅": {
+  "p": {
+   "builder": {
+    "v": "京富祥營造",
+    "est": false
+   },
+   "architect": {
+    "v": "李兆嘉建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "三發地產",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 33.95%",
+    "est": true
+   }
+  },
+  "lat": 24.968248,
+  "lng": 121.333177,
+  "address": "新北市鶯歌區永和街75號",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 83,
+  "license_no": "106鶯使字第00432號",
+  "onsale_ids": [
+   "7466965"
+  ],
+  "parking_total": 83
+ },
+ "三鶯學府": {
+  "p": {
+   "base_area": {
+    "v": "約 510.08 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.949718,
+  "lng": 121.344105,
+  "address": "新北市鶯歌區尖山埔路263,265,265之1至之8號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 63,
+  "license_no": "83鶯使字第166號",
+  "onsale_ids": []
+ },
+ "三鶯帝王": {
+  "p": {
+   "base_area": {
+    "v": "約 426.53 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.955242,
+  "lng": 121.353031,
+  "address": "鶯歌鎮和平街27－1號4樓",
+  "district": "鶯歌區",
+  "age_years": 30,
+  "households": 141,
+  "license_no": "85鶯使字第 1282 號",
+  "onsale_ids": []
+ },
+ "上下一家": {
+  "p": {
+   "life_bus": {
+    "v": "臺北客運981",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 502.88 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "南靖陶藝河濱公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "7",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "建國市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鶯歌國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立尖山國中",
+    "est": false
+   }
+  },
+  "lat": 24.940193,
+  "lng": 121.355134,
+  "address": "鶯歌鎮三鶯路29巷－15號",
+  "district": "鶯歌區",
+  "households": 86,
+  "license_no": "84鶯使字第 1082 號",
+  "onsale_ids": [
+   "7373945"
+  ]
+ },
+ "世大化成": {
+  "p": {
+   "builder": {
+    "v": "統營營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李萬秋建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 3222.98 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟（3 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.956193,
+  "lng": 121.329155,
+  "address": "新北市鶯歌區八德路56號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 3,
+  "license_no": "108鶯使字第00089號",
+  "onsale_ids": [],
+  "parking_total": 28
+ },
+ "中國學府": {
+  "p": {
+   "base_area": {
+    "v": "約 556.48 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.94308,
+  "lng": 121.341993,
+  "address": "鶯歌鎮國中街62.64號",
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 81,
+  "license_no": "86鶯使字第 0727 號",
+  "onsale_ids": []
+ },
+ "中壢勳章": {
+  "address": "中壢區延平路466號12樓",
+  "district": "中壢區",
+  "license_no": "(86)桃縣建使字第00163號",
+  "onsale_ids": []
+ },
+ "中正名廈": {
+  "p": {
+   "base_area": {
+    "v": "約 62.31 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.942185,
+  "lng": 121.339196,
+  "address": "新北市鶯歌區中正三路33號等",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 14,
+  "license_no": "083鶯使字第01342號",
+  "onsale_ids": []
+ },
+ "中正大廈": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.949645,
+  "lng": 121.34538,
+  "address": "鶯歌鎮中正二路155-1~6號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 39,
+  "license_no": "84鶯使字第0354號",
+  "onsale_ids": []
+ },
+ "中正大第": {
+  "address": "桃園區中埔六街190巷1號(管理室)",
+  "district": "桃園區",
+  "license_no": "(83)桃縣工建使字第0236號",
+  "onsale_ids": [
+   "7582528"
+  ]
+ },
+ "中正新都": {
+  "p": {
+   "base_area": {
+    "v": "約 288.59 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955106,
+  "lng": 121.345261,
+  "address": "新北市鶯歌區育智路49號1樓",
+  "district": "鶯歌區",
+  "age_years": 34,
+  "households": 44,
+  "license_no": "82鶯使字第00166號",
+  "onsale_ids": [
+   "7470429",
+   "7614578"
+  ]
+ },
+ "中正首府": {
+  "p": {
+   "base_area": {
+    "v": "約 240.19 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.95554,
+  "lng": 121.352101,
+  "address": "鶯歌鎮中正一路115號6樓之5",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 40,
+  "license_no": "84鶯使字第 1351 號",
+  "onsale_ids": []
+ },
+ "京澄為德": {
+  "p": {
+   "builder": {
+    "v": "奧古營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "林大俊建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.972111,
+  "lng": 121.329828,
+  "district": "鶯歌區",
+  "age_years": 0,
+  "households": 113,
+  "license_no": "115鶯使字第00192號",
+  "onsale_ids": [],
+  "parking_total": 116
+ },
+ "京澄為泰": {
+  "lat": 24.971512,
+  "lng": 121.33031,
+  "district": "鶯歌區",
+  "households": 113,
+  "onsale_ids": []
+ },
+ "佳展家讚": {
+  "p": {
+   "builder": {
+    "v": "協侑營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "拓璞聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 546.82 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.941278,
+  "lng": 121.339898,
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 75,
+  "license_no": "108鶯使字第00299號",
+  "onsale_ids": [
+   "7617335",
+   "7619401"
+  ],
+  "parking_total": 69
+ },
+ "來來客鄰": {
+  "p": {
+   "buildings": {
+    "v": "5 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "11 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.978834,
+  "lng": 121.33659,
+  "address": "鶯歌鎮香賓街2.6號1~11樓",
+  "district": "鶯歌區",
+  "age_years": 30,
+  "households": 54,
+  "license_no": "86鶯使字第 0510 號",
+  "onsale_ids": []
+ },
+ "傳承大樓": {
+  "p": {
+   "builder": {
+    "v": "金鼎營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "林政賢建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 301.89 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.95682,
+  "lng": 121.348413,
+  "address": "新北市鶯歌區中山路175號",
+  "district": "鶯歌區",
+  "age_years": 15,
+  "households": 16,
+  "license_no": "100鶯使字第427號",
+  "onsale_ids": [],
+  "parking_total": 19
+ },
+ "儷俯國宅": {
+  "district": "楊梅區",
+  "onsale_ids": [
+   "7582940"
+  ]
+ },
+ "全民頭家": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.944614,
+  "lng": 121.340829,
+  "address": "鶯歌鎮尖山路280~300－(雙)號1~8樓",
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 95,
+  "license_no": "86鶯使字第 1052 號",
+  "onsale_ids": []
+ },
+ "八方喜樂": {
+  "p": {
+   "builder": {
+    "v": "合昱營造股份有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 94 元（推算：樂屋兩筆在售，月管理費 3,134／2,814 元，各扣汽車位 500 元、除以扣車位後坪數 28.15／24.6 坪，結果相近）",
+    "est": true
+   },
+   "architect": {
+    "v": "曾聰憲建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.97222,
+  "lng": 121.330241,
+  "address": "新北市鶯歌區鳳五路87號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 71,
+  "license_no": "109鶯使字第00194號",
+  "onsale_ids": [],
+  "parking_total": 61
+ },
+ "八方心砌": {
+  "p": {
+   "builder": {
+    "v": "合昱營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "許義明建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 489.14 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "31.5%",
+    "est": false
+   }
+  },
+  "lat": 24.956118,
+  "lng": 121.34922,
+  "address": "新北市鶯歌區國慶街22號等",
+  "district": "鶯歌區",
+  "age_years": 10,
+  "households": 63,
+  "license_no": "105鶯使字第00489號",
+  "onsale_ids": [],
+  "parking_total": 74
+ },
+ "公園我家": {
+  "p": {
+   "life_bus": {
+    "v": "F656鶯桃路口",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 38 元（推算：信義在售單筆月管理費 1,474 元、建物 38.95 坪、無車位）",
+    "est": true
+   },
+   "base_area": {
+    "v": "約 601.58 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "長易建設股份有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "兒一公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "五福黃昏市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立昌福國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "18.7%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立鶯歌國中",
+    "est": false
+   }
+  },
+  "lat": 24.956865,
+  "lng": 121.339469,
+  "address": "鶯歌鎮鶯桃路182巷96弄46號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 117,
+  "license_no": "84鶯使字第00062號",
+  "onsale_ids": [
+   "7334923",
+   "7366251",
+   "7434533",
+   "7466923"
+  ]
+ },
+ "再見房東": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.939406,
+  "lng": 121.337597,
+  "address": "鶯歌鎮公園街1~7－(單)號1~7樓",
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 42,
+  "license_no": "87鶯使字第 0375 號",
+  "onsale_ids": [
+   "7452424"
+  ]
+ },
+ "創意園地": {
+  "p": {
+   "builder": {
+    "v": "信德工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳金水建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 107.77 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.951806,
+  "lng": 121.348381,
+  "address": "新北市鶯歌區陶瓷街19號等",
+  "district": "鶯歌區",
+  "age_years": 13,
+  "households": 3,
+  "license_no": "102鶯使字第557號",
+  "onsale_ids": [],
+  "parking_total": 2
+ },
+ "力天揚名": {
+  "p": {
+   "builder": {
+    "v": "賀建營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "趙峙孝建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 214.17 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.956067,
+  "lng": 121.344903,
+  "address": "新北市鶯歌區中山路329巷26弄12號等",
+  "district": "鶯歌區",
+  "age_years": 13,
+  "households": 21,
+  "license_no": "102鶯使字第424號",
+  "onsale_ids": [],
+  "parking_total": 20
+ },
+ "勁園國際": {
+  "p": {
+   "builder": {
+    "v": "賀易營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "林木村建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 352.73 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.939236,
+  "lng": 121.333713,
+  "address": "新北市鶯歌區中正三路156巷9號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 4,
+  "license_no": "111鶯使字第023號",
+  "onsale_ids": [],
+  "parking_total": 7
+ },
+ "南門商場": {
+  "address": "新北市鶯歌區南鶯里重慶街南門商場1號",
+  "district": "鶯歌區",
+  "license_no": "無建使照號碼",
+  "onsale_ids": []
+ },
+ "印象時代": {
+  "p": {
+   "builder": {
+    "v": "金鼎營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "林森泰建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 225.40 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.945053,
+  "lng": 121.341736,
+  "address": "新北市鶯歌區國中街2-1號",
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 32,
+  "license_no": "108鶯使字第00455號",
+  "onsale_ids": [],
+  "parking_total": 14
+ },
+ "台北光禾": {
+  "p": {
+   "builder": {
+    "v": "壢都營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李俊利建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 252.90 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.953327,
+  "lng": 121.354353,
+  "address": "新北市鶯歌區文化路221號",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 26,
+  "license_no": "106鶯使字第00328號",
+  "onsale_ids": [],
+  "parking_total": 27
+ },
+ "台北國寶": {
+  "p": {
+   "base_area": {
+    "v": "約 830.36 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.955916,
+  "lng": 121.345451,
+  "address": "新北市鶯歌區光明街126號",
+  "district": "鶯歌區",
+  "age_years": 16,
+  "households": 176,
+  "license_no": "99鶯使字第00454號",
+  "onsale_ids": [],
+  "parking_total": 119
+ },
+ "台北御寶": {
+  "p": {
+   "base_area": {
+    "v": "約 97.10 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956215,
+  "lng": 121.345052,
+  "address": "新北市鶯歌區建國里9鄰中山路329巷26弄10等號",
+  "district": "鶯歌區",
+  "age_years": 16,
+  "households": 14,
+  "license_no": "99鶯使字第00455號",
+  "onsale_ids": [],
+  "parking_total": 7
+ },
+ "台北捷寶": {
+  "p": {
+   "builder": {
+    "v": "冠軍營造工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "謝賜賢建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 710.20 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "19 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "33.9%",
+    "est": false
+   }
+  },
+  "lat": 24.953686,
+  "lng": 121.33927,
+  "address": "新北市鶯歌區鶯桃路93號",
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 92,
+  "license_no": "112鶯使字第00142號",
+  "onsale_ids": [
+   "7035152",
+   "7329306"
+  ],
+  "parking_total": 50
+ },
+ "台北捷座": {
+  "p": {
+   "base_area": {
+    "v": "約 164.56 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.956374,
+  "lng": 121.356522,
+  "address": "台北縣鶯歌鎮建國路8號7樓之1",
+  "district": "鶯歌區",
+  "age_years": 17,
+  "households": 28,
+  "license_no": "99鶯使字第201號",
+  "onsale_ids": [],
+  "parking_total": 15
+ },
+ "台北新都": {
+  "address": "桃園區桃鶯路296巷16號4樓",
+  "district": "桃園區",
+  "license_no": "(82)桃縣建使字第00593號",
+  "onsale_ids": [
+   "7311935"
+  ]
+ },
+ "台北星墅": {
+  "p": {
+   "base_area": {
+    "v": "約 642.81 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "26 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.96321,
+  "lng": 121.334224,
+  "address": "新北市鶯歌區鶯桃路382巷2號",
+  "district": "鶯歌區",
+  "age_years": 17,
+  "households": 26,
+  "license_no": "98鶯使字第490號",
+  "onsale_ids": [
+   "7597596"
+  ],
+  "parking_total": 25
+ },
+ "合雄新站": {
+  "p": {
+   "elevators": {
+    "v": "2",
+    "est": false
+   },
+   "life_park": {
+    "v": "建國公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "3",
+    "est": false
+   },
+   "life_market": {
+    "v": "大樹林黃昏市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立建國國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立福豐國中",
+    "est": false
+   }
+  },
+  "district": "桃園區",
+  "households": 237,
+  "onsale_ids": [
+   "7582526"
+  ]
+ },
+ "名原別墅": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.957379,
+  "lng": 121.357611,
+  "address": "鶯歌鎮中正一路345巷26至40－(雙)號",
+  "district": "鶯歌區",
+  "age_years": 23,
+  "households": 7,
+  "license_no": "93鶯使字第 0174 號",
+  "onsale_ids": []
+ },
+ "名宸大地": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956851,
+  "lng": 121.340967,
+  "address": "台北縣鶯歌鎮陽明街2號4樓",
+  "district": "鶯歌區",
+  "age_years": 28,
+  "households": 21,
+  "license_no": "88鶯使字第005號",
+  "onsale_ids": []
+ },
+ "名紘荷韻": {
+  "p": {
+   "base_area": {
+    "v": "約 239.58 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.957495,
+  "lng": 121.356961,
+  "address": "台北縣鶯歌鎮中正一路345巷3弄5號6樓",
+  "district": "鶯歌區",
+  "age_years": 18,
+  "households": 22,
+  "license_no": "97鶯使字第714號",
+  "onsale_ids": [],
+  "parking_total": 22
+ },
+ "和瑞微美": {
+  "p": {
+   "builder": {
+    "v": "萬代福營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "和瑞建設股份有限公司",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 31.51%",
+    "est": true
+   }
+  },
+  "lat": 24.971422,
+  "lng": 121.331723,
+  "address": "新北市鶯歌區鳳五路6-6號",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 249,
+  "license_no": "106鶯使字第00453號",
+  "onsale_ids": [
+   "7146405",
+   "7331371",
+   "7583753"
+  ],
+  "parking_total": 251
+ },
+ "和範江山": {
+  "p": {
+   "base_area": {
+    "v": "約 527.56 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.948984,
+  "lng": 121.348204,
+  "address": "鶯歌鎮尖山路103號",
+  "district": "鶯歌區",
+  "age_years": 30,
+  "households": 83,
+  "license_no": "85鶯使字第 1026 號",
+  "onsale_ids": []
+ },
+ "和耀心綻": {
+  "p": {
+   "builder": {
+    "v": "國城營造有限公司",
+    "est": false
+   },
+   "life_bus": {
+    "v": "981.F656",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪約 70 元（依 1 件案件推算）",
+    "est": true
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "和耀建設股份有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "2",
+    "est": false
+   },
+   "life_park": {
+    "v": "鳳福公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "8",
+    "est": false
+   },
+   "life_market": {
+    "v": "新三沅市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鳳鳴國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 33.69%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.973242,
+  "lng": 121.33052,
+  "address": "新北市鶯歌區鳳鳴路583號",
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 196,
+  "license_no": "113鶯使字第00132號",
+  "onsale_ids": [],
+  "parking_total": 207
+ },
+ "四季琢硯": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 73 元（推算：樂屋在售單筆月管理費 2,877 元、總坪 39.67 坪、車位 1 個 7.14 坪，統一扣汽車位 500 後計算）",
+    "est": true
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所、羅國雄建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "合硯建設股份有限公司",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 32.59%",
+    "est": true
+   }
+  },
+  "lat": 24.970309,
+  "lng": 121.335178,
+  "address": "新北市鶯歌區鶯歌路170號",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "households": 191,
+  "license_no": "113鶯使字第00263",
+  "onsale_ids": [],
+  "parking_total": 191
+ },
+ "四季連莊": {
+  "p": {
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.956316,
+  "lng": 121.35157,
+  "address": "鶯歌鎮中正一路137巷11弄5號",
+  "district": "鶯歌區",
+  "age_years": 27,
+  "households": 108,
+  "license_no": "88鶯使字第 1112 號",
+  "onsale_ids": []
+ },
+ "四季陽光": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955414,
+  "lng": 121.340377,
+  "address": "新北市鶯歌區永明街60巷2號",
+  "district": "鶯歌區",
+  "age_years": 30,
+  "households": 179,
+  "license_no": "86鶯使字第00038號",
+  "onsale_ids": [
+   "7172877",
+   "7496966",
+   "7629207",
+   "7633398"
+  ]
+ },
+ "國華家園": {
+  "p": {
+   "base_area": {
+    "v": "約 274.06 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.953996,
+  "lng": 121.343149,
+  "address": "鶯歌鎮國華路95號6樓",
+  "district": "鶯歌區",
+  "age_years": 34,
+  "households": 43,
+  "license_no": "82鶯使字第 0597 號",
+  "onsale_ids": []
+ },
+ "國際美墅": {
+  "p": {
+   "base_area": {
+    "v": "約 359.37 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.97789,
+  "lng": 121.338142,
+  "address": "台北縣鶯歌鎮朝陽街53巷11號",
+  "district": "鶯歌區",
+  "age_years": 21,
+  "households": 10,
+  "license_no": "94鶯使字第601號",
+  "onsale_ids": [],
+  "parking_total": 10
+ },
+ "夏季公園": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.958081,
+  "lng": 121.341169,
+  "address": "鶯歌鎮國光街66號",
+  "district": "鶯歌區",
+  "age_years": 27,
+  "households": 48,
+  "license_no": "88鶯使字第 0939 號",
+  "onsale_ids": []
+ },
+ "大富名家": {
+  "p": {
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955901,
+  "lng": 121.341054,
+  "address": "永明街72~78號",
+  "district": "鶯歌區",
+  "age_years": 25,
+  "households": 11,
+  "license_no": "90鶯使字第 0710 號",
+  "onsale_ids": []
+ },
+ "大街大利": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.959558,
+  "lng": 121.336694,
+  "address": "鶯歌鎮鶯桃路234巷9號",
+  "district": "鶯歌區",
+  "age_years": 26,
+  "households": 13,
+  "license_no": "89鶯使字第 0842 號",
+  "onsale_ids": []
+ },
+ "天天開心": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.941335,
+  "lng": 121.335851,
+  "address": "鶯歌鎮高職西街106號",
+  "district": "鶯歌區",
+  "age_years": 28,
+  "households": 53,
+  "license_no": "87鶯使字第 0831 號",
+  "onsale_ids": []
+ },
+ "天生贏家": {
+  "p": {
+   "builder": {
+    "v": "宏鎰工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "王明勝建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1471.5 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "詮泰建設股份有限公司",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956342,
+  "lng": 121.343319,
+  "address": "鶯歌鎮中山路329巷6弄2~24號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 330,
+  "license_no": "83鶯使字第 1777 號",
+  "onsale_ids": [
+   "6998137",
+   "7297545",
+   "7365106",
+   "7497040"
+  ]
+ },
+ "宇宏鴻堂": {
+  "p": {
+   "builder": {
+    "v": "展暉營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "蘇丞斌建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 411.10 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.947375,
+  "lng": 121.342082,
+  "address": "新北市鶯歌區尖山路240巷21弄1-1號等",
+  "district": "鶯歌區",
+  "age_years": 13,
+  "households": 28,
+  "license_no": "102鶯使字第376號",
+  "onsale_ids": [],
+  "parking_total": 25
+ },
+ "宏國青田": {
+  "p": {
+   "builder": {
+    "v": "協泰營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "賴良政建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1213.52 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "6 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.941603,
+  "lng": 121.341365,
+  "district": "鶯歌區",
+  "age_years": 1,
+  "households": 163,
+  "license_no": "114鶯使字第00398號",
+  "onsale_ids": [
+   "7344413",
+   "7617788"
+  ],
+  "parking_total": 175
+ },
+ "宜佳鋼構": {
+  "p": {
+   "builder": {
+    "v": "宜佳營造工程有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "聖高地建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 145.81 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.934231,
+  "lng": 121.323335,
+  "address": "新北市鶯歌區中正三路445巷16號",
+  "district": "鶯歌區",
+  "age_years": 10,
+  "households": 2,
+  "license_no": "105鶯使字第00271號",
+  "onsale_ids": [],
+  "parking_total": 2
+ },
+ "家隆花園": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.940004,
+  "lng": 121.336839,
+  "address": "鶯歌鎮中正三路147巷2.4.6號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 54,
+  "license_no": "83鶯使字第 0604 號",
+  "onsale_ids": []
+ },
+ "富甲天下": {
+  "address": "桃園區三民路三段188號6F-4",
+  "district": "桃園區",
+  "license_no": "(86)桃縣工建使字第00018號",
+  "onsale_ids": [
+   "7582748"
+  ]
+ },
+ "富盛家園": {
+  "p": {
+   "base_area": {
+    "v": "約 282.23 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955244,
+  "lng": 121.344065,
+  "address": "鶯歌鎮育德街34－1~5號1~7樓",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 42,
+  "license_no": "83鶯使字第 0224 號",
+  "onsale_ids": []
+ },
+ "富貴人生": {
+  "p": {
+   "base_area": {
+    "v": "約 388.11 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "宏奕建設股份有限公司",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.945165,
+  "lng": 121.342805,
+  "address": "新北市鶯歌區黃厝街41號",
+  "district": "鶯歌區",
+  "age_years": 27,
+  "households": 63,
+  "license_no": "89鶯使字第 0028 號",
+  "onsale_ids": [],
+  "parking_total": 30
+ },
+ "富貴及第": {
+  "district": "三峽區",
+  "onsale_ids": [
+   "7172807"
+  ]
+ },
+ "富貴吉祥": {
+  "p": {
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "11 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.955056,
+  "lng": 121.344083,
+  "address": "鶯歌鎮育德街39號",
+  "district": "鶯歌區",
+  "age_years": 30,
+  "households": 272,
+  "license_no": "85鶯使字第 1343 號",
+  "onsale_ids": [
+   "7527004",
+   "7545552"
+  ]
+ },
+ "富貴臨門": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956465,
+  "lng": 121.343779,
+  "address": "新北市鶯歌區中山路329巷8號",
+  "district": "鶯歌區",
+  "age_years": 35,
+  "households": 35,
+  "license_no": "81鶯使字第00083號",
+  "onsale_ids": []
+ },
+ "富麗明園": {
+  "p": {
+   "base_area": {
+    "v": "約 562.19 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "龍總建設有限公司",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.957023,
+  "lng": 121.339758,
+  "address": "鶯歌鎮鶯桃路182巷96弄6~30號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 91,
+  "license_no": "82鶯使字第01070號",
+  "onsale_ids": [
+   "7513466"
+  ]
+ },
+ "寶筑君品": {
+  "p": {
+   "builder": {
+    "v": "宏裕營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "富昱建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 430.22 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.940891,
+  "lng": 121.335833,
+  "address": "新北市鶯歌區高職西街116號",
+  "district": "鶯歌區",
+  "households": 45,
+  "license_no": "105鶯使字第00334號",
+  "onsale_ids": [
+   "6856763"
+  ],
+  "parking_total": 46
+ },
+ "寶錸大廈": {
+  "p": {
+   "builder": {
+    "v": "益盛營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "邵世楨建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 70.91 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.949002,
+  "lng": 121.342725,
+  "address": "新北市鶯歌區尖山埔路二段15號等",
+  "district": "鶯歌區",
+  "age_years": 14,
+  "households": 2,
+  "license_no": "102鶯使字第180號",
+  "onsale_ids": [],
+  "parking_total": 2
+ },
+ "尊榮貴族": {
+  "p": {
+   "base_area": {
+    "v": "約 508.81 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "10 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.962327,
+  "lng": 121.337181,
+  "address": "新北市鶯歌區鶯桃路296巷106-128號",
+  "district": "鶯歌區",
+  "age_years": 16,
+  "households": 10,
+  "license_no": "99鶯使字第565號",
+  "onsale_ids": [],
+  "parking_total": 21
+ },
+ "尖山之星": {
+  "p": {
+   "builder": {
+    "v": "奇力營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "謝明忠建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 467.82 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "1 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.945267,
+  "lng": 121.341308,
+  "address": "新北市鶯歌區尖山里5鄰尖山路276-2號",
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 4,
+  "license_no": "106鶯使字第00487號",
+  "onsale_ids": [],
+  "parking_total": 3
+ },
+ "尖山廣場": {
+  "p": {
+   "builder": {
+    "v": "奇力營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "李幸芳建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 916.29 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "2 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.945384,
+  "lng": 121.340766,
+  "address": "新北市鶯歌區尖山里5鄰尖山路276-5號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 5,
+  "license_no": "110鶯使字第00460號",
+  "onsale_ids": [],
+  "parking_total": 11
+ },
+ "帝王富都": {
+  "lat": 24.955082,
+  "lng": 121.348737,
+  "address": "鶯歌鎮育才街30號",
+  "district": "鶯歌區",
+  "license_no": "89鶯使字第 0362 號",
+  "onsale_ids": []
+ },
+ "建國華園": {
+  "p": {
+   "base_area": {
+    "v": "約 767.14 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.954314,
+  "lng": 121.343354,
+  "address": "鶯歌鎮育樂街98號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 113,
+  "license_no": "82鶯使字第 1497 號",
+  "onsale_ids": []
+ },
+ "建國龍門": {
+  "p": {
+   "base_area": {
+    "v": "約 392.34 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.953867,
+  "lng": 121.351463,
+  "address": "鶯歌鎮建國路135至143(單)號1至9樓",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 104,
+  "license_no": "84鶯使字第0470 號",
+  "onsale_ids": []
+ },
+ "微笑京采": {
+  "p": {
+   "builder": {
+    "v": "利榮營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "富昱建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 167.67 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.947679,
+  "lng": 121.343012,
+  "address": "新北市鶯歌區尖山路212巷31號",
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 24,
+  "license_no": "108鶯使字第00389號",
+  "onsale_ids": [],
+  "parking_total": 16
+ },
+ "微笑日日": {
+  "p": {
+   "builder": {
+    "v": "利榮營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳朝雄建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 420.41 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.948042,
+  "lng": 121.342878,
+  "address": "新北市鶯歌區尖山路212巷16號二樓等",
+  "district": "鶯歌區",
+  "age_years": 11,
+  "households": 51,
+  "license_no": "105鶯使字第00192號",
+  "onsale_ids": [],
+  "parking_total": 45
+ },
+ "微笑海悅": {
+  "p": {
+   "builder": {
+    "v": "宏濱營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 70 元（推算：樂屋在售，月管理費 1,547 元、無車位、坪數 22.26 坪；另一筆 1,850 元／27.43 坪未填車位，約 67 元，僅供對照）",
+    "est": true
+   },
+   "architect": {
+    "v": "呂建勳建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "悅大建設股份有限公司（海悅國際開發）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 36.61%",
+    "est": true
+   }
+  },
+  "lat": 24.972967,
+  "lng": 121.331079,
+  "address": "新北市鶯歌區鳳鳴路565號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 206,
+  "license_no": "110鶯使字第279號",
+  "onsale_ids": [
+   "7515449"
+  ],
+  "parking_total": 156
+ },
+ "悅陽日坊": {
+  "p": {
+   "base_area": {
+    "v": "約 43.26 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.963588,
+  "lng": 121.332546,
+  "address": "新北市鶯歌區鶯桃路365巷18弄32號",
+  "district": "鶯歌區",
+  "age_years": 18,
+  "households": 1,
+  "license_no": "97鶯使字第580號",
+  "onsale_ids": [],
+  "parking_total": 1
+ },
+ "憬德良品": {
+  "p": {
+   "builder": {
+    "v": "憬德營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "蔡維藩建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 158.81 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.947664,
+  "lng": 121.352087,
+  "address": "新北市鶯歌區文化路256巷22號等",
+  "district": "鶯歌區",
+  "age_years": 13,
+  "households": 13,
+  "license_no": "102鶯使字第314號",
+  "onsale_ids": [],
+  "parking_total": 16
+ },
+ "戀戀陶城": {
+  "p": {
+   "builder": {
+    "v": "信升昌營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃毓彰建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 114.87 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.949879,
+  "lng": 121.344823,
+  "address": "新北市鶯歌區尖山埔路239巷3號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 17,
+  "license_no": "110鶯使字第226號",
+  "onsale_ids": [],
+  "parking_total": 4
+ },
+ "成功大廈": {
+  "district": "桃園區",
+  "onsale_ids": [
+   "7582517"
+  ]
+ },
+ "捷韻富境": {
+  "p": {
+   "builder": {
+    "v": "永棋營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "沈伯卿建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 224.22 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.948756,
+  "lng": 121.353733,
+  "address": "新北市鶯歌區南靖里8鄰文化路425號2樓",
+  "district": "鶯歌區",
+  "age_years": 4,
+  "households": 25,
+  "license_no": "112鶯使字第00021號",
+  "onsale_ids": [],
+  "parking_total": 21
+ },
+ "捷韻雙星": {
+  "p": {
+   "builder": {
+    "v": "長佑營造有限公司",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 520.95 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.957022,
+  "lng": 121.341046,
+  "district": "鶯歌區",
+  "age_years": 2,
+  "households": 73,
+  "license_no": "114鶯使字第00126號",
+  "onsale_ids": [],
+  "parking_total": 45
+ },
+ "文化社區": {
+  "p": {
+   "base_area": {
+    "v": "約 834.75 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.952807,
+  "lng": 121.35401,
+  "address": "新北市鶯歌區文化路217巷15號2樓",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 65,
+  "license_no": "85鶯使字第137號",
+  "onsale_ids": []
+ },
+ "文林雙星": {
+  "p": {
+   "base_area": {
+    "v": "約 156.82 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "東享建設",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956001,
+  "lng": 121.347103,
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 25,
+  "license_no": "85鶯使字第00485號",
+  "onsale_ids": []
+ },
+ "文源國寶": {
+  "p": {
+   "builder": {
+    "v": "合興建設股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "盧聖曄建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 100.00 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.949866,
+  "lng": 121.338917,
+  "address": "鶯歌區建國路536號",
+  "district": "鶯歌區",
+  "age_years": 12,
+  "households": 4,
+  "license_no": "104鶯使字第246號",
+  "onsale_ids": [],
+  "parking_total": 2
+ },
+ "新御花園": {
+  "p": {
+   "base_area": {
+    "v": "約 378.83 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "29.6%",
+    "est": false
+   }
+  },
+  "lat": 24.947298,
+  "lng": 121.344987,
+  "address": "新北市鶯歌區尖山路173巷1號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 54,
+  "license_no": "082鶯使字第00981號",
+  "onsale_ids": [
+   "6898660"
+  ]
+ },
+ "新月金鑽": {
+  "p": {
+   "builder": {
+    "v": "佶利營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "鍾九如建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 406.56 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.946903,
+  "lng": 121.34392,
+  "address": "新北市鶯歌區尖山路201號",
+  "district": "鶯歌區",
+  "age_years": 14,
+  "households": 49,
+  "license_no": "101鶯使字第248號",
+  "onsale_ids": [],
+  "parking_total": 49
+ },
+ "明麗公寓": {
+  "p": {
+   "builder": {
+    "v": "盛德營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "劉演交建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 366.48 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "19 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "4 層",
+    "est": false
+   }
+  },
+  "lat": 24.947304,
+  "lng": 121.353061,
+  "address": "新北市鶯歌區文化路559號",
+  "district": "鶯歌區",
+  "age_years": 14,
+  "households": 54,
+  "license_no": "101鶯使字第00527號",
+  "onsale_ids": [],
+  "parking_total": 70
+ },
+ "景程禾雅": {
+  "p": {
+   "builder": {
+    "v": "德川營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 75 元（推算：樂屋在售，月管理費 3,319 元，扣汽車位 500 元、除以約 37.58 坪；另一筆未填管理費）",
+    "est": true
+   },
+   "architect": {
+    "v": "廖錦盈建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 827.32 坪",
+    "est": false
+   },
+   "developer": {
+    "v": "景程建設股份有限公司",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 33.20%",
+    "est": true
+   }
+  },
+  "lat": 24.972465,
+  "lng": 121.331615,
+  "address": "新北市鶯歌區鳳鳴路509號等",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 140,
+  "license_no": "109鶯使字第00277號",
+  "onsale_ids": [
+   "7408819"
+  ],
+  "parking_total": 122
+ },
+ "景陽麗園": {
+  "p": {
+   "base_area": {
+    "v": "約 306.43 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.954364,
+  "lng": 121.343165,
+  "address": "鶯歌鎮國華街77號3樓",
+  "district": "鶯歌區",
+  "age_years": 34,
+  "households": 56,
+  "license_no": "82鶯使字第0223號",
+  "onsale_ids": [
+   "7552480"
+  ]
+ },
+ "智慧龍門": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "16 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "陶瓷老街三號公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "鶯歌公有市場/全聯",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鶯歌國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立鶯歌國中",
+    "est": false
+   }
+  },
+  "lat": 24.953573,
+  "lng": 121.349613,
+  "address": "鶯歌鎮建國路182－1號",
+  "district": "鶯歌區",
+  "age_years": 36,
+  "households": 135,
+  "license_no": "79鶯使字第 0879 號",
+  "onsale_ids": [
+   "7582732"
+  ]
+ },
+ "東方明珠": {
+  "p": {
+   "builder": {
+    "v": "直佑營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "秦國璋建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 433.48 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "11 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.934669,
+  "lng": 121.32598,
+  "address": "新北市鶯歌區中正三路400號(管理室)",
+  "district": "鶯歌區",
+  "age_years": 10,
+  "households": 42,
+  "license_no": "106鶯使字第00078號",
+  "onsale_ids": [],
+  "parking_total": 49
+ },
+ "校園芳鄰": {
+  "p": {
+   "base_area": {
+    "v": "約 221.73 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.952358,
+  "lng": 121.347289,
+  "address": "新北市鶯歌區育英街65號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 35,
+  "license_no": "83鶯使字第01805號",
+  "onsale_ids": []
+ },
+ "梧桐莊園": {
+  "p": {
+   "builder": {
+    "v": "坤宥營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "蕭家福聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 315.84 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "11 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.970959,
+  "lng": 121.329574,
+  "address": "新北市鶯歌區鳳鳴里29鄰鶯桃路668巷56號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 11,
+  "license_no": "110鶯使字第00095號",
+  "onsale_ids": [],
+  "parking_total": 11
+ },
+ "梵谷星空": {
+  "address": "桃園區大連二街161號(管理室)",
+  "district": "桃園區",
+  "license_no": "(99)桃縣工建使字第桃00671號",
+  "onsale_ids": [
+   "7582936"
+  ]
+ },
+ "植村秀樹": {
+  "address": "桃園區中埔二街177巷74號",
+  "district": "桃園區",
+  "license_no": "(84)桃縣工建使字第315號",
+  "onsale_ids": [
+   "7582954"
+  ]
+ },
+ "歡喜就好": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955732,
+  "lng": 121.345436,
+  "address": "鶯歌鎮光明街77~115－(單)號1~8樓",
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 167,
+  "license_no": "86鶯使字第 0809 號",
+  "onsale_ids": [
+   "7610725"
+  ]
+ },
+ "田名狀元": {
+  "p": {
+   "base_area": {
+    "v": "約 556.83 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.956914,
+  "lng": 121.349961,
+  "address": "鶯歌鎮中山路121至125－(單)號",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 75,
+  "license_no": "84鶯使字第 1259 號",
+  "onsale_ids": []
+ },
+ "真鑽大街": {
+  "p": {
+   "builder": {
+    "v": "盛盈營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳永霂建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 195.41 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "7 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.95477,
+  "lng": 121.348625,
+  "address": "新北市鶯歌區育才街37號",
+  "district": "鶯歌區",
+  "age_years": 15,
+  "households": 7,
+  "license_no": "101鶯使字第090號",
+  "onsale_ids": [],
+  "parking_total": 7
+ },
+ "福利旺A.B": {
+  "district": "三峽區",
+  "onsale_ids": [
+   "7511143"
+  ]
+ },
+ "私客創旅": {
+  "p": {
+   "builder": {
+    "v": "銘倫營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "葉德發建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 162.68 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.950857,
+  "lng": 121.347493,
+  "address": "新北市鶯歌區尖山埔路89號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 2,
+  "license_no": "108鶯使字第00095號",
+  "onsale_ids": [],
+  "parking_total": 15
+ },
+ "竑門苒苒": {
+  "district": "桃園區",
+  "onsale_ids": [
+   "7582960"
+  ]
+ },
+ "第一家庭": {
+  "lat": 24.953181,
+  "lng": 121.353709,
+  "district": "鶯歌區",
+  "onsale_ids": []
+ },
+ "第一花園": {
+  "p": {
+   "public_ratio": {
+    "v": "10.2%",
+    "est": true
+   }
+  },
+  "lat": 24.972361,
+  "lng": 121.325516,
+  "address": "鶯歌鎮鶯桃路二段27.31號",
+  "district": "鶯歌區",
+  "age_years": 36,
+  "households": 143,
+  "license_no": "80鶯使字第 0238 號",
+  "onsale_ids": []
+ },
+ "第芬尼NO2": {
+  "p": {
+   "builder": {
+    "v": "松銘營造股份有限公司",
+    "est": false
+   },
+   "life_bus": {
+    "v": "F651/高職西街",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "591 寫 2270 元/戶/月",
+    "est": false
+   },
+   "architect": {
+    "v": "李承洋建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 147.87 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "良將建設有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "尖福公園/尖山公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "3",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "尖山全聯福利中心",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立二橋國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "36.90%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立尖山國中",
+    "est": false
+   }
+  },
+  "lat": 24.942582,
+  "lng": 121.337718,
+  "address": "新北市鶯歌區高職西街26號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 19,
+  "license_no": "111鶯使字第00034號",
+  "onsale_ids": [
+   "7462438"
+  ],
+  "parking_total": 11
+ },
+ "總統別墅": {
+  "district": "鶯歌區",
+  "onsale_ids": []
+ },
+ "總統美夢": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.93984,
+  "lng": 121.337543,
+  "address": "鶯歌鎮光照街21~27－(單)號1~8樓",
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 74,
+  "license_no": "87鶯使字第 0242 號",
+  "onsale_ids": []
+ },
+ "羅符晶饡": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.954455,
+  "lng": 121.35175,
+  "address": "鶯歌鎮中正一路65巷1至10－(連)號",
+  "district": "鶯歌區",
+  "age_years": 24,
+  "households": 22,
+  "license_no": "92鶯使字第 0062 號",
+  "onsale_ids": []
+ },
+ "美基天地": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.954286,
+  "lng": 121.351067,
+  "address": "台北縣鶯歌鎮國慶街115巷10號3樓",
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 83,
+  "license_no": "84鶯使字第1106號",
+  "onsale_ids": []
+ },
+ "育德華廈": {
+  "p": {
+   "base_area": {
+    "v": "約 285.26 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "4.6%",
+    "est": false
+   }
+  },
+  "lat": 24.955243,
+  "lng": 121.344447,
+  "district": "鶯歌區",
+  "age_years": 35,
+  "households": 42,
+  "license_no": "81鶯使字第00560號",
+  "onsale_ids": [
+   "7402146",
+   "7510116"
+  ]
+ },
+ "英倫皇家": {
+  "lat": 24.953611,
+  "lng": 121.352102,
+  "address": "鶯歌鎮建國路123號5樓",
+  "district": "鶯歌區",
+  "license_no": "95鶯使字第0570號",
+  "onsale_ids": []
+ },
+ "華登天囍": {
+  "p": {
+   "builder": {
+    "v": "長佑營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "江繼明建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 644.02 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.949031,
+  "lng": 121.347022,
+  "address": "新北市鶯歌區尖山路136號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 81,
+  "license_no": "107鶯使字第00283號",
+  "onsale_ids": [],
+  "parking_total": 66
+ },
+ "華登天美": {
+  "p": {
+   "builder": {
+    "v": "長佑營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "江繼明建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 314.08 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "15 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.941614,
+  "lng": 121.338333,
+  "address": "新北市鶯歌區高職西街1-10號等",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 70,
+  "license_no": "109鶯使字第00331號",
+  "onsale_ids": [
+   "7459313",
+   "7553937"
+  ],
+  "parking_total": 76
+ },
+ "藝品世家": {
+  "p": {
+   "base_area": {
+    "v": "約 650.38 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.95139,
+  "lng": 121.347768,
+  "address": "鶯歌鎮育英街91、97號（單號）",
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 43,
+  "license_no": "87鶯使字第 0109 號",
+  "onsale_ids": [
+   "6714533",
+   "6951132"
+  ]
+ },
+ "藝術名家": {
+  "p": {
+   "base_area": {
+    "v": "約 426.76 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.954489,
+  "lng": 121.339941,
+  "address": "鶯歌鎮鶯桃路94巷15弄9號",
+  "district": "鶯歌區",
+  "age_years": 30,
+  "households": 11,
+  "license_no": "86鶯使字第0404號",
+  "onsale_ids": []
+ },
+ "豐田大郡": {
+  "address": "桃園區莊敬路一段210巷1號",
+  "district": "桃園區",
+  "license_no": "(86)桃縣建使字第00102號",
+  "onsale_ids": [
+   "7588960",
+   "7590006"
+  ]
+ },
+ "豐耘懷石": {
+  "p": {
+   "base_area": {
+    "v": "約 238.97 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.937026,
+  "lng": 121.329705,
+  "address": "台北縣鶯歌鎮中正三路238巷9號",
+  "district": "鶯歌區",
+  "age_years": 19,
+  "households": 6,
+  "license_no": "96鶯使字第645號",
+  "onsale_ids": [],
+  "parking_total": 6
+ },
+ "豐邑日日": {
+  "p": {
+   "builder": {
+    "v": "頌揚營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "王銘鴻建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.97612,
+  "lng": 121.331104,
+  "address": "新北市鶯歌區鳳福路215號等",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 155,
+  "license_no": "110鶯使字第087號",
+  "onsale_ids": [
+   "7602856"
+  ],
+  "parking_total": 156
+ },
+ "豐邑泱泱": {
+  "p": {
+   "builder": {
+    "v": "聖恩營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "王銘鴻建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.969698,
+  "lng": 121.334761,
+  "address": "新北市鶯歌區永和街161號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 142,
+  "license_no": "110鶯使字第088號",
+  "onsale_ids": [],
+  "parking_total": 144
+ },
+ "豐采四季": {
+  "p": {
+   "base_area": {
+    "v": "約 432.26 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956427,
+  "lng": 121.354182,
+  "address": "台北縣鶯歌鎮行政路97號",
+  "district": "鶯歌區",
+  "age_years": 19,
+  "households": 55,
+  "license_no": "97鶯使字第193號",
+  "onsale_ids": [],
+  "parking_total": 36
+ },
+ "豐采如玉": {
+  "p": {
+   "builder": {
+    "v": "大業工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "劉書文建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 44.77 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.956627,
+  "lng": 121.353966,
+  "address": "新北市鶯歌區中正一路226-5號等",
+  "district": "鶯歌區",
+  "age_years": 11,
+  "households": 10,
+  "license_no": "104鶯使字第00590號",
+  "onsale_ids": [],
+  "parking_total": 0
+ },
+ "豐采富寓": {
+  "p": {
+   "builder": {
+    "v": "大業工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "丁茂盛建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 74.68 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956172,
+  "lng": 121.353455,
+  "address": "新北市鶯歌區行政路89號等",
+  "district": "鶯歌區",
+  "households": 14,
+  "license_no": "104鶯使字第00115號",
+  "onsale_ids": [
+   "6630917"
+  ]
+ },
+ "豐采晶華": {
+  "p": {
+   "base_area": {
+    "v": "約 195.41 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956603,
+  "lng": 121.355002,
+  "address": "台北縣鶯歌鎮行政路101號8樓",
+  "district": "鶯歌區",
+  "age_years": 19,
+  "households": 8,
+  "license_no": "96鶯使字第730號",
+  "onsale_ids": [],
+  "parking_total": 12
+ },
+ "豐采晶鑽": {
+  "p": {
+   "base_area": {
+    "v": "約 169.10 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956427,
+  "lng": 121.354182,
+  "address": "新北市鶯歌區行政路97－12號2樓",
+  "district": "鶯歌區",
+  "age_years": 16,
+  "households": 18,
+  "license_no": "99鶯使字第457號",
+  "onsale_ids": [],
+  "parking_total": 8
+ },
+ "豐采玫瑰": {
+  "p": {
+   "builder": {
+    "v": "大業工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "劉書文建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 509.93 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "6 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.942551,
+  "lng": 121.337377,
+  "address": "新北市鶯歌區高職西街38-1號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 47,
+  "license_no": "108鶯使字第00002號",
+  "onsale_ids": [],
+  "parking_total": 45
+ },
+ "豐采透天": {
+  "p": {
+   "base_area": {
+    "v": "約 7440.07 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "2 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.959956,
+  "lng": 121.332318,
+  "address": "新北市鶯歌區德昌街145巷3號",
+  "district": "鶯歌區",
+  "age_years": 22,
+  "households": 1,
+  "license_no": "94鶯使字第014號",
+  "onsale_ids": [],
+  "parking_total": 14
+ },
+ "豪美家園": {
+  "p": {
+   "base_area": {
+    "v": "約 286.73 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956083,
+  "lng": 121.354626,
+  "address": "鶯歌鎮仁愛路59~69－(單)號",
+  "district": "鶯歌區",
+  "age_years": 28,
+  "households": 42,
+  "license_no": "88鶯使字第 0458 號",
+  "onsale_ids": []
+ },
+ "金品富邸": {
+  "p": {
+   "builder": {
+    "v": "松銘營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "盧聖曄建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 226.24 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.949531,
+  "lng": 121.345771,
+  "address": "新北市鶯歌區尖山路156巷75號等",
+  "district": "鶯歌區",
+  "age_years": 14,
+  "households": 29,
+  "license_no": "101鶯使字第500號",
+  "onsale_ids": [],
+  "parking_total": 20
+ },
+ "金鶯一品": {
+  "p": {
+   "builder": {
+    "v": "國王營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃昇墀建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1074.76 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.945742,
+  "lng": 121.34264,
+  "address": "新北市鶯歌區尖山路217號等",
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 100,
+  "license_no": "108鶯使字第00380號",
+  "onsale_ids": [
+   "7186982",
+   "7402063"
+  ],
+  "parking_total": 130
+ },
+ "金鶯廣場": {
+  "p": {
+   "builder": {
+    "v": "國王營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃昇墀建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1711.75 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟（3 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "15 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.946416,
+  "lng": 121.34196,
+  "address": "新北市鶯歌區尖山里005鄰尖山路262號7樓",
+  "district": "鶯歌區",
+  "age_years": 4,
+  "households": 178,
+  "license_no": "111鶯使字第00323號",
+  "onsale_ids": [],
+  "parking_total": 232
+ },
+ "金鶯花園": {
+  "p": {
+   "builder": {
+    "v": "國王營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃昇墀建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1035.78 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "15 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.945991,
+  "lng": 121.34155,
+  "address": "新北市鶯歌區尖山路266-5號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 116,
+  "license_no": "109鶯使字第433號",
+  "onsale_ids": [],
+  "parking_total": 128
+ },
+ "鋒勳首邸": {
+  "p": {
+   "builder": {
+    "v": "銘晟營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "何熊崇建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 236.86 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.956131,
+  "lng": 121.352981,
+  "address": "新北市鶯歌區行政路65號等",
+  "district": "鶯歌區",
+  "households": 52,
+  "license_no": "106鶯使字第00483號",
+  "onsale_ids": [
+   "7343984"
+  ],
+  "parking_total": 35
+ },
+ "長虹陶都": {
+  "p": {
+   "builder": {
+    "v": "宏林營造廠股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "黃永沃建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1799.57 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "22 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "5 層",
+    "est": false
+   }
+  },
+  "lat": 24.95663,
+  "lng": 121.348802,
+  "address": "新北市鶯歌區中山路151號2樓等",
+  "district": "鶯歌區",
+  "households": 196,
+  "license_no": "106鶯使字第00587號",
+  "onsale_ids": [
+   "7242925",
+   "7629129"
+  ],
+  "parking_total": 353
+ },
+ "阿鴻當家": {
+  "p": {
+   "base_area": {
+    "v": "約 2393.68 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "7 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "麗寶建設",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.956247,
+  "lng": 121.355411,
+  "address": "鶯歌鎮忠孝街11-1號11樓",
+  "district": "鶯歌區",
+  "age_years": 22,
+  "households": 452,
+  "license_no": "93鶯使字第00532號",
+  "onsale_ids": [
+   "7416095",
+   "7458401"
+  ],
+  "parking_total": 318
+ },
+ "陶莊山莊": {
+  "p": {
+   "buildings": {
+    "v": "9 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.962443,
+  "lng": 121.331808,
+  "address": "鶯歌鎮鶯桃路365巷56.60.64.68.72號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 64,
+  "license_no": "84鶯使字第 0750 號",
+  "onsale_ids": []
+ },
+ "陽光閣廈": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.94313,
+  "lng": 121.342492,
+  "address": "鶯歌鎮國中街7.9.11號1~7樓",
+  "district": "鶯歌區",
+  "age_years": 25,
+  "households": 48,
+  "license_no": "90鶯使字第 0462 號",
+  "onsale_ids": []
+ },
+ "雅美利家": {
+  "address": "八德區桃鶯路宏福巷52號3樓",
+  "district": "八德區",
+  "age_years": 32,
+  "license_no": "(84)桃縣建使字第00197號",
+  "onsale_ids": []
+ },
+ "雙喜臨門": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.951598,
+  "lng": 121.342304,
+  "address": "鶯歌區鶯桃路129巷12弄1~9號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 104,
+  "license_no": "83鶯使字第 1748 號",
+  "onsale_ids": [
+   "7609686"
+  ]
+ },
+ "高峰園墅": {
+  "p": {
+   "base_area": {
+    "v": "約 891.16 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "30 棟（3 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.960856,
+  "lng": 121.335864,
+  "address": "台北縣鶯歌鎮鶯桃路296巷38弄18號",
+  "district": "鶯歌區",
+  "age_years": 18,
+  "households": 30,
+  "license_no": "98鶯使字第018號",
+  "onsale_ids": [
+   "7352314"
+  ],
+  "parking_total": 0
+ },
+ "鳳鳴別莊": {
+  "p": {
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.965451,
+  "lng": 121.334409,
+  "address": "鶯歌鎮福安街7巷24弄18號",
+  "district": "鶯歌區",
+  "age_years": 27,
+  "households": 27,
+  "license_no": "88鶯使字第 0697 號",
+  "onsale_ids": []
+ },
+ "鳳鳴尊邸": {
+  "p": {
+   "builder": {
+    "v": "富億營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.971454,
+  "lng": 121.333397,
+  "address": "新北市鶯歌區龍五路160號",
+  "district": "鶯歌區",
+  "age_years": 8,
+  "households": 44,
+  "license_no": "108鶯使字第00126號",
+  "onsale_ids": [],
+  "parking_total": 49
+ },
+ "鳳鳴欣苑": {
+  "p": {
+   "builder": {
+    "v": "東鐿營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "王國輝建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.97379,
+  "lng": 121.329754,
+  "address": "新北市鶯歌區鳳五路188號",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "households": 84,
+  "license_no": "113鶯使字第00415號",
+  "onsale_ids": [],
+  "parking_total": 87
+ },
+ "鴻堂三期": {
+  "p": {
+   "builder": {
+    "v": "大鎮營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "蘇丞斌建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 75.17 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.962677,
+  "lng": 121.342148,
+  "address": "新北市鶯歌區大湖路85巷1號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 4,
+  "license_no": "109鶯使字第00226號",
+  "onsale_ids": [],
+  "parking_total": 3
+ },
+ "鶯桃小口": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.961508,
+  "lng": 121.335727,
+  "district": "鶯歌區",
+  "age_years": 35,
+  "households": 26,
+  "license_no": "81鶯使字第00505號",
+  "onsale_ids": []
+ },
+ "鶯歌國寶": {
+  "p": {
+   "base_area": {
+    "v": "約 211.99 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956017,
+  "lng": 121.344517,
+  "address": "新北市鶯歌區中山路329巷22弄15號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 40,
+  "license_no": "83鶯使字第00963號",
+  "onsale_ids": []
+ },
+ "鶯歌經典": {
+  "p": {
+   "base_area": {
+    "v": "約 302.44 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.954221,
+  "lng": 121.352004,
+  "address": "新北市鶯歌區建國路122號",
+  "district": "鶯歌區",
+  "age_years": 21,
+  "households": 57,
+  "license_no": "94鶯使字第588號",
+  "onsale_ids": [],
+  "parking_total": 55
+ },
+ "鶯農大廈": {
+  "p": {
+   "base_area": {
+    "v": "約 340.77 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.955356,
+  "lng": 121.355103,
+  "address": "鶯歌鎮建國路66號3樓之2",
+  "district": "鶯歌區",
+  "age_years": 21,
+  "households": 35,
+  "license_no": "95鶯使字第0032號",
+  "onsale_ids": [],
+  "parking_total": 48
+ },
+ "麗寶香榭": {
+  "p": {
+   "base_area": {
+    "v": "約 1659.21 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "9 棟（3 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.956365,
+  "lng": 121.356081,
+  "address": "鶯歌鎮建國路18號8樓",
+  "district": "鶯歌區",
+  "age_years": 20,
+  "households": 204,
+  "license_no": "96鶯使字第0339號",
+  "onsale_ids": [],
+  "parking_total": 399
+ },
+ "麗星華廈": {
+  "lat": 24.955661,
+  "lng": 121.352089,
+  "address": "新北市鶯歌區中正一路117號",
+  "district": "鶯歌區",
+  "license_no": "84鶯使字第00348號",
+  "onsale_ids": []
+ },
+ "龍比金鑽": {
+  "p": {
+   "base_area": {
+    "v": "約 224.72 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.953877,
+  "lng": 121.351769,
+  "address": "新北市鶯歌區建國路127號",
+  "district": "鶯歌區",
+  "age_years": 32,
+  "households": 62,
+  "license_no": "084鶯使字第00453號",
+  "onsale_ids": [
+   "7541386"
+  ]
+ },
+ "龍鳳呈祥": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.944788,
+  "lng": 121.341496,
+  "address": "鶯歌鎮國中街6~18－(雙)號1~7樓",
+  "district": "鶯歌區",
+  "age_years": 28,
+  "facilities": [
+   "自行處理"
+  ],
+  "households": 55,
+  "license_no": "87鶯使字第 0567 號",
+  "onsale_ids": [
+   "7601850",
+   "7638135"
+  ]
+ },
+ "龍鳳天地": {
+  "address": "桃園區樹仁三街103巷28號",
+  "district": "桃園區",
+  "license_no": "(93)桃縣工建使字第桃01175號",
+  "onsale_ids": [
+   "7521339"
+  ]
+ },
+ "宏苑The One": {
+  "lat": 24.96985,
+  "lng": 121.332199,
+  "district": "鶯歌區",
+  "households": 116,
+  "onsale_ids": [],
+  "parking_total": 115
+ },
+ "柏迪庭園 1": {
+  "p": {
+   "base_area": {
+    "v": "約 990.07 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.973305,
+  "lng": 121.32672,
+  "address": "鶯歌鎮吉三街26巷2-38號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 38,
+  "license_no": "82鶯使字第 0853 號",
+  "onsale_ids": [
+   "7510568"
+  ]
+ },
+ "100-02新美館": {
+  "p": {
+   "builder": {
+    "v": "萬代福營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 82 元（推算：信義在售單筆月管理費 2,134 元、建物 33.43 坪、車位 1 個，統一扣汽車位 500／位後計算；永慶社區頁標示 85，相符）",
+    "est": true
+   },
+   "architect": {
+    "v": "聶玉璞",
+    "est": false
+   },
+   "base_area": {
+    "v": "416 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "佳瑞建設、寶佳機構",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建德國小（國小學區）、福豐國中（國中學區）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "33.47%",
+    "est": false
+   }
+  },
+  "address": "桃園市桃園區樹仁三街87巷22號",
+  "district": "桃園區",
+  "age_years": 15,
+  "households": 85,
+  "license_no": "(100)桃縣工建使字第桃01188號",
+  "onsale_ids": []
+ },
+ "丞石菁英薈": {
+  "p": {
+   "builder": {
+    "v": "宜佳營造工程有限公司",
+    "est": false
+   },
+   "life_bus": {
+    "v": "981.F656",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 87 元（推算：樂屋在售單筆月管理費 4,142 元、總坪 55.12 坪、車位 1 個 13.45 坪，統一扣汽車位 500 後計算）",
+    "est": true
+   },
+   "architect": {
+    "v": "卓玲建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "丞石建築開發有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "2",
+    "est": false
+   },
+   "life_park": {
+    "v": "鳳福公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "4",
+    "est": false
+   },
+   "life_market": {
+    "v": "新三沅市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鳳鳴國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 31.17%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.973227,
+  "lng": 121.328927,
+  "district": "鶯歌區",
+  "age_years": 9,
+  "households": 78,
+  "license_no": "106鶯使字第00484號",
+  "onsale_ids": [
+   "7342266",
+   "7575037"
+  ],
+  "parking_total": 83
+ },
+ "中正新天地": {
+  "lat": 24.95422,
+  "lng": 121.338673,
+  "address": "鶯歌鎮鶯桃路97巷1~18號1~9樓",
+  "district": "鶯歌區",
+  "license_no": "85鶯使字第 1527 號",
+  "onsale_ids": [
+   "7075282"
+  ]
+ },
+ "京懋明日和": {
+  "lat": 24.969011,
+  "lng": 121.331098,
+  "district": "鶯歌區",
+  "onsale_ids": []
+ },
+ "億昌陶瓷館": {
+  "p": {
+   "builder": {
+    "v": "信德工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳金水建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 646.88 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.951619,
+  "lng": 121.348625,
+  "address": "新北市鶯歌區陶瓷街12號等",
+  "district": "鶯歌區",
+  "age_years": 13,
+  "households": 8,
+  "license_no": "102鶯使字第558號",
+  "onsale_ids": [],
+  "parking_total": 21
+ },
+ "別墅唐寧街": {
+  "lat": 24.95458,
+  "lng": 121.340131,
+  "address": "鶯歌鎮永明街60巷58弄28號",
+  "district": "鶯歌區",
+  "license_no": "88鶯使字第 0103 號",
+  "onsale_ids": [
+   "7436927"
+  ]
+ },
+ "台北新世紀": {
+  "p": {
+   "base_area": {
+    "v": "約 421.17 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.941516,
+  "lng": 121.338166,
+  "address": "鶯歌鎮中正三路100巷7號3樓",
+  "district": "鶯歌區",
+  "age_years": 34,
+  "households": 82,
+  "license_no": "82鶯使字第 0250 號",
+  "onsale_ids": []
+ },
+ "合康世紀滙": {
+  "p": {
+   "floors_up": {
+    "v": "11 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "4 層",
+    "est": false
+   }
+  },
+  "lat": 24.971407,
+  "lng": 121.333739,
+  "district": "鶯歌區",
+  "households": 204,
+  "onsale_ids": []
+ },
+ "君邑雷諾瓦": {
+  "p": {
+   "builder": {
+    "v": "捷堡營造工程有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 89 元（推算：樂屋在售單筆月管理費 5,100 元、建物 64.51 坪、車位 2 個共 18.32 坪，統一扣汽車位 500／位後計算）",
+    "est": true
+   },
+   "architect": {
+    "v": "聶玉璞建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 666.14 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "34.9%",
+    "est": true
+   }
+  },
+  "lat": 24.939724,
+  "lng": 121.339423,
+  "address": "鶯歌區國中街163號2樓",
+  "district": "鶯歌區",
+  "age_years": 12,
+  "households": 88,
+  "license_no": "104鶯使字第149號",
+  "onsale_ids": [
+   "7048416",
+   "7123631",
+   "7440892",
+   "7610253"
+  ],
+  "parking_total": 131
+ },
+ "定泰公園翫": {
+  "p": {
+   "builder": {
+    "v": "宏濱營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "呂文程建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.972989,
+  "lng": 121.335416,
+  "address": "新北市鶯歌區龍五路282號",
+  "district": "鶯歌區",
+  "age_years": 5,
+  "households": 83,
+  "license_no": "110鶯使字第280號",
+  "onsale_ids": [],
+  "parking_total": 87
+ },
+ "山水綠庭Ⅱ": {
+  "p": {
+   "base_area": {
+    "v": "約 491.56 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "連朋建設",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.9662,
+  "lng": 121.333059,
+  "district": "鶯歌區",
+  "age_years": 31,
+  "households": 49,
+  "license_no": "85鶯使字第00678號",
+  "onsale_ids": [],
+  "parking_total": 0
+ },
+ "幸福莊園一": {
+  "p": {
+   "builder": {
+    "v": "揚潤營造股份有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 70 元（推算：樂屋在售單筆月管理費 2,251 元、總坪 34.22 坪、車位 1 個 9.21 坪，統一扣汽車位 500 後計算）",
+    "est": true
+   },
+   "architect": {
+    "v": "呂建勳建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "新潤建設（新潤興業）",
+    "est": false
+   },
+   "elevators": {
+    "v": "2",
+    "est": false
+   },
+   "life_park": {
+    "v": "鳳福公園",
+    "est": false
+   },
+   "life_market": {
+    "v": "新三沅市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鳳鳴國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "33.2%",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.975539,
+  "lng": 121.329931,
+  "address": "新北市鶯歌區鳳福路155號",
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 245,
+  "license_no": "108鶯使字第00401號",
+  "onsale_ids": [
+   "7521085",
+   "7573730"
+  ],
+  "parking_total": 201
+ },
+ "微笑海悦NO2": {
+  "p": {
+   "builder": {
+    "v": "築安營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "呂建勳建築師事務所",
+    "est": false
+   }
+  },
+  "lat": 24.971848,
+  "lng": 121.333919,
+  "district": "鶯歌區",
+  "age_years": 1,
+  "households": 83,
+  "license_no": "115鶯使字第00176號",
+  "onsale_ids": [],
+  "parking_total": 84
+ },
+ "新三沅商場": {
+  "p": {
+   "builder": {
+    "v": "啟程營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "陳彥翰建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 750.79 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "2 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.975805,
+  "lng": 121.332313,
+  "address": "新北市鶯歌區鳳福路2鄰鳳福路240號",
+  "district": "鶯歌區",
+  "age_years": 4,
+  "households": 3,
+  "license_no": "111鶯使字第00202號",
+  "onsale_ids": [],
+  "parking_total": 7
+ },
+ "新香格里拉": {
+  "p": {
+   "base_area": {
+    "v": "約 482.48 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.954332,
+  "lng": 121.344909,
+  "address": "台北縣鶯歌鎮育賢街7號7樓",
+  "district": "鶯歌區",
+  "age_years": 35,
+  "households": 57,
+  "license_no": "81鶯使字第117號",
+  "onsale_ids": []
+ },
+ "欣百齡物流": {
+  "p": {
+   "builder": {
+    "v": "林岳營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "龔逸臣建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 16080.08 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "2 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.965464,
+  "lng": 121.329549,
+  "address": "新北市鶯歌區福德一路1號",
+  "district": "鶯歌區",
+  "age_years": 14,
+  "households": 2,
+  "license_no": "101鶯使字第0462號",
+  "onsale_ids": [],
+  "parking_total": 155
+ },
+ "皇翔峇里島": {
+  "district": "三峽區",
+  "onsale_ids": []
+ },
+ "花．禪．湯": {
+  "p": {
+   "base_area": {
+    "v": "約 558.41 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "5 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "20 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.942419,
+  "lng": 121.339611,
+  "address": "鶯歌鎮中正三路19號1樓",
+  "district": "鶯歌區",
+  "age_years": 21,
+  "households": 22,
+  "license_no": "95鶯使字第0182號",
+  "onsale_ids": [],
+  "parking_total": 22
+ },
+ "菁英薈二期": {
+  "p": {
+   "builder": {
+    "v": "振昇營造",
+    "est": false
+   },
+   "life_bus": {
+    "v": "981.Ｆ656",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪約 52 元（依 1 件案件推算）",
+    "est": true
+   },
+   "architect": {
+    "v": "蕭家福建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "丞石建築開發有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "2",
+    "est": false
+   },
+   "life_park": {
+    "v": "鳳福公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "7",
+    "est": false
+   },
+   "life_market": {
+    "v": "新三沅市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鳳鳴國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 34.66%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.972711,
+  "lng": 121.330606,
+  "district": "鶯歌區",
+  "age_years": 7,
+  "households": 198,
+  "license_no": "108鶯使字第00387號",
+  "onsale_ids": [
+   "7473542"
+  ],
+  "parking_total": 198
+ },
+ "豐億梧桐院": {
+  "lat": 24.968868,
+  "lng": 121.333919,
+  "district": "鶯歌區",
+  "onsale_ids": []
+ },
+ "豐采一品苑": {
+  "p": {
+   "builder": {
+    "v": "大業工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "劉書文建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 344.70 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.955958,
+  "lng": 121.355074,
+  "address": "新北市鶯歌區仁愛路75號2樓",
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 39,
+  "license_no": "113鶯使字第00004號",
+  "onsale_ids": [],
+  "parking_total": 38
+ },
+ "金和昌仰沐": {
+  "lat": 24.971073,
+  "lng": 121.334888,
+  "district": "鶯歌區",
+  "households": 49,
+  "onsale_ids": [],
+  "parking_total": 54
+ },
+ "鶯花墅壹期": {
+  "p": {
+   "base_area": {
+    "v": "約 232.99 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "8 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.947567,
+  "lng": 121.343136,
+  "address": "台北縣鶯歌鎮尖山路212巷27號",
+  "district": "鶯歌區",
+  "age_years": 18,
+  "households": 8,
+  "license_no": "98鶯使字第328號",
+  "onsale_ids": [],
+  "parking_total": 8
+ },
+ "鶯花墅貳期": {
+  "p": {
+   "base_area": {
+    "v": "約 253.87 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "9 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.946984,
+  "lng": 121.343401,
+  "address": "新北市鶯歌區尖山路216號",
+  "district": "鶯歌區",
+  "age_years": 18,
+  "households": 9,
+  "license_no": "98鶯使字第329號",
+  "onsale_ids": [],
+  "parking_total": 9
+ },
+ "台北康橋B區": {
+  "p": {
+   "base_area": {
+    "v": "約 221.43 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.940936,
+  "lng": 121.339682,
+  "address": "鶯歌鎮中正三路福德巷9.13.15.17號1~7樓",
+  "district": "鶯歌區",
+  "households": 39,
+  "license_no": "85鶯使字第 0268 號",
+  "onsale_ids": [
+   "7318766"
+  ]
+ },
+ "山水綠庭 - 1": {
+  "lat": 24.967088,
+  "lng": 121.332597,
+  "address": "鶯歌鎮永福街1.5－1~6號",
+  "district": "鶯歌區",
+  "households": 63,
+  "license_no": "80鶯使字第 1129 號",
+  "onsale_ids": [
+   "7344092"
+  ],
+  "parking_total": 63
+ },
+ "森聯LIFE森睦": {
+  "p": {
+   "builder": {
+    "v": "森碁營造有限公司",
+    "est": false
+   },
+   "life_bus": {
+    "v": "F656F657鳳福路",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪約 80 元（依在售案件推算，非管委會公告）",
+    "est": true
+   },
+   "architect": {
+    "v": "三大聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "1309.5 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "森寶開發、一福開發（森聯機構）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "鳳福公園步行約 4 分鐘（270 公尺）",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "鳳鳴國小步行約 13 分鐘（1.0 公里）；鳳鳴國中步行約 13 分鐘（900 公尺）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 35.53%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.973663,
+  "lng": 121.328867,
+  "address": "新北市鶯歌區鳳七路300號",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "facilities": [
+   "交誼廳",
+   "信箱區",
+   "健身房",
+   "兒童遊戲室",
+   "冷藏廚餘機",
+   "投籃機",
+   "接待櫃台",
+   "撞球桌",
+   "棋藝室",
+   "獨立垃圾集中室",
+   "監視系統",
+   "視聽室／KTV",
+   "警衛",
+   "資源回收區",
+   "露台",
+   "餐廳空間"
+  ],
+  "households": 201,
+  "license_no": "113鶯使字第00207號",
+  "onsale_ids": [
+   "7286540",
+   "7561674"
+  ],
+  "parking_total": 202
+ },
+ "華登御墅NO11": {
+  "p": {
+   "builder": {
+    "v": "長佑營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "江繼明建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 250.88 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "10 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.949517,
+  "lng": 121.347423,
+  "address": "新北市鶯歌區尖山路86巷15號等",
+  "district": "鶯歌區",
+  "households": 13,
+  "license_no": "103鶯使字第027號",
+  "onsale_ids": [
+   "7542491"
+  ],
+  "parking_total": 9
+ },
+ "陸光新城C區": {
+  "address": "龜山區陸光路81號等",
+  "district": "龜山區",
+  "license_no": "(94)桃縣工建使字第龜01906號",
+  "onsale_ids": []
+ },
+ "森聯LIFE-森耀": {
+  "p": {
+   "builder": {
+    "v": "森碁營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪約 60 元",
+    "est": true
+   },
+   "architect": {
+    "v": "三大聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1210.87 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟（A、B）",
+    "est": false
+   },
+   "developer": {
+    "v": "永聯建設股份有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "2部",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "per_floor": {
+    "v": "10戶",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鳳鳴國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 34.11～34.38%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.972279,
+  "lng": 121.335094,
+  "address": "新北市鶯歌區鳳三路66號",
+  "district": "鶯歌區",
+  "age_years": 2,
+  "facilities": [
+   "總幹事室",
+   "舞蹈室",
+   "兒童遊戲室",
+   "社區秘書",
+   "24 小時警衛",
+   "腳踏車練習室",
+   "獨立垃圾集中室",
+   "資源回收區",
+   "綜合休閒室",
+   "冷藏廚餘機",
+   "撞球桌",
+   "室內慢跑道",
+   "露台",
+   "清潔人員",
+   "管理公司",
+   "中庭花園",
+   "桌遊室",
+   "視聽室／KTV",
+   "沙發等候區",
+   "舊衣回收箱",
+   "監視系統",
+   "健身房",
+   "樂器練習室",
+   "飯店式大廳",
+   "接待櫃台",
+   "信箱區",
+   "曬被區"
+  ],
+  "households": 170,
+  "license_no": "113鶯使字第00258號",
+  "onsale_ids": [
+   "7552051"
+  ],
+  "parking_total": 170
+ },
+ "台灣大友茶葉": {
+  "p": {
+   "builder": {
+    "v": "旭源營造工程股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "白肇亮建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 676.39 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.95604,
+  "lng": 121.359117,
+  "address": "新北市鶯歌區文化路59號",
+  "district": "鶯歌區",
+  "age_years": 4,
+  "households": 7,
+  "license_no": "111鶯使字第00296號",
+  "onsale_ids": [],
+  "parking_total": 21
+ },
+ "君邑維特魯威": {
+  "district": "龜山區",
+  "onsale_ids": [
+   "7582515"
+  ]
+ },
+ "大吉地第一期": {
+  "p": {
+   "base_area": {
+    "v": "約 446.19 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.95485,
+  "lng": 121.345007,
+  "address": "鶯歌鎮育智路－82號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 77,
+  "license_no": "83鶯使字第 0559 號",
+  "onsale_ids": []
+ },
+ "天地美墅一期": {
+  "p": {
+   "base_area": {
+    "v": "約 235.51 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "8 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.949083,
+  "lng": 121.345015,
+  "address": "台北縣鶯歌鎮尖山路166巷30號",
+  "district": "鶯歌區",
+  "age_years": 17,
+  "households": 8,
+  "license_no": "98鶯使字第570號",
+  "onsale_ids": [],
+  "parking_total": 8
+ },
+ "天地美墅二期": {
+  "p": {
+   "base_area": {
+    "v": "約 131.82 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "5 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.949359,
+  "lng": 121.344849,
+  "address": "台北縣鶯歌鎮尖山路166巷48號",
+  "district": "鶯歌區",
+  "age_years": 17,
+  "households": 5,
+  "license_no": "98鶯使字第569號",
+  "onsale_ids": [],
+  "parking_total": 5
+ },
+ "安家凱薩會館": {
+  "p": {
+   "base_area": {
+    "v": "約 939.87 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "29.2%",
+    "est": false
+   }
+  },
+  "lat": 24.941743,
+  "lng": 121.342284,
+  "address": "台北縣鶯歌鎮國中街69號13樓",
+  "district": "鶯歌區",
+  "age_years": 19,
+  "households": 98,
+  "license_no": "97鶯使字第00109號",
+  "onsale_ids": [
+   "7462076"
+  ],
+  "parking_total": 135
+ },
+ "建國名園公寓": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.951161,
+  "lng": 121.341396,
+  "address": "鶯歌鎮建國路466至498－(雙)號",
+  "district": "鶯歌區",
+  "age_years": 34,
+  "households": 110,
+  "license_no": "82鶯使字第 0101 號",
+  "onsale_ids": []
+ },
+ "悅園公寓大廈": {
+  "p": {
+   "base_area": {
+    "v": "約 218.41 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.939741,
+  "lng": 121.337926,
+  "address": "鶯歌鎮公園路13號3樓",
+  "district": "鶯歌區",
+  "age_years": 22,
+  "households": 16,
+  "license_no": "94鶯使字第0156號",
+  "onsale_ids": [],
+  "parking_total": 18
+ },
+ "竣園台北捷韻": {
+  "p": {
+   "builder": {
+    "v": "長佑營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "謝樹林建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 179.47 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "9 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.957221,
+  "lng": 121.339896,
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 25,
+  "license_no": "109鶯使字第00260號",
+  "onsale_ids": [
+   "7515508"
+  ],
+  "parking_total": 11
+ },
+ "新潤幸福莊園2": {
+  "p": {
+   "builder": {
+    "v": "暐潤營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 87 元（推算：樂屋兩筆在售，月管理費 2,440／2,400 元，各扣汽車位 500 元、除以扣車位後坪數 22.37／21.82 坪，結果相近）",
+    "est": true
+   },
+   "architect": {
+    "v": "呂建勳建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "新潤興業股份有限公司",
+    "est": false
+   },
+   "elevators": {
+    "v": "2",
+    "est": false
+   },
+   "floors_up": {
+    "v": "15",
+    "est": false
+   },
+   "life_park": {
+    "v": "鳳福公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "9",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3",
+    "est": false
+   },
+   "life_market": {
+    "v": "新三沅市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鳳鳴國小",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "33.8%",
+    "est": true
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.975669,
+  "lng": 121.330343,
+  "address": "新北市鶯歌區鳳福路177號",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "facilities": [
+   "獨立垃圾集中室",
+   "冷藏廚餘機",
+   "垃圾冷藏庫",
+   "資源回收區",
+   "健身房",
+   "閱覽室／圖書室",
+   "兒童遊戲室",
+   "24 小時警衛"
+  ],
+  "households": 257,
+  "license_no": "109鶯使字第430號",
+  "onsale_ids": [
+   "7316893",
+   "7561413",
+   "7596314",
+   "7601444",
+   "7628991"
+  ],
+  "parking_total": 198
+ },
+ "森聯之王-森藏": {
+  "p": {
+   "builder": {
+    "v": "森碁營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "廖錦盈建築師事務所",
+    "est": false
+   },
+   "developer": {
+    "v": "文森建設股份有限公司（森聯機構）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "約 31.81%",
+    "est": true
+   }
+  },
+  "lat": 24.968482,
+  "lng": 121.333459,
+  "address": "新北市鶯歌區永和街91號等",
+  "district": "鶯歌區",
+  "age_years": 6,
+  "facilities": [
+   "交誼廳",
+   "健身房"
+  ],
+  "households": 30,
+  "license_no": "109鶯使字第349號",
+  "onsale_ids": [
+   "6983022",
+   "7150185"
+  ],
+  "parking_total": 35
+ },
+ "華登經典 - NO.8": {
+  "p": {
+   "builder": {
+    "v": "長佑營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "江繼明建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 448.61 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "16 棟（4 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955498,
+  "lng": 121.345244,
+  "address": "新北市鶯歌區育智路25號",
+  "district": "鶯歌區",
+  "households": 16,
+  "license_no": "100鶯使字第567號",
+  "onsale_ids": [
+   "7058367"
+  ],
+  "parking_total": 16
+ },
+ "鳴日之城-日安": {
+  "lat": 24.972954,
+  "lng": 121.324324,
+  "district": "鶯歌區",
+  "onsale_ids": []
+ },
+ "鳴日之城-日禾": {
+  "lat": 24.972743,
+  "lng": 121.324752,
+  "district": "鶯歌區",
+  "onsale_ids": []
+ },
+ "易居邦3-心自慢": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 738.17 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   }
+  },
+  "lat": 24.940969,
+  "lng": 121.341614,
+  "district": "鶯歌區",
+  "age_years": 6,
+  "households": 95,
+  "license_no": "109鶯使字第00208號",
+  "onsale_ids": [],
+  "parking_total": 95
+ },
+ "易居邦5-家自慢": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 468.46 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "11 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "2 層",
+    "est": false
+   }
+  },
+  "lat": 24.944882,
+  "lng": 121.340778,
+  "district": "鶯歌區",
+  "age_years": 2,
+  "households": 54,
+  "license_no": "113鶯使字第00355號",
+  "onsale_ids": [],
+  "parking_total": 48
+ },
+ "思夢樂鶯歌鳳鳴": {
+  "p": {
+   "builder": {
+    "v": "成鴻營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "傅紀宏建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1021.42 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "1 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.97189,
+  "lng": 121.335254,
+  "address": "新北市鶯歌區鳳三路60號",
+  "district": "鶯歌區",
+  "age_years": 4,
+  "households": 2,
+  "license_no": "112鶯使字第00092",
+  "onsale_ids": [],
+  "parking_total": 14
+ },
+ "第一家庭 - 二期": {
+  "p": {
+   "life_bus": {
+    "v": "F651/鶯歌火車站",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 126.68 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "鶯歌古鐘樓公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "3",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "鶯歌公有市場/全聯",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鶯歌國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立鶯歌國中",
+    "est": false
+   }
+  },
+  "lat": 24.953181,
+  "lng": 121.353709,
+  "district": "鶯歌區",
+  "age_years": 27,
+  "households": 20,
+  "license_no": "89鶯使字第00177號",
+  "onsale_ids": [
+   "7560038"
+  ]
+ },
+ "紅透天花園別墅": {
+  "p": {
+   "base_area": {
+    "v": "約 2066.98 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "83 棟（7 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.962934,
+  "lng": 121.330684,
+  "address": "台北縣鶯歌鎮鶯桃路413巷37弄20號",
+  "district": "鶯歌區",
+  "age_years": 18,
+  "households": 83,
+  "license_no": "97鶯使字第604號",
+  "onsale_ids": [
+   "7611625"
+  ],
+  "parking_total": 84
+ },
+ "美力城邦國美館": {
+  "p": {
+   "builder": {
+    "v": "萬代福營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 43 元（推算：信義在售單筆月管理費 3,780 元、建物 82.94 坪、車位 2 個，統一扣汽車位 500／位後計算；永慶社區頁標示 45，相符）",
+    "est": true
+   },
+   "architect": {
+    "v": "聶玉璞",
+    "est": false
+   },
+   "base_area": {
+    "v": "1,558 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "7 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "佳瑞建設、寶佳機構",
+    "est": false
+   },
+   "floors_up": {
+    "v": "15 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建德國小（國小學區）、福豐國中（國中學區）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "29.92%",
+    "est": false
+   }
+  },
+  "address": "桃園市桃園區樹仁三街87巷1號",
+  "district": "桃園區",
+  "age_years": 14,
+  "households": 215,
+  "license_no": "(101)桃縣工建使字第桃00905號",
+  "onsale_ids": []
+ },
+ "美力城邦極美館": {
+  "p": {
+   "builder": {
+    "v": "萬代福營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 46 元（推算：591 在售單筆月管理費 1,785 元、建物 36.54 坪、車位 1 個 8.85 坪，統一扣汽車位 500 後計算；591 社區概況同為 1,785 元；永慶社區頁標示 50～80，僅一筆有填，待下一筆對照）",
+    "est": true
+   },
+   "architect": {
+    "v": "聶玉璞",
+    "est": false
+   },
+   "base_area": {
+    "v": "1,221 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "5 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "佳瑞建設、寶佳機構",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建德國小（國小學區）、福豐國中（國中學區）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "31.82%",
+    "est": false
+   }
+  },
+  "address": "桃園市桃園區樹仁三街15巷40號",
+  "district": "桃園區",
+  "age_years": 13,
+  "households": 214,
+  "license_no": "(103)桃縣工建使字第桃00424號",
+  "onsale_ids": []
+ },
+ "美力城邦艾美館": {
+  "p": {
+   "builder": {
+    "v": "萬代福營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 50 元（永慶社區頁標示）；591 沒有資料",
+    "est": false
+   },
+   "architect": {
+    "v": "聶玉璞",
+    "est": false
+   },
+   "base_area": {
+    "v": "574 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "佳瑞建設、寶佳機構",
+    "est": false
+   },
+   "floors_up": {
+    "v": "14 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建德國小（國小學區）、福豐國中（國中學區）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.01%",
+    "est": false
+   }
+  },
+  "address": "桃園市桃園區樹仁三街15巷107號",
+  "district": "桃園區",
+  "households": 79,
+  "license_no": "(102)桃縣工建使字第桃00868號",
+  "onsale_ids": []
+ },
+ "美力城邦藝美館": {
+  "p": {
+   "builder": {
+    "v": "萬代福營造有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "每坪每月約 70 元（推算：591 與樂屋在售單筆同為月管理費 3,096 元、建物 49.97 坪、車位 1 個 12.88 坪，統一扣汽車位 500 後計算）",
+    "est": true
+   },
+   "architect": {
+    "v": "聶玉璞",
+    "est": false
+   },
+   "base_area": {
+    "v": "470 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "佳瑞建設、寶佳機構",
+    "est": false
+   },
+   "floors_up": {
+    "v": "13 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "3 層",
+    "est": false
+   },
+   "life_school": {
+    "v": "建德國小（國小學區）、福豐國中（國中學區）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "31.76%",
+    "est": false
+   }
+  },
+  "address": "桃園市桃園區樹仁三街15巷7號",
+  "district": "桃園區",
+  "age_years": 15,
+  "households": 73,
+  "license_no": "(101)桃縣工建使字第桃00465號",
+  "onsale_ids": []
+ },
+ "美麗宏國 - 乙區": {
+  "p": {
+   "developer": {
+    "v": "台隆建設",
+    "est": false
+   },
+   "floors_up": {
+    "v": "11 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.942095,
+  "lng": 121.337113,
+  "address": "鶯歌鎮高職西街41~73號",
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 189,
+  "license_no": "87鶯使字第 0482 號",
+  "onsale_ids": [
+   "7520470",
+   "7639028"
+  ]
+ },
+ "美麗宏國 - 甲區": {
+  "p": {
+   "life_bus": {
+    "v": "D651",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "developer": {
+    "v": "台隆建設",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "floors_up": {
+    "v": "12 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "尖福公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "4",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "建國市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立二橋國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立尖山國中",
+    "est": false
+   }
+  },
+  "lat": 24.942253,
+  "lng": 121.336583,
+  "district": "鶯歌區",
+  "age_years": 29,
+  "households": 186,
+  "license_no": "87鶯使字第00483號",
+  "onsale_ids": [
+   "7450259"
+  ]
+ },
+ "蘋果村（桃園）": {
+  "p": {
+   "builder": {
+    "v": "友明工程有限公司",
+    "est": false
+   },
+   "mgmt_fee": {
+    "v": "800 元/戶/月",
+    "est": false
+   },
+   "architect": {
+    "v": "侯西泉",
+    "est": false
+   },
+   "base_area": {
+    "v": "1,435 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "3 棟（591）；11 棟（永慶）",
+    "est": false
+   },
+   "developer": {
+    "v": "裕華建設股份有限公司",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "life_park": {
+    "v": "莊敬公園（旁有展演中心、圖書館、電影院）",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2～4 戶",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   },
+   "life_market": {
+    "v": "南平黃昏市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "同安國小（國小學區）",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "28.25%（591）；28.0%（永慶）",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "經國國中（國中學區）",
+    "est": false
+   }
+  },
+  "district": "桃園區",
+  "age_years": 33,
+  "households": 273,
+  "license_no": "(82)桃縣工建使字第其00516號",
+  "onsale_ids": [
+   "7631169"
+  ]
+ },
+ "豐采人生 - Ｂ區": {
+  "p": {
+   "base_area": {
+    "v": "約 431.97 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "5 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.9408,
+  "lng": 121.339316,
+  "address": "鶯歌鎮中正三路福德巷2弄17號3樓",
+  "district": "鶯歌區",
+  "households": 39,
+  "license_no": "95鶯使字第0037號",
+  "onsale_ids": [
+   "7273098"
+  ],
+  "parking_total": 18
+ },
+ "香格里拉雅緻園": {
+  "p": {
+   "base_area": {
+    "v": "約 543.46 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "7 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.957528,
+  "lng": 121.34984,
+  "address": "新北市鶯歌區中山路138巷3號之2",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 70,
+  "license_no": "83鶯使字第00429號",
+  "onsale_ids": []
+ },
+ "蒔繪/華登金捷殿": {
+  "p": {
+   "builder": {
+    "v": "長佑營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "江繼明建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1124.09 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "36 棟（8 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "6 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.955602,
+  "lng": 121.344384,
+  "address": "新北市鶯歌區育智路2號",
+  "district": "鶯歌區",
+  "age_years": 13,
+  "households": 36,
+  "license_no": "103鶯使字第00156號",
+  "onsale_ids": [
+   "7297645"
+  ],
+  "parking_total": 56
+ },
+ "遠東生活館 - B區": {
+  "p": {
+   "life_bus": {
+    "v": "908.910.F628",
+    "est": false
+   },
+   "elevators": {
+    "v": "1",
+    "est": false
+   },
+   "life_park": {
+    "v": "安溪路河堤步道",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2",
+    "est": false
+   },
+   "life_market": {
+    "v": "全聯/黃昏市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立安溪國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立安溪國中",
+    "est": false
+   }
+  },
+  "district": "三峽區",
+  "households": 72,
+  "onsale_ids": [
+   "7574716"
+  ]
+ },
+ "樹德金融商業大樓": {
+  "p": {
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "10 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.956858,
+  "lng": 121.35365,
+  "address": "鶯歌鎮仁愛路1號",
+  "district": "鶯歌區",
+  "age_years": 25,
+  "households": 11,
+  "license_no": "90鶯使字第0466號",
+  "onsale_ids": []
+ },
+ "鳳鳴首席芳鄰大廈": {
+  "p": {
+   "base_area": {
+    "v": "約 771.64 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.965241,
+  "lng": 121.333385,
+  "address": "鶯歌鎮鳳鳴街162巷2弄1號-182號",
+  "district": "鶯歌區",
+  "age_years": 27,
+  "households": 93,
+  "license_no": "88鶯使字第0671號",
+  "onsale_ids": [
+   "7556891"
+  ],
+  "parking_total": 0
+ },
+ "台北區管理委員會城": {
+  "p": {
+   "base_area": {
+    "v": "約 984.94 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "2 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "8 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "1 層",
+    "est": false
+   }
+  },
+  "lat": 24.954497,
+  "lng": 121.338014,
+  "address": "鶯歌鎮鶯桃路129巷2.4.6.8號",
+  "district": "鶯歌區",
+  "age_years": 33,
+  "households": 160,
+  "license_no": "83鶯使字第 0108 號",
+  "onsale_ids": []
+ },
+ "合嘉易居邦NO.4-景自慢": {
+  "p": {
+   "builder": {
+    "v": "洛城營造有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "閤康聯合建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 1593.71 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "4 棟（2 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "15 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "4 層",
+    "est": false
+   },
+   "public_ratio": {
+    "v": "32.0%",
+    "est": false
+   }
+  },
+  "lat": 24.945291,
+  "lng": 121.340304,
+  "district": "鶯歌區",
+  "age_years": 3,
+  "households": 226,
+  "license_no": "112鶯使字第00152號",
+  "onsale_ids": [
+   "7518576",
+   "7557385"
+  ],
+  "parking_total": 218
+ },
+ "中湖山水名邸公寓大廈": {
+  "p": {
+   "base_area": {
+    "v": "約 204.52 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "6 棟（6 幢）",
+    "est": false
+   },
+   "floors_up": {
+    "v": "24 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.973776,
+  "lng": 121.349735,
+  "address": "鶯歌鎮中湖街152巷7號",
+  "district": "鶯歌區",
+  "age_years": 21,
+  "households": 6,
+  "license_no": "94鶯使字第0465號",
+  "onsale_ids": [],
+  "parking_total": 6
+ },
+ "太平洋水鄉國際渡假村": {
+  "district": "桃園區",
+  "onsale_ids": []
+ },
+ "鶯歌福德一路2~24號(双)": {
+  "p": {
+   "life_bus": {
+    "v": "981/265鳳鳴國中站",
+    "est": false
+   },
+   "life_park": {
+    "v": "鳳鳴公園",
+    "est": false
+   },
+   "per_floor": {
+    "v": "2",
+    "est": false
+   },
+   "life_market": {
+    "v": "新三沅市場",
+    "est": false
+   },
+   "life_school": {
+    "v": "市立鳳鳴國小",
+    "est": false
+   },
+   "life_school_junior": {
+    "v": "市立鳳鳴國中",
+    "est": false
+   }
+  },
+  "lat": 24.966891,
+  "lng": 121.329761,
+  "district": "鶯歌區",
+  "households": 1,
+  "onsale_ids": []
+ },
+ "八德福德三街25~47號(單)": {
+  "district": "八德區",
+  "onsale_ids": []
+ },
+ "鶯桃璞居公寓大廈負責人": {
+  "p": {
+   "base_area": {
+    "v": "約 62.62 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.959374,
+  "lng": 121.336748,
+  "address": "鶯歌鎮鶯桃路232號",
+  "district": "鶯歌區",
+  "age_years": 22,
+  "households": 3,
+  "license_no": "94鶯使字第0081號",
+  "onsale_ids": [],
+  "parking_total": 0
+ },
+ "建合興業管理負責人(10808補登)": {
+  "p": {
+   "builder": {
+    "v": "龍揚營造股份有限公司",
+    "est": false
+   },
+   "architect": {
+    "v": "施振華建築師事務所",
+    "est": false
+   },
+   "base_area": {
+    "v": "約 460.93 坪",
+    "est": false
+   },
+   "buildings": {
+    "v": "1 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "3 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.950889,
+  "lng": 121.336536,
+  "address": "新北市鶯歌區建國路405巷3號",
+  "district": "鶯歌區",
+  "age_years": 10,
+  "households": 2,
+  "license_no": "105鶯使字第00297號",
+  "onsale_ids": [],
+  "parking_total": 7
+ },
+ "巴黎大街公寓大廈(補登報備資料)": {
+  "lat": 24.95447,
+  "lng": 121.348756,
+  "address": "鶯歌鎮南雅路33巷6弄5號3樓",
+  "district": "鶯歌區",
+  "license_no": "89鶯使字第0524號",
+  "onsale_ids": []
+ },
+ "文房市寶公寓大廈管理委員會(補登)": {
+  "p": {
+   "buildings": {
+    "v": "4 棟",
+    "est": false
+   },
+   "floors_up": {
+    "v": "4 層",
+    "est": false
+   },
+   "floors_down": {
+    "v": "0 層",
+    "est": false
+   }
+  },
+  "lat": 24.960111,
+  "lng": 121.33357,
+  "address": "新北市鶯歌區德昌街11至77號(單)",
+  "district": "鶯歌區",
+  "age_years": 26,
+  "households": 43,
+  "license_no": "89鶯使字第776號",
+  "onsale_ids": []
+ }
+}

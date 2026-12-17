@@ -1,36 +1,46 @@
 ---
 import { getCollection } from 'astro:content';
 import CommunityLayout from '../../layouts/CommunityLayout.astro';
+import CommunityFactsPage from '../../components/CommunityFactsPage.astro';
+import { allFacts, isRich, slugOf } from '../../lib/communityFacts';
 
+// 兩種頁面：①莎拉親筆的開箱文（src/content/communities）②只有資料卡的社區（後台資料庫，資料夠多才做）
 export async function getStaticPaths() {
   const communities = await getCollection('communities');
-  return communities.map((entry) => ({
-    params: { slug: entry.slug },
-    props: { entry },
-  }));
+  const written = new Set(communities.map((c) => c.data.community_name));
+  const cards = Object.entries(allFacts)
+    .filter(([name, f]) => !written.has(name) && isRich(f))
+    .map(([name, facts]) => ({ params: { slug: slugOf(name) }, props: { name, facts } }));
+  return [
+    ...communities.map((entry) => ({ params: { slug: entry.slug }, props: { entry } })),
+    ...cards,
+  ];
 }
 
-const { entry } = Astro.props;
-const { Content } = await entry.render();
-const d = entry.data;
+const { entry, name, facts } = Astro.props as any;
+const Content = entry ? (await entry.render()).Content : null;
+const d = entry?.data;
 ---
-<CommunityLayout
-  title={d.title}
-  description={d.title}
-  community_name={d.community_name}
-  region={d.region}
-  developer={d.developer}
-  year_built={d.year_built}
-  address={d.address}
-  units={d.units}
-  floors={d.floors}
-  parking_type={d.parking_type}
-  public_ratio={d.public_ratio}
-  management_fee={d.management_fee}
-  nearby_mrt={d.nearby_mrt}
-  cover_image={d.cover_image}
-  author={d.author}
-  date={d.date}
->
-  <Content />
-</CommunityLayout>
+{!entry && <CommunityFactsPage name={name} facts={facts} />}
+{entry && (
+  <CommunityLayout
+    title={d.title}
+    description={d.title}
+    community_name={d.community_name}
+    region={d.region}
+    developer={d.developer}
+    year_built={d.year_built}
+    address={d.address}
+    units={d.units}
+    floors={d.floors}
+    parking_type={d.parking_type}
+    public_ratio={d.public_ratio}
+    management_fee={d.management_fee}
+    nearby_mrt={d.nearby_mrt}
+    cover_image={d.cover_image}
+    author={d.author}
+    date={d.date}
+  >
+    <Content />
+  </CommunityLayout>
+)}

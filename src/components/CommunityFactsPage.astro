@@ -1,0 +1,94 @@
+---
+// 只有「社區資料卡」的社區頁（沒有莎拉親筆開箱文的社區）。資料來源與規則見 src/lib/communityFacts.ts。
+// 這一頁只放事實：不寫「可以買嗎」這類看法；莎拉寫了開箱文的社區，用 src/content/communities 的文章頁。
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SOURCE_NOTICE } from '../lib/pageNotice';
+import { rowsOf, lifeRowsOf, summaryOf, type Facts } from '../lib/communityFacts';
+import { photosOf, titleOf, priceParts, roadOf, districtOf } from '../lib/store';
+import listings from '../data/listings.json';
+
+const { name, facts } = Astro.props as { name: string; facts: Facts };
+const rows = rowsOf(facts);
+const life = lifeRowsOf(facts);
+const summary = summaryOf(name, facts);
+
+// 在售案件：資料庫說這個社區有哪些永慶編號，再對照官網店鋪清單（沒進店鋪的，例如屋主不要廣告的，不顯示）
+const byId = new Map((listings as any[]).map((i) => [String(i.id), i]));
+const items = facts.onsale_ids.map((id) => byId.get(String(id))).filter(Boolean) as any[];
+
+const placeSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Place',
+  name,
+  address: facts.address,
+  ...(facts.lat && facts.lng ? { geo: { '@type': 'GeoCoordinates', latitude: facts.lat, longitude: facts.lng } } : {}),
+  additionalProperty: rows.map((r) => ({ '@type': 'PropertyValue', name: r.label, value: r.value })),
+};
+---
+<BaseLayout title={`${name}｜${facts.district || ''}社區資料與在售房屋`} description={summary}>
+  <article class="section">
+    <div class="container article-layout">
+      <div class="prose">
+        <p class="card-region">{facts.district}．社區資料</p>
+        <h1>{name}</h1>
+        <p style="color: var(--text-soft); font-size: 0.95rem;">{summary}</p>
+
+        <h2>{name}目前在售</h2>
+        {items.length > 0 ? (
+          <div class="grid">
+            {items.map((it) => {
+              const [pn, pu] = priceParts(it.price);
+              const cover = photosOf(it)[0] || '';
+              const spec = [it.type, it.rooms, it.buildingPing || it.landPing ? `${it.buildingPing || it.landPing} 坪` : ''].filter(Boolean).join('｜');
+              return (
+                <a class="card" href={`/p/${it.id}`}>
+                  <div class="card-media">{cover ? <img src={cover} alt={titleOf(it)} loading="lazy" decoding="async" /> : '照片整理中'}</div>
+                  <div class="card-body">
+                    <p class="card-region">{districtOf(it)}{roadOf(it) ? `・${roadOf(it)}` : ''}</p>
+                    <h3>{titleOf(it)}</h3>
+                    <p>{spec}</p>
+                    <p><strong>{pn}</strong> {pu}</p>
+                  </div>
+                </a>
+              );
+            })}
+          </div>
+        ) : (
+          <p>目前沒有這個社區的在售案件。想等有人釋出時第一時間通知你，加 LINE 跟莎拉說一聲。</p>
+        )}
+
+        {life.length > 0 && (
+          <>
+            <h2>生活機能</h2>
+            <dl class="facts-dl">
+              {life.map((r) => <div class="row"><dt>{r.label}</dt><dd>{r.value}</dd></div>)}
+            </dl>
+          </>
+        )}
+
+        <p class="page-notice">{SOURCE_NOTICE}</p>
+      </div>
+
+      <aside>
+        <div class="info-card">
+          <h3 style="margin-bottom: 14px;">{name}．社區資訊</h3>
+          <dl>
+            {rows.map((r) => <div class="row"><dt>{r.label}</dt><dd>{r.value}</dd></div>)}
+          </dl>
+        </div>
+
+        <div class="info-card" style="margin-top: 20px; text-align: center;">
+          <p style="margin-bottom: 14px; font-weight: 700;">關注這個社區？</p>
+          <a class="btn btn-line" style="width: 100%; justify-content: center; margin-bottom: 10px;"
+             href="https://line.me/ti/p/@saLa193" target="_blank" rel="noopener">
+            📍 我想買{name}
+          </a>
+          <a class="btn btn-outline" style="width: 100%; justify-content: center;" href="/contact">
+            📍 我有{name}要出售
+          </a>
+        </div>
+      </aside>
+    </div>
+  </article>
+  <script type="application/ld+json" set:html={JSON.stringify(placeSchema)} />
+</BaseLayout>
