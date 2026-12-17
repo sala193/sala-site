@@ -1,0 +1,19 @@
+---
+// 社區頁的點擊追蹤（Google 分析事件）：客人按「LINE 問莎拉」、點在售案件卡片、按地圖，各記一筆，並標上是哪個社區。
+// 沒載入 Google 分析（莎拉自己的裝置 ?notrack=1、客人專屬網址）時 window.gtag 不存在，什麼都不做。不送任何個資。
+const { name } = Astro.props as { name: string };
+---
+<script is:inline define:vars={{ communityName: name }}>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || typeof window.gtag !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('line.me') >= 0) {
+      window.gtag('event', 'generate_lead', { method: 'line', link_location: 'community_page', community_name: communityName });
+    } else if (href.indexOf('/p/') === 0) {
+      window.gtag('event', 'select_item', { link_location: 'community_page', community_name: communityName, item_id: href.replace('/p/', '') });
+    } else if (href.indexOf('google.com/maps') >= 0) {
+      window.gtag('event', 'view_map', { link_location: 'community_page', community_name: communityName });
+    }
+  });
+</script>

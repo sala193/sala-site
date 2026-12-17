@@ -2,6 +2,7 @@
 // 只有「社區資料卡」的社區頁（莎拉還沒寫開箱文的社區）。這一頁只放事實，不寫「可以買嗎」這類看法；
 // 莎拉寫了開箱文的社區，用 src/content/communities 的文章頁。資料來源與規則見 src/lib/communityFacts.ts。
 import BaseLayout from '../layouts/BaseLayout.astro';
+import CommunityTrack from './CommunityTrack.astro';
 import { SOURCE_NOTICE } from '../lib/pageNotice';
 import { rowsOf, lifeRowsOf, summaryOf, pv, type Facts } from '../lib/communityFacts';
 import { cardInfoOf, metaLine } from '../lib/communityCards';
@@ -129,6 +130,7 @@ const placeSchema = {
     </div>
   </section>
   <script type="application/ld+json" set:html={JSON.stringify(placeSchema)} />
+  <CommunityTrack name={name} />
 </BaseLayout>
 
 <style>

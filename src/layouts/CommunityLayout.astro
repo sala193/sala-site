@@ -1,6 +1,8 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import { SOURCE_NOTICE } from '../lib/pageNotice';
+import CommunityTrack from '../components/CommunityTrack.astro';
+import CommunityTrack from '../components/CommunityTrack.astro';
 
 interface Props {
   title: string;
@@ -101,4 +103,5 @@ const placeSchema = {
   </article>
 
   <script type="application/ld+json" set:html={JSON.stringify(placeSchema)} />
+  <CommunityTrack name={community_name} />
 </BaseLayout>
