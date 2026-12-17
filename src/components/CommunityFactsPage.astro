@@ -9,7 +9,7 @@ import { cardInfoOf, metaLine } from '../lib/communityCards';
 import { photosOf, titleOf, priceParts, roadOf, districtOf } from '../lib/store';
 
 const { name, facts } = Astro.props as { name: string; facts: Facts };
-const info = cardInfoOf(facts);
+const info = cardInfoOf(facts, name);
 const items = info.items;
 const summary = summaryOf(name, facts);
 const addrRest = (facts.address || '').replace(/^.*?[市縣]/, '').replace(/^.{1,3}?[區鄉鎮市]/, '');

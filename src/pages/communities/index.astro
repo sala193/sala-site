@@ -12,11 +12,11 @@ const writtenKeys = new Set(written.map((c) => factsKeyFor(c.data.community_name
 const tiles = [
   ...written.map((c) => {
     const f = allFacts[factsKeyFor(c.data.community_name) || ''];
-    return { name: c.data.community_name, href: `/communities/${c.slug}`, facts: f, info: cardInfoOf(f), written: true, cover: c.data.cover_image || '' };
+    return { name: c.data.community_name, href: `/communities/${c.slug}`, facts: f, info: cardInfoOf(f, c.data.community_name), written: true, cover: c.data.cover_image || '' };
   }),
   ...Object.entries(allFacts)
     .filter(([name, f]) => !writtenKeys.has(name) && isRich(f))
-    .map(([name, f]) => ({ name, href: `/communities/${slugOf(name)}`, facts: f, info: cardInfoOf(f), written: false, cover: '' })),
+    .map(([name, f]) => ({ name, href: `/communities/${slugOf(name)}`, facts: f, info: cardInfoOf(f, name), written: false, cover: '' })),
 ].sort(
   (a, b) =>
     Number(b.written) - Number(a.written) ||
