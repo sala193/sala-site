@@ -6554,30 +6554,6 @@
   ],
   "archivedAt": "2026-11-03"
  },
- "7547807": {
-  "id": "7547807",
-  "store": "0226772282",
-  "storeName": "鶯歌鳳鳴站前加盟店",
-  "caseNo": null,
-  "name": "三峽市中心靜巷大三房市場老街生活機能一次到位",
-  "address": "新北市三峽區文化路",
-  "type": "公寓",
-  "age": 40.1,
-  "rooms": "3房2廳1衛",
-  "buildingPing": 32.02,
-  "landPing": null,
-  "price": 1228,
-  "originalPrice": null,
-  "discountPercent": null,
-  "isNew": false,
-  "isHot": false,
-  "image": "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvZM5zxAMVUtVFFWhonOSSunyOYEwXevZULX5XTdlH_gGkeDaQL1JpCqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=640&height=0",
-  "url": "https://buy.yungching.com.tw/house/7547807",
-  "images": [
-   "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvZM5zxAMVUtVFFWhonOSSunyOYEwXevZULX5XTdlH_gGkeDaQL1JpCqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=640&height=0"
-  ],
-  "archivedAt": "2026-12-14"
- },
  "7551843": {
   "id": "7551843",
   "store": "0226772282",
@@ -7983,6 +7959,49 @@
   ],
   "detailAt": "2026-12-04",
   "archivedAt": "2026-12-09"
+ },
+ "7582946": {
+  "id": "7582946",
+  "store": "033366776",
+  "storeName": "中路向陽公園加盟店",
+  "caseNo": "YC1921817",
+  "name": "近竹東火車站永滿大鎮商業大樓",
+  "address": "新竹縣竹東鎮北興路一段",
+  "type": "電梯大樓",
+  "age": 33,
+  "rooms": null,
+  "buildingPing": 92.68,
+  "landPing": 11.21,
+  "price": 1788,
+  "originalPrice": null,
+  "discountPercent": null,
+  "isNew": false,
+  "isHot": false,
+  "url": "https://buy.yungching.com.tw/house/7582946",
+  "detailAt": "2026-10-07",
+  "photoCount": 15,
+  "noAds": false,
+  "detail": {
+   "title": "近竹東火車站永滿大鎮商業大樓",
+   "features": [
+    "1.近竹東火車站,竹東夜市",
+    "2.步行約7分鐘可至中山國小",
+    "3.步行約10分鐘可至竹東傳統市場",
+    "4.可營業可住家"
+   ],
+   "community": "永滿大鎮",
+   "buildingPing": "92.68坪",
+   "mainPing": "64.92坪",
+   "sharedPing": "19.86坪",
+   "annexPing": "7.90坪",
+   "landPing": "11.21坪",
+   "usage": "商業用",
+   "unitPrice": "19.29萬/坪",
+   "annexNote": "(陽台7.90坪)",
+   "floorText": "9／12樓",
+   "caseNo": "YC1921817"
+  },
+  "archivedAt": "2026-12-19"
  },
  "7590627": {
   "id": "7590627",
