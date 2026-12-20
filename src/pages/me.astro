@@ -1,0 +1,485 @@
+---
+// 數位名片（網址樹）：salahome.tw/me
+// 獨立一頁，不套官網的導覽列與頁尾；手機優先。
+// 事實都來自官網既有頁面與莎拉本人說過的話；沒有資料的欄位留空、不顯示，不猜。
+import Tracking from '../components/Tracking.astro';
+
+const PHONE = '0986-793-193';
+const PHONE_LINK = 'tel:0986793193';
+const LINE_URL = 'https://line.me/ti/p/@saLa193';
+// 兩顆分流按鈕：開啟官方 LINE 並帶一句話（客人按送出就好）
+const lineMsg = (t: string) => `https://line.me/R/oaMessage/@saLa193/?${encodeURIComponent(t)}`;
+const FB_URL = 'https://www.facebook.com/0986793193s/';
+const YT_URL = 'https://www.youtube.com/@SaLa193yt/videos';
+
+// 三間店：地址來源＝評論小助手（1、2 號店）與 3 號店資料；導航用 Google 地圖
+const stores = [
+  {
+    name: '永慶不動產 鶯歌建國捷運加盟店',
+    address: '新北市鶯歌區建國路211號',
+    company: '廣輝不動產有限公司',
+    broker: '簡梅芳（111）新北經字第003924號',
+    agent: '蔡茹儀（100）登字第181761號',
+    review: 'https://tools.salahome.tw/review?store=jianguo',
+  },
+  {
+    name: '永慶不動產 鶯歌鳳鳴站前加盟店',
+    address: '新北市鶯歌區龍七路247號1樓',
+    company: '誠輝不動產有限公司',
+    broker: '張捷誠（114）新北經字第004766號',
+    agent: '',
+    review: 'https://tools.salahome.tw/review?store=fengming',
+  },
+  {
+    name: '永慶不動產 中路向陽公園加盟店',
+    address: '桃園市桃園區力行路289號',
+    company: '金禾家不動產有限公司',
+    broker: '蘇信安（98）北縣字第001941號',
+    agent: '',
+    review: '',
+  },
+].map((s) => ({
+  ...s,
+  nav: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(s.address)}`,
+}));
+
+// 「我的物件曝光在這些平台」：只放各平台原本的小圖；沒有網址的只顯示圖、不能點
+// 個人頁網址：莎拉 12/20 親自提供（591、樂屋、5168、R.TUBE、永慶兩間店頁）；好房網兩間店頁也是她 12/20 給的
+// 小圖來源：591／樂屋／好房取自各官網圖示；5168 取自蘋果應用程式商店官方圖示；R.TUBE 取自其官網
+const platformsMine: PlatformItem[] = [
+  { name: '591 房屋交易網', label: '591', img: '/images/brand/platforms/591.png', url: 'https://www.591.com.tw/broker4564' },
+  { name: '樂屋網', label: '樂屋網', img: '/images/brand/platforms/rakuya.png', url: 'https://vip.rakuya.com.tw/0986793193' },
+  { name: '5168 實價登錄比價王', label: '5168', img: '/images/brand/platforms/5168.png', url: 'https://realtor.houseprice.tw/agent/buy/0986793193/' },
+  { name: 'R.TUBE 地產頻道', label: 'R.TUBE', img: '/images/brand/platforms/rtube.png', url: 'https://www.rtube.com.tw/@0986793193' },
+  { name: '莎拉好房', label: '莎拉好房', img: '/images/brand/sala-icon-mark.png', url: '/cases', plate: '#0b0d3a' },
+];
+// 公司（店）官網頁：好房網、永慶房仲網的兩間店頁
+const platformsStore: PlatformItem[] = [
+  { name: '好房網 鶯歌建國捷運加盟店', label: '好房建國店', img: '/images/brand/platforms/housefun.png', url: 'https://i.housefun.com.tw/Z001A001BA076V062504' },
+  { name: '好房網 鶯歌鳳鳴站前加盟店', label: '好房鳳鳴店', img: '/images/brand/platforms/housefun.png', url: 'https://i.housefun.com.tw/Z001A001BA106V063692' },
+  { name: '永慶 鶯歌建國捷運加盟店', label: '永慶建國店', img: '/images/brand/yc-group/yongching.svg', url: 'https://shop.yungching.com.tw/0226776996', plate: '#fff' },
+  { name: '永慶 鶯歌鳳鳴站前加盟店', label: '永慶鳳鳴店', img: '/images/brand/yc-group/yongching.svg', url: 'https://shop.yungching.com.tw/0226772282', plate: '#fff' },
+];
+type PlatformItem = { name: string; label: string; img: string; url: string; plate?: string };
+
+// 形象曝光（廣告、媒體露出的照片）：莎拉提供圖片後填進來，有圖才會出現這一塊
+const exposure: { src: string; alt: string }[] = [];
+
+// 社群小圖示（一排）：用各平台原本的標誌（取自 Simple Icons，CC0），沒有網址的只顯示圖、不能點
+const socials: { name: string; label: string; url: string; bg: string; path: string }[] = [
+  { name: '臉書', label: '臉書', url: FB_URL, bg: '#0866FF', path: 'M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z' },
+  { name: 'YouTube', label: 'YouTube', url: YT_URL, bg: '#FF0000', path: 'M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z' },
+  { name: 'Instagram', label: 'IG', url: '', bg: 'linear-gradient(45deg,#FEDA75 0%,#FA7E1E 25%,#D62976 50%,#962FBF 75%,#4F5BD5 100%)', path: 'M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077' },
+  { name: 'Threads', label: 'Threads', url: '', bg: '#000', path: 'M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z' },
+  { name: '抖音', label: '抖音', url: '', bg: '#000', path: 'M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z' },
+  { name: '小紅書', label: '小紅書', url: '', bg: '#FF2442', path: 'M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z' },
+];
+
+// 永慶四品牌聯賣（官方圖示取自永慶房屋官網，向量檔）
+const brands = [
+  { name: '永慶不動產', img: '/images/brand/yc-group/yongching.svg' },
+  { name: '永義房屋', img: '/images/brand/yc-group/yungyi.svg' },
+  { name: '有巢氏房屋', img: '/images/brand/yc-group/youchaoshi.svg' },
+  { name: '台慶不動產', img: '/images/brand/yc-group/taiching.svg' },
+];
+
+const resources = [
+  { href: '/cases', title: '莎拉好房', sub: '我手上的物件，每天更新' },
+  { href: '/communities', title: '社區資料庫', sub: '鶯歌、鳳鳴約 280 個社區' },
+  { href: '/articles', title: '不動產知識', sub: '買賣、稅務、貸款，白話說明' },
+  { href: '/presales', title: '鳳鳴預售屋', sub: '重劃區新案資料' },
+  { href: '/industrial', title: '土地．廠房', sub: '工商不動產的服務' },
+  { href: 'https://tools.salahome.tw', title: '免費試算工具', sub: '貸款、稅費、成交試算' },
+];
+
+const title = '蔡莎拉 數位名片｜永慶不動產 鶯歌．鳳鳴';
+const desc = '蔡莎拉（蔡茹儀），2005 年入行，鶯歌在地不動產顧問。電話、LINE、店面地址導航、物件與文章，一頁找到我。';
+const ogImage = new URL('/images/home/advisor-v2.webp', Astro.site).href;
+---
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={new URL('/me', Astro.site)} />
+    <link rel="icon" href="/images/brand/favicon.png" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:url" content={new URL('/me', Astro.site)} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="864" />
+    <meta property="og:image:height" content="1152" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#03052B" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <Tracking />
+  </head>
+  <body>
+    <div class="bg">
+      <main class="card-page">
+
+        <!-- 一、認識我 -->
+        <header class="hero">
+          <img class="avatar" src="/images/home/advisor-v2.webp" alt="蔡莎拉" width="132" height="132" />
+          <h1>蔡莎拉 <small>蔡茹儀</small></h1>
+          <p class="role">永慶不動產　鶯歌．鳳鳴　不動產顧問</p>
+          <p class="tagline">成交經驗豐富、誠信服務、效率好<br />住家、土地、店面、廠房，一條龍</p>
+          <p class="motto"><span>心誠</span><span>道正</span><span>專業</span><span>術強</span></p>
+        </header>
+
+        <!-- 二、馬上聯絡 -->
+        <section class="block">
+          <div class="row2 squares">
+            <a class="sq sq-gold" href={PHONE_LINK}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+              <strong>打電話給我</strong>
+              <span>{PHONE}</span>
+            </a>
+            <a class="sq sq-line" href={LINE_URL} target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 5.9-3.5 8-6 1.5-1.6 2-3.2 2-4.9C22 6.6 17.5 3 12 3zM8.3 13.6H6.1a.5.5 0 0 1-.5-.5V9.2a.5.5 0 0 1 1 0v3.4h1.7a.5.5 0 0 1 0 1zm2.2-.5a.5.5 0 0 1-1 0V9.2a.5.5 0 0 1 1 0zm5 0a.5.5 0 0 1-.9.3l-2-2.7v2.4a.5.5 0 0 1-1 0V9.2a.5.5 0 0 1 .9-.3l2 2.7V9.2a.5.5 0 0 1 1 0zm3-2.4a.5.5 0 0 1 0 1h-1.2v.9h1.2a.5.5 0 0 1 0 1h-1.7a.5.5 0 0 1-.5-.5V9.2a.5.5 0 0 1 .5-.5h1.7a.5.5 0 0 1 0 1h-1.2v1z"/></svg>
+              <strong>加我 LINE</strong>
+              <span>@saLa193</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- 三、你想做什麼 -->
+        <section class="block">
+          <h2>您想做什麼？</h2>
+          <div class="row2">
+            <a class="pick" href={lineMsg('莎拉您好，我想買房，想請您幫我看看。')} target="_blank" rel="noopener">
+              <strong>我想買房</strong><span>告訴我預算與區域</span>
+            </a>
+            <a class="pick" href={lineMsg('莎拉您好，我想賣房，想請您幫我估價。')} target="_blank" rel="noopener">
+              <strong>我想賣房</strong><span>免費幫您估價</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- 四、自我介紹 -->
+        <section class="block">
+          <h2>關於我</h2>
+          <div class="about">
+            <p>我在鶯歌長大，2005 年入行，近二十年都在第一線帶客戶看房、談價、辦過戶。</p>
+            <p>從小套房、社區大樓、透天，一路做到店面、土地、廠房，都有成交經驗。</p>
+            <p>您看中意的房子，我一律先送銀行初估，為了保障交易安全、避免糾紛。</p>
+            <p>買賣、換屋、投資、轉手，我用您聽得懂的方式講清楚，遵守法規、誠實報稅。</p>
+            <a class="more" href="/about">看完整的自我介紹　›</a>
+          </div>
+          <div class="brands">
+            <p>永慶四品牌聯賣</p>
+            <ul>
+              {brands.map((b) => (
+                <li><span class="bdg"><img src={b.img} alt={b.name} width="40" height="40" loading="lazy" /></span><em>{b.name}</em></li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <!-- 五、看我的資料 -->
+        <section class="block">
+          <h2>看我的物件與資料</h2>
+          <div class="list">
+            {resources.map((r) => (
+              <a class="item" href={r.href} {...(r.href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>
+                <span><strong>{r.title}</strong><em>{r.sub}</em></span>
+                <i>›</i>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <!-- 六、曝光平台小圖（一排） -->
+        <section class="block">
+          <h2>賣一間房子，我同步做的行銷</h2>
+          {[
+            { title: '莎拉的個人頁', list: platformsMine, cols: 5 },
+          ].map((g) => (
+            <>
+              <p class="plat-title">{g.title}</p>
+              <div class="plats" style={`--cols:${g.cols}`}>
+                {g.list.map((x) => {
+                  const ext = x.url.startsWith('http');
+                  const inner = (<><span class="pimg" style={x.plate ? `background:${x.plate}` : ''}><img src={x.img} alt="" width="48" height="48" loading="lazy" /></span><em>{x.label}</em></>);
+                  return x.url ? (
+                    <a class="plat" href={x.url} {...(ext ? { target: '_blank', rel: 'noopener' } : {})} title={x.name} aria-label={x.name}>{inner}</a>
+                  ) : (
+                    <span class="plat" role="img" title={x.name} aria-label={x.name}>{inner}</span>
+                  );
+                })}
+              </div>
+            </>
+          ))}
+          {[
+            { title: '公司店頁', list: platformsStore, cols: 4 },
+          ].map((g) => (
+            <>
+              <p class="plat-title">{g.title}</p>
+              <div class="plats" style={`--cols:${g.cols}`}>
+                {g.list.map((x) => {
+                  const ext = x.url.startsWith('http');
+                  const inner = (<><span class="pimg" style={x.plate ? `background:${x.plate}` : ''}><img src={x.img} alt="" width="48" height="48" loading="lazy" /></span><em>{x.label}</em></>);
+                  return x.url ? (
+                    <a class="plat" href={x.url} {...(ext ? { target: '_blank', rel: 'noopener' } : {})} title={x.name} aria-label={x.name}>{inner}</a>
+                  ) : (
+                    <span class="plat" role="img" title={x.name} aria-label={x.name}>{inner}</span>
+                  );
+                })}
+              </div>
+            </>
+          ))}
+          <p class="plat-title">社群與影片</p>
+          <div class="plats" style="--cols:6">
+            {socials.map((x) => {
+              const inner = (<><span class="pimg round" style={`background:${x.bg}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d={x.path} /></svg></span><em>{x.label}</em></>);
+              return x.url ? (
+                <a class="plat" href={x.url} target="_blank" rel="noopener" title={x.name} aria-label={x.name}>{inner}</a>
+              ) : (
+                <span class="plat" role="img" title={x.name} aria-label={x.name}>{inner}</span>
+              );
+            })}
+          </div>
+          <p class="hint" style="text-align:center">刊登、社群、影片一起做，讓更多人看到您的房子</p>
+        </section>
+
+        {exposure.length > 0 && (
+          <section class="block">
+            <h2>形象曝光</h2>
+            <div class="expo">
+              {exposure.map((e) => <img src={e.src} alt={e.alt} loading="lazy" />)}
+            </div>
+          </section>
+        )}
+
+        <!-- 七、來找我（三間店，一鍵導航） -->
+        <section class="block">
+          <h2>來找我（一鍵導航）</h2>
+          <div class="stores">
+            {stores.map((s) => (
+              <div class="store">
+                <h3>{s.name}</h3>
+                <p class="addr">{s.address}</p>
+                <a class="btn btn-gold btn-sm" href={s.nav} target="_blank" rel="noopener">導航到這裡　›</a>
+              </div>
+            ))}
+          </div>
+          <p class="hint">來之前先傳 LINE 或打電話給我，我先確認人在哪一店，不讓您白跑一趟。</p>
+        </section>
+
+        <!-- 八、留下評論 -->
+        <section class="block">
+          <h2>服務過您嗎？歡迎留下評論</h2>
+          <p class="hint" style="margin-top:0">一分鐘就能完成，您的評價是我繼續做好的力量。</p>
+          <div class="row2">
+            {stores.filter((s) => s.review).map((s) => (
+              <a class="btn btn-ghost" href={s.review} target="_blank" rel="noopener">
+                {s.name.replace('永慶不動產 ', '').replace('加盟店', '店')}
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <!-- 八之二、記住三個字：自己畫的搜尋列（不用別人的商標圖） -->
+        <section class="block gsearch">
+          <h2>記住這三個字</h2>
+          <a class="sbar" href="https://www.google.com/search?q=%E8%94%A1%E8%8E%8E%E6%8B%89" target="_blank" rel="noopener" aria-label="到 Google 搜尋蔡莎拉">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M10.5 18a7.5 7.5 0 1 1 5.3-2.2L21 21"/></svg>
+            <span>蔡莎拉</span>
+            <i>搜尋</i>
+          </a>
+          <p>打開手機的 Google，輸入<b>「蔡莎拉」</b>三個字<br />隨時都能找到我、聯絡我</p>
+        </section>
+
+        <!-- 九、執業資訊（廣告合規） -->
+        <footer class="license">
+          <p class="lic-title">執業資訊</p>
+          {stores.map((s) => (
+            <p>
+              <b>{s.name}</b><br />
+              經紀業：{s.company}<br />
+              經紀人：{s.broker}
+              {s.agent && <><br />營業員：{s.agent}</>}
+            </p>
+          ))}
+          <p class="back"><a href="/">前往莎拉好房首頁</a></p>
+        </footer>
+
+      </main>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --navy: #03052B;
+    --gold: #F2B42D;
+    --lav: #D8AFF8;
+    --line: #06C755;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    background: var(--navy);
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  .bg {
+    min-height: 100vh;
+    background-image:
+      radial-gradient(420px 420px at 10% 180px, rgba(72, 102, 230, 0.28), transparent 70%),
+      radial-gradient(400px 400px at 95% 520px, rgba(157, 32, 201, 0.20), transparent 70%),
+      radial-gradient(380px 380px at 5% 1000px, rgba(242, 180, 45, 0.10), transparent 70%),
+      radial-gradient(420px 420px at 90% 1500px, rgba(72, 168, 226, 0.16), transparent 70%);
+    background-repeat: no-repeat;
+  }
+  .card-page { max-width: 480px; margin: 0 auto; padding: 36px 18px 56px; }
+
+  /* 認識我 */
+  .hero { text-align: center; padding-bottom: 8px; }
+  .avatar {
+    width: 132px; height: 132px; border-radius: 50%;
+    object-fit: cover; object-position: 50% 14%;
+    border: 3px solid var(--gold);
+    box-shadow: 0 0 0 6px rgba(242, 180, 45, 0.15);
+  }
+  .hero h1 { margin: 14px 0 2px; font-size: 1.9rem; font-weight: 900; color: #fff; letter-spacing: 0.04em; }
+  .hero h1 small { font-size: 0.9rem; font-weight: 400; color: rgba(255, 255, 255, 0.6); letter-spacing: 0.02em; margin-left: 6px; }
+  .role { margin: 0; color: var(--lav); font-weight: 700; font-size: 0.95rem; }
+  .tagline { margin: 12px 0 0; color: rgba(255, 255, 255, 0.88); font-size: 1rem; }
+  .motto { margin: 14px 0 0; display: flex; justify-content: center; gap: 8px; }
+  .motto span {
+    border: 1px solid rgba(242, 180, 45, 0.55); color: var(--gold);
+    border-radius: 999px; padding: 2px 14px; font-weight: 700; font-size: 0.92rem; letter-spacing: 0.1em;
+  }
+
+  .block { margin-top: 26px; }
+
+  /* 搜尋列（自己畫） */
+  .gsearch { text-align: center; }
+  .sbar {
+    display: flex; align-items: center; gap: 12px; background: #fff; color: #202124;
+    border-radius: 999px; padding: 12px 8px 12px 18px; box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+  }
+  .sbar svg { width: 22px; height: 22px; color: #5f6368; flex: none; }
+  .sbar span { flex: 1; text-align: left; font-size: 1.3rem; font-weight: 700; letter-spacing: 0.12em; }
+  .sbar i { font-style: normal; background: #3b6fe0; color: #fff; font-weight: 700; font-size: 0.92rem; padding: 8px 18px; border-radius: 999px; }
+  .gsearch p { margin: 12px 0 0; font-size: 0.95rem; color: rgba(255, 255, 255, 0.85); }
+  .gsearch p b { color: var(--gold); font-size: 1.05rem; }
+
+  /* 電話、LINE 方形大按鈕 */
+  .squares { gap: 12px; margin-bottom: 10px; }
+  .sq {
+    aspect-ratio: 1 / 0.92; border-radius: 18px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 4px; text-align: center; padding: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  }
+  .sq svg { width: 44px; height: 44px; margin-bottom: 4px; }
+  .sq strong { font-size: 1.12rem; font-weight: 900; line-height: 1.25; }
+  .sq span { font-size: 0.92rem; font-weight: 500; opacity: 0.85; }
+  .sq-gold { background: var(--gold); color: #1a1500; }
+  .sq-line { background: var(--line); color: #fff; }
+  .sq:active { transform: scale(0.97); }
+
+  .block h2 { margin: 0 0 12px; font-size: 1.08rem; font-weight: 700; color: var(--lav); letter-spacing: 0.03em; }
+
+  /* 按鈕 */
+  .btn {
+    display: block; width: 100%; text-align: center; padding: 15px 14px; margin-bottom: 10px;
+    border-radius: 14px; font-weight: 700; font-size: 1.05rem; line-height: 1.3;
+  }
+  .btn-gold { background: var(--gold); color: #1a1500; }
+  .btn-line { background: var(--line); color: #fff; }
+  .btn-ghost { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.22); color: #fff; font-size: 0.98rem; }
+  .btn-sm { padding: 11px 12px; font-size: 0.98rem; margin: 10px 0 0; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .row2 .btn { margin-bottom: 0; }
+  .btn:active, .pick:active, .item:active { transform: scale(0.98); }
+
+  /* 分流 */
+  .pick {
+    display: flex; flex-direction: column; gap: 2px; align-items: center; text-align: center;
+    padding: 16px 8px; border-radius: 14px;
+    background: linear-gradient(160deg, rgba(216, 175, 248, 0.18), rgba(255, 255, 255, 0.05));
+    border: 1px solid rgba(216, 175, 248, 0.4);
+  }
+  .pick strong { color: #fff; font-size: 1.1rem; }
+  .pick span { font-size: 0.82rem; color: rgba(255, 255, 255, 0.7); }
+
+  /* 自我介紹 */
+  .about { background: rgba(255, 255, 255, 0.06); border-radius: 14px; padding: 16px 18px; }
+  .about p { margin: 0 0 10px; font-size: 0.97rem; color: rgba(255, 255, 255, 0.9); }
+  .about p:last-child { margin-bottom: 0; }
+  .about .more { display: block; text-align: right; margin-top: 8px; color: var(--gold); font-weight: 700; font-size: 0.93rem; }
+
+  /* 社群小圖示一排 */
+  .socials { display: flex; justify-content: center; gap: 10px; margin-top: 4px; }
+  .soc {
+    width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; flex: none;
+    border: 1px solid rgba(255, 255, 255, 0.28); box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  }
+  .soc svg { width: 24px; height: 24px; }
+  a.soc:active { transform: scale(0.94); }
+  .soc-off { cursor: default; }
+
+  /* 曝光平台小圖 */
+  .plats { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: 14px 6px; }
+  .plat { display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center; }
+  .plat-title { margin: 14px 0 8px; font-size: 0.78rem; color: rgba(255, 255, 255, 0.55); letter-spacing: 0.1em; }
+  .plat-title:first-of-type { margin-top: 0; }
+  .pimg { width: 54px; height: 54px; border-radius: 14px; overflow: hidden; display: grid; place-items: center; background: #fff; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); }
+  .pimg.round { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.25); }
+  .pimg.round svg { width: 24px; height: 24px; }
+  .pimg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pimg[style*="background"] img { width: 72%; height: 72%; object-fit: contain; }
+  .plat em { font-style: normal; font-size: 0.72rem; line-height: 1.25; color: rgba(255, 255, 255, 0.72); }
+  a.plat:active { transform: scale(0.94); }
+  .expo { display: grid; gap: 10px; }
+  .expo img { width: 100%; border-radius: 12px; display: block; }
+
+  /* 品牌標誌 */
+  .brands { margin-top: 16px; padding: 14px 10px 12px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(255, 255, 255, 0.04); }
+  .brands p { margin: 0 0 10px; text-align: center; font-size: 0.85rem; font-weight: 700; color: rgba(255, 255, 255, 0.78); letter-spacing: 0.08em; }
+  .brands ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .brands li { text-align: center; }
+  .bdg { display: grid; place-items: center; width: 58px; height: 58px; margin: 0 auto; border-radius: 50%; background: #fff; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); }
+  .bdg img { width: 40px; height: 40px; display: block; }
+  .brands em { display: block; margin-top: 6px; font-style: normal; font-size: 0.72rem; line-height: 1.3; color: rgba(255, 255, 255, 0.72); }
+
+  /* 資料清單 */
+  .list { display: flex; flex-direction: column; gap: 8px; }
+  .item {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 13px 16px; border-radius: 12px; background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .item strong { display: block; color: #fff; font-size: 1.02rem; }
+  .item em { display: block; font-style: normal; font-size: 0.82rem; color: rgba(255, 255, 255, 0.62); }
+  .item i { font-style: normal; color: var(--gold); font-size: 1.5rem; line-height: 1; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.25); font-size: 0.9rem; background: rgba(255, 255, 255, 0.06); }
+
+  /* 店面 */
+  .stores { display: flex; flex-direction: column; gap: 10px; }
+  .store { padding: 14px 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.1); }
+  .store h3 { margin: 0; font-size: 1rem; color: #fff; }
+  .store .addr { margin: 2px 0 0; color: rgba(255, 255, 255, 0.78); font-size: 0.93rem; }
+  .hint { margin: 10px 2px 0; font-size: 0.85rem; color: rgba(255, 255, 255, 0.6); }
+
+  /* 執業資訊 */
+  .license { margin-top: 34px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.12); font-size: 0.78rem; color: rgba(255, 255, 255, 0.55); line-height: 1.65; }
+  .license p { margin: 0 0 10px; }
+  .license b { color: rgba(255, 255, 255, 0.78); font-weight: 700; }
+  .lic-title { color: rgba(255, 255, 255, 0.75); font-weight: 700; }
+  .back { text-align: center; margin-top: 18px !important; }
+  .back a { color: var(--lav); font-size: 0.85rem; }
+</style>
