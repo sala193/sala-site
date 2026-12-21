@@ -6830,7 +6830,9 @@
       "unitPrice": "32.07萬/坪",
       "annexNote": "(陽台3.76坪)",
       "floorText": "1／12樓",
-      "caseNo": "YC1031156"
+      "caseNo": "YC1031156",
+      "vrUrl": "https://livetour.istaging.com/b6e48776-d388-4d27-9448-30a5e5355286/yung-ching?autopilot=true&autopilotAngle=90",
+      "introVideoId": "Qq5cUyIg7ek"
     }
   },
   {
@@ -7723,8 +7725,7 @@
       "unitPrice": "28.93萬/坪",
       "annexNote": "(陽台1.75坪)",
       "floorText": "4／7樓",
-      "caseNo": "YC1006530",
-      "vrUrl": "https://livetour.istaging.com/b936aa34-d656-4aee-83f7-2876a4e34f98/yung-ching?autopilot=true&autopilotAngle=90"
+      "caseNo": "YC1006530"
     }
   },
   {
@@ -9659,9 +9660,9 @@
     "rooms": "3房3廳3衛",
     "buildingPing": 43.28,
     "landPing": 14.1,
-    "price": 1380,
-    "originalPrice": null,
-    "discountPercent": null,
+    "price": 1298,
+    "originalPrice": 1380,
+    "discountPercent": 5.9,
     "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7582914",
@@ -9683,7 +9684,7 @@
       "annexPing": "5.17坪",
       "landPing": "14.10坪",
       "usage": "詳見使用執照",
-      "unitPrice": "31.88萬/坪",
+      "unitPrice": "29.99萬/坪",
       "annexNote": "(陽台5.17坪)",
       "floorText": "1~4／4樓",
       "caseNo": "YC1921812"
@@ -12556,6 +12557,45 @@
     }
   },
   {
+    "id": "7617768",
+    "store": "033366776",
+    "storeName": "中路向陽公園加盟店",
+    "caseNo": "YC1985192",
+    "name": "藝文超值採光【早安公園】高樓層稀有4房",
+    "address": "桃園市桃園區中埔一街",
+    "type": "華廈",
+    "age": 28.9,
+    "rooms": "4房2廳2衛",
+    "buildingPing": 36.62,
+    "landPing": null,
+    "price": 1460,
+    "originalPrice": null,
+    "discountPercent": null,
+    "isNew": true,
+    "isHot": false,
+    "url": "https://buy.yungching.com.tw/house/7617768",
+    "detailAt": "2026-12-21",
+    "photoCount": 0,
+    "noAds": false,
+    "detail": {
+      "title": "藝文超值採光【早安公園】高樓層稀有4房",
+      "features": [
+        "藝文生活圈「早安公園」，中埔一街、鄰瑞慶公園。這戶在 9 樓，白天屋內明亮，四房格局好安排，從公共空間走到各房也很順。孩子想各有一間房，或家裡想多留一間書房，都有空間安排。平常採買在附近就能解決，吃完晚飯還能到瑞慶公園走一圈。想在藝文生活圈找一間採光好、住得下全家的四房。"
+      ],
+      "layout": "4房(室)2廳2衛",
+      "community": "早安公園",
+      "buildingPing": "36.62坪",
+      "mainPing": "26.07坪",
+      "sharedPing": "9.46坪",
+      "annexPing": "1.09坪",
+      "usage": "住家用",
+      "unitPrice": "39.87萬/坪",
+      "annexNote": "(陽台1.09坪)",
+      "floorText": "9／9樓",
+      "caseNo": "YC1985192"
+    }
+  },
+  {
     "id": "7617788",
     "store": "0226776996",
     "storeName": "鶯歌建國捷運加盟店",
@@ -13225,7 +13265,7 @@
     "price": 998,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7628991",
     "detailAt": "2026-12-07",
@@ -13270,7 +13310,7 @@
     "price": 1980,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7629129",
     "detailAt": "2026-12-07",
@@ -13313,7 +13353,7 @@
     "price": 498,
     "originalPrice": 528,
     "discountPercent": 5.7,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7629207",
     "detailAt": "2026-12-07",
@@ -13351,7 +13391,7 @@
     "price": 4380,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7629292",
     "detailAt": "2026-12-07",
@@ -13425,7 +13465,7 @@
     "price": 1298,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7630534",
     "detailAt": "2026-12-07",
@@ -14048,6 +14088,40 @@
       "annexNote": "(其他5.24坪)",
       "floorText": "3／3樓",
       "caseNo": "YC1921836"
+    }
+  },
+  {
+    "id": "7647390",
+    "store": "0226776996",
+    "storeName": "鶯歌建國捷運加盟店",
+    "caseNo": "YC1913905",
+    "name": "鶯歌中正三路交通用地｜角地｜合法廠房",
+    "address": "新北市鶯歌區中正三路",
+    "type": null,
+    "age": 0.4,
+    "rooms": null,
+    "buildingPing": 117.35,
+    "landPing": null,
+    "price": 10000,
+    "originalPrice": null,
+    "discountPercent": null,
+    "isNew": true,
+    "isHot": false,
+    "url": "https://buy.yungching.com.tw/house/7647390",
+    "detailAt": "2026-12-21",
+    "photoCount": 0,
+    "noAds": false,
+    "detail": {
+      "title": "鶯歌中正三路交通用地｜角地｜合法廠房",
+      "features": [
+        "鶯歌中正三路，交通用地，鋼骨構造廠房，基地條件優異！ 面寬約14米、深度約30米，簷高7.3米，空間寬敞、挑高實用，適合多元產業規劃。 角地優勢，雙面臨路，分別鄰接9米及6米道路，出入便利、進出動線佳。"
+      ],
+      "buildingPing": "117.35坪",
+      "mainPing": "117.35坪",
+      "usage": "詳見使用執照",
+      "unitPrice": "85.22萬/坪",
+      "floorText": "1／1樓",
+      "caseNo": "YC1913905"
     }
   }
 ]
