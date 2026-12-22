@@ -3666,7 +3666,7 @@
   "lng": 121.338323,
   "address": "鶯歌鎮二橋里高職西街1之6號7樓",
   "district": "鶯歌區",
-  "age_years": 22,
+  "age_years": 23,
   "households": 64,
   "license_no": "93鶯使字第 0264 號",
   "onsale_ids": [],
@@ -4669,7 +4669,6 @@
   "households": 117,
   "license_no": "84鶯使字第00062號",
   "onsale_ids": [
-   "7334923",
    "7466923"
   ]
  },
@@ -9180,7 +9179,7 @@
   "lng": 121.332313,
   "address": "新北市鶯歌區鳳福路2鄰鳳福路240號",
   "district": "鶯歌區",
-  "age_years": 4,
+  "age_years": 5,
   "households": 3,
   "license_no": "111鶯使字第00202號",
   "onsale_ids": [],
