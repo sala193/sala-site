@@ -3,6 +3,7 @@
 // 資料開頁時去後台的公開窗口（store_rentals）讀，只有租屋網上本來就公開的欄位；不放門牌、屋主資料。
 // 照片用我們自己的圖庫（cases/rent<案號>/NN.webp），沒有才用租屋網封面。租屋網沒有房屋描述，所以沒有文案。
 import StoreLayout from '../layouts/StoreLayout.astro';
+import Icon from '../components/store/Icon.astro';
 import { AGENT } from '../lib/store';
 
 const pageTitle = `出租物件｜${AGENT.brand} 心選好宅`;
@@ -36,6 +37,11 @@ const pageTitle = `出租物件｜${AGENT.brand} 心選好宅`;
           <span id="unit" class="text-base font-extrabold text-rose-600">元／月</span>
         </p>
         <div id="specs" class="grid grid-cols-3 gap-2 mt-5"></div>
+        <button id="shareBtn" type="button" class="mt-4 w-full h-11 rounded-xl border border-slate-300 bg-white text-slate-800 font-bold text-sm flex items-center justify-center gap-1.5 active:scale-95 transition-transform">
+          <Icon name="share-2" class="w-5 h-5" />
+          <span id="shareLabel">分享給朋友</span>
+        </button>
+        <p id="shareUrlText" class="hidden mt-2 text-xs text-slate-500 break-all select-all"></p>
         <section id="noteBox" class="hidden mt-6 bg-amber-50/60 border border-amber-100 rounded-xl p-4">
           <h2 class="text-base font-bold text-slate-900">莎拉筆記</h2>
           <p id="note" class="mt-2 text-sm text-slate-700 leading-relaxed whitespace-pre-line"></p>
@@ -135,6 +141,22 @@ const pageTitle = `出租物件｜${AGENT.brand} 心選好宅`;
 
       if (r.note && r.note.trim()) { $('note').textContent = r.note.trim(); $('noteBox').classList.remove('hidden'); }
       document.title = `${r.name}｜出租｜蔡莎拉 心選好宅`;
+      // 分享：手機跳出分享選單；電腦或不支援時複製連結；複製也被擋就把網址直接顯示出來
+      const shareData = { title: document.title, text: `${r.name}｜蔡莎拉推薦`, url: `${location.origin}/r/?id=${encodeURIComponent(r.id)}` };
+      $('shareBtn').addEventListener('click', async () => {
+        if (navigator.share) {
+          try { await navigator.share(shareData); return; }
+          catch (e) { if ((e as DOMException)?.name === 'AbortError') return; }
+        }
+        try {
+          await navigator.clipboard.writeText(shareData.url);
+          $('shareLabel').textContent = '連結已複製，貼給朋友就可以了';
+          window.setTimeout(() => { $('shareLabel').textContent = '分享給朋友'; }, 3000);
+        } catch {
+          $('shareUrlText').textContent = `請長按複製這個連結：${shareData.url}`;
+          $('shareUrlText').classList.remove('hidden');
+        }
+      });
       // LINE 預約：帶案名與租屋網案號，莎拉一看就知道是哪一間
       const lineId = $('rp').dataset.lineId || '';
       const msg = `您好，我想了解出租物件「${r.name}」${/^\d+$/.test(r.id) ? `（案號 ${r.id}）` : ''}，想預約看屋。`;
