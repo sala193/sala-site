@@ -2323,6 +2323,47 @@
   ],
   "archivedAt": "2026-09-29"
  },
+ "7402146": {
+  "id": "7402146",
+  "store": "0226772282",
+  "storeName": "鶯歌鳳鳴站前加盟店",
+  "caseNo": "YC1035237",
+  "name": "育德街近LB10國華捷運站電梯三房三面採光",
+  "address": "新北市鶯歌區育德街",
+  "type": "華廈",
+  "age": 34.6,
+  "rooms": "3房2廳2衛",
+  "buildingPing": 33.06,
+  "landPing": 2.98,
+  "price": 1058,
+  "originalPrice": null,
+  "discountPercent": null,
+  "isNew": false,
+  "isHot": false,
+  "url": "https://buy.yungching.com.tw/house/7402146",
+  "detailAt": "2026-10-07",
+  "photoCount": 21,
+  "noAds": false,
+  "detail": {
+   "title": "育德街近LB10國華捷運站電梯三房三面採光",
+   "features": [
+    "育德街近LB10國華捷運站電梯三房三面採光"
+   ],
+   "layout": "3房(室)2廳2衛",
+   "community": "育徳華廈",
+   "buildingPing": "33.06坪",
+   "mainPing": "27.82坪",
+   "sharedPing": "1.51坪",
+   "annexPing": "3.73坪",
+   "landPing": "2.98坪",
+   "usage": "住家用",
+   "unitPrice": "32萬/坪",
+   "annexNote": "(陽台3.73坪)",
+   "floorText": "6／7樓",
+   "caseNo": "YC1035237"
+  },
+  "archivedAt": "2026-12-24"
+ },
  "7402647": {
   "id": "7402647",
   "store": "0226772282",
@@ -7989,6 +8030,48 @@
    "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtpGmgtdhCTSHFRtImJuQSVfUOt2-_PbDzVjp7E9aoWjRrG-1kKPXTlqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQvB8Vygy1X-C52Ppsu05QEugw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
   ],
   "archivedAt": "2026-12-04"
+ },
+ "7582748": {
+  "id": "7582748",
+  "store": "033366776",
+  "storeName": "中路向陽公園加盟店",
+  "caseNo": "YC1913909",
+  "name": "近桃園車站南門市場稀有釋出大套房車",
+  "address": "桃園市桃園區三民路三段",
+  "type": "電梯大樓",
+  "age": 29.9,
+  "rooms": "1房1廳1衛",
+  "buildingPing": 23.44,
+  "landPing": 1.75,
+  "price": 798,
+  "originalPrice": null,
+  "discountPercent": null,
+  "isNew": false,
+  "isHot": false,
+  "url": "https://buy.yungching.com.tw/house/7582748",
+  "detailAt": "2026-10-07",
+  "photoCount": 11,
+  "noAds": false,
+  "detail": {
+   "title": "近桃園車站南門市場稀有釋出大套房車",
+   "features": [
+    "位於桃園市區成熟地段，周邊生活機能完善，採買、吃飯、日常生活所需都很方便。 鄰近南門市場早上買菜、日常採買都很便利，周邊商家、餐飲選擇也多，不用為了買個東西還要特別開車跑一趟。 交通也方便步行約 1分鐘到中山三民路口公車站，前往桃園市區各處都相對便利；距離 桃園火車站約1.5公里，對於需要通勤、搭火車往返的買方也很實用。近桃園車站南門市場稀有釋出大套房車 位於桃園市區成熟地段，周邊生活機能完善，採買、吃飯、日常生活所需都很方便。 鄰近南門市場早上買菜、日常採買都很便利，周邊商家、餐飲選擇也多，不用為了買個東西還要特別開車跑一趟。 交通也方便步行約 1分鐘到中山三民路口公車站，前往桃園市區各處都相對便利；距離 桃園火車站約1.5公里，對於需要通勤、搭火車往返的買方也很實用。"
+   ],
+   "layout": "1房(室)1廳1衛",
+   "community": "富甲天下",
+   "buildingPing": "23.44坪",
+   "mainPing": "13.62坪",
+   "sharedPing": "8.60坪",
+   "annexPing": "1.23坪",
+   "landPing": "1.75坪",
+   "usage": "住家用",
+   "unitPrice": "26.37萬/坪",
+   "parking": "機械車位",
+   "annexNote": "(陽台1.23坪)",
+   "floorText": "4／20樓",
+   "caseNo": "YC1913909"
+  },
+  "archivedAt": "2026-12-24"
  },
  "7582752": {
   "id": "7582752",
