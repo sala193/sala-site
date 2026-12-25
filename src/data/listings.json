@@ -2746,6 +2746,42 @@
     }
   },
   {
+    "id": "7325283",
+    "store": "0226772282",
+    "storeName": "鶯歌鳳鳴站前加盟店",
+    "caseNo": "YC1836803",
+    "name": "鶯歌重慶街近火車站公寓三房低總價屋況佳",
+    "address": "新北市鶯歌區重慶街",
+    "type": "公寓",
+    "age": 45.4,
+    "rooms": "3房2廳1衛",
+    "buildingPing": 22.51,
+    "landPing": 9.68,
+    "price": 768,
+    "originalPrice": null,
+    "discountPercent": null,
+    "isNew": false,
+    "isHot": false,
+    "url": "https://buy.yungching.com.tw/house/7325283",
+    "detailAt": "2026-10-07",
+    "photoCount": 8,
+    "noAds": false,
+    "detail": {
+      "title": "鶯歌重慶街近火車站公寓三房低總價屋況佳",
+      "features": [
+        "●靜巷屋況良好，出租自用可直接入住。 ●樓下就室市場，走路到火車站只要五分鐘。 ●鶯歌國中小學區，有小朋友走路上學也很安全。 ●捷運三鶯線即將通車，未來大眾運輸會更方便。"
+      ],
+      "layout": "3房(室)2廳1衛",
+      "buildingPing": "22.51坪",
+      "mainPing": "22.51坪",
+      "landPing": "9.68坪",
+      "usage": "住家用",
+      "unitPrice": "34.12萬/坪",
+      "floorText": "3／4樓",
+      "caseNo": "YC1836803"
+    }
+  },
+  {
     "id": "7325652",
     "store": "0226772282",
     "storeName": "鶯歌鳳鳴站前加盟店",
@@ -13590,7 +13626,7 @@
     "price": 888,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7635234",
     "detailAt": "2026-12-11",
@@ -13667,7 +13703,7 @@
     "price": 960,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7635789",
     "detailAt": "2026-12-11",
@@ -14232,45 +14268,6 @@
       "annexNote": "(陽台4.14坪)",
       "floorText": "4／5樓",
       "caseNo": "YC1092684"
-    }
-  },
-  {
-    "id": "7650687",
-    "store": "0226772282",
-    "storeName": "鶯歌鳳鳴站前加盟店",
-    "caseNo": "YC1973437",
-    "name": "近大湳交流道三鶯捷運站低總價3房車",
-    "address": "桃園市八德區和平路",
-    "type": "公寓",
-    "age": 31.5,
-    "rooms": "3房2廳1衛",
-    "buildingPing": 36.44,
-    "landPing": null,
-    "price": 638,
-    "originalPrice": null,
-    "discountPercent": null,
-    "isNew": true,
-    "isHot": false,
-    "url": "https://buy.yungching.com.tw/house/7650687",
-    "detailAt": "2026-12-23",
-    "photoCount": 0,
-    "noAds": false,
-    "detail": {
-      "title": "近大湳交流道三鶯捷運站低總價3房車",
-      "features": [
-        "近八德大湳/鶯歌交流道 近八德廣豐置地廣場 近八德公車轉運站 近三鶯捷運線 鬧中取靜 離塵不離城 窗外--田園風光"
-      ],
-      "layout": "3房(室)2廳1衛",
-      "buildingPing": "36.44坪",
-      "mainPing": "21.35坪",
-      "sharedPing": "12.88坪",
-      "annexPing": "2.21坪",
-      "usage": "住家用",
-      "unitPrice": "12.57萬/坪",
-      "parking": "坡道平面固定車位",
-      "annexNote": "(陽台2.21坪)",
-      "floorText": "5／5樓",
-      "caseNo": "YC1973437"
     }
   }
 ]
