@@ -1,8 +1,8 @@
 {
- "at": "2026-12-26T03:24:06.418Z",
- "officialCount": 357,
+ "at": "2026-12-26T23:38:46.596Z",
+ "officialCount": 356,
  "dbCount": 357,
- "bothCount": 356,
+ "bothCount": 355,
  "onlyOfficial": [
   {
    "id": "6856763",
@@ -13,6 +13,11 @@
   {
    "id": "7387682",
    "name": "宜蘭大同鄉農牧用地",
+   "noAds": false
+  },
+  {
+   "id": "7582518",
+   "name": "秀山路挑高十間套房全新電梯透天好收租",
    "noAds": false
   }
  ],
