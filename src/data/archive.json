@@ -338,6 +338,44 @@
   ],
   "archivedAt": "2026-09-29"
  },
+ "7068307": {
+  "id": "7068307",
+  "store": "0226776996",
+  "storeName": "鶯歌建國捷運加盟店",
+  "caseNo": "YC1783695",
+  "name": "鶯歌國華捷運站旁三角窗高投報收租金店面",
+  "address": "新北市鶯歌區中山路",
+  "type": "公寓",
+  "age": 42.6,
+  "rooms": null,
+  "buildingPing": 47.54,
+  "landPing": 12.48,
+  "price": 3200,
+  "originalPrice": 3300,
+  "discountPercent": 3,
+  "isNew": false,
+  "isHot": false,
+  "url": "https://buy.yungching.com.tw/house/7068307",
+  "detailAt": "2026-10-07",
+  "photoCount": 7,
+  "noAds": false,
+  "detail": {
+   "title": "鶯歌國華捷運站旁三角窗高投報收租金店面",
+   "features": [
+    "鶯歌國華捷運站旁,稀有釋出大路邊,三角窗金店面。 現穩定出租給連鎖便利商店,品牌及客戶穩定、長期租約。 每月固定租金收入,讓您月月收租、輕松養房,真正做到以房養老。 捷運站旁密集住宅區,客源多、地點佳、抗跌性強,是最佳的投資首選。 租金每月73600元(含稅),租期至116年8月31日。"
+   ],
+   "buildingPing": "47.54坪",
+   "mainPing": "46.65坪",
+   "annexPing": "0.89坪",
+   "landPing": "12.48坪",
+   "usage": "住家用",
+   "unitPrice": "67.31萬/坪",
+   "annexNote": "(平台0.89坪)",
+   "floorText": "1／4樓",
+   "caseNo": "YC1783695"
+  },
+  "archivedAt": "2026-12-30"
+ },
  "7103926": {
   "id": "7103926",
   "store": "0226776996",
