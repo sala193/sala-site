@@ -12207,9 +12207,9 @@
     "rooms": "2房1廳1衛",
     "buildingPing": 26.39,
     "landPing": 3.27,
-    "price": 988,
+    "price": 938,
     "originalPrice": 988,
-    "discountPercent": null,
+    "discountPercent": 5.1,
     "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7612510",
@@ -12229,7 +12229,7 @@
       "annexPing": "2.81坪",
       "landPing": "3.27坪",
       "usage": "住家用",
-      "unitPrice": "37.44萬/坪",
+      "unitPrice": "35.55萬/坪",
       "annexNote": "(陽台2.57坪、其他0.24坪)",
       "floorText": "14／17樓",
       "caseNo": "YC1985135"
@@ -14430,6 +14430,45 @@
       "annexNote": "(陽台4.43坪、其他0.02坪)",
       "floorText": "8／8樓",
       "caseNo": "YC1985218"
+    }
+  },
+  {
+    "id": "7658885",
+    "store": "033366776",
+    "storeName": "中路向陽公園加盟店",
+    "caseNo": "YC1985198",
+    "name": "稀有獨院花園/前院超大停車/精緻裝潢/傳家美墅",
+    "address": "桃園市新屋區中華路",
+    "type": null,
+    "age": 1.2,
+    "rooms": "5房3廳6衛",
+    "buildingPing": 81.34,
+    "landPing": null,
+    "price": 2888,
+    "originalPrice": null,
+    "discountPercent": null,
+    "isNew": true,
+    "isHot": false,
+    "url": "https://buy.yungching.com.tw/house/7658885",
+    "detailAt": "2026-12-31",
+    "photoCount": 0,
+    "noAds": false,
+    "detail": {
+      "title": "稀有獨院花園/前院超大停車/精緻裝潢/傳家美墅",
+      "features": [
+        "• 五大房，前院停車可停四部以上車，超寬敞停車規劃。 • 買別墅送後院大農地：可有大塊土地，種植蔬菜花果，享受芬多精的氛圍。 • 現已附有高檔裝潢、冷氣，省下幾百萬裝潢費用，買下即可輕鬆入住。 • 非常適合三代同堂，和注重享受悠閒生活品味的您。"
+      ],
+      "layout": "5房(室)3廳6衛",
+      "community": "勤本映月",
+      "buildingPing": "81.34坪",
+      "mainPing": "74.30坪",
+      "sharedPing": "0.16坪",
+      "annexPing": "6.87坪",
+      "usage": "集合住宅",
+      "unitPrice": "35.51萬/坪",
+      "annexNote": "(陽台6.87坪)",
+      "floorText": "1~4／4樓",
+      "caseNo": "YC1985198"
     }
   }
 ]
