@@ -7,6 +7,11 @@
   ],
   "redirects": [
     {
+      "source": "/me",
+      "destination": "/sala",
+      "permanent": false
+    },
+    {
       "source": "/find",
       "destination": "/cases",
       "permanent": true
