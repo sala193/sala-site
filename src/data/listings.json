@@ -359,7 +359,7 @@
     "name": "陶瓷老街公園堡典雅裝潢明亮格局3房加車位",
     "address": "新北市鶯歌區重慶街",
     "type": "電梯大樓",
-    "age": 19.4,
+    "age": 19.5,
     "rooms": "3房2廳2衛",
     "buildingPing": 39.98,
     "landPing": 4.63,
@@ -389,7 +389,8 @@
       "parking": "坡道機械固定車位",
       "annexNote": "(陽台3.87坪、雨遮0.23坪)",
       "floorText": "9／12樓",
-      "caseNo": "YC1754354"
+      "caseNo": "YC1754354",
+      "vrUrl": "https://livetour.istaging.com/de30b1a6-472a-4474-bec7-1ddce013d822/yung-ching?autopilot=true&autopilotAngle=90"
     }
   },
   {
@@ -400,7 +401,7 @@
     "name": "陶瓷老街公園堡金雞母賺錢收租店面",
     "address": "新北市鶯歌區重慶街",
     "type": "電梯大樓",
-    "age": 19.4,
+    "age": 19.5,
     "rooms": "1房1廳1衛",
     "buildingPing": 41.8,
     "landPing": 6.74,
@@ -1546,7 +1547,7 @@
     "name": "成發居3房車│近火車站捷運站、美術館、運動中心",
     "address": "新北市鶯歌區文化路",
     "type": "電梯大樓",
-    "age": 11.4,
+    "age": 11.5,
     "rooms": "3房2廳2衛",
     "buildingPing": 68.12,
     "landPing": 11.4,
@@ -2059,7 +2060,7 @@
     "name": "大湳交流道旁福德三街溫馨3房美寓",
     "address": "新北市鶯歌區福德三街",
     "type": "公寓",
-    "age": 42.7,
+    "age": 42.8,
     "rooms": "3房2廳1衛",
     "buildingPing": 24.81,
     "landPing": 5.76,
@@ -3205,7 +3206,7 @@
     "name": "尖山二橋商圈明亮二房平車",
     "address": "新北市鶯歌區國中街",
     "type": "電梯大樓",
-    "age": 1,
+    "age": 1.1,
     "rooms": "2房2廳1衛",
     "buildingPing": 35.99,
     "landPing": 5.93,
@@ -4762,7 +4763,7 @@
     "name": "第芬尼二期2房車｜邊間輕屋齡｜戶數單純",
     "address": "新北市鶯歌區高職西街",
     "type": "華廈",
-    "age": 4.9,
+    "age": 5,
     "rooms": "2房2廳1衛",
     "buildingPing": 41.51,
     "landPing": 8.54,
@@ -5391,47 +5392,6 @@
       "annexNote": "(陽台2.15坪)",
       "floorText": "6／7樓",
       "caseNo": "YC1921749"
-    }
-  },
-  {
-    "id": "7496966",
-    "store": "0226772282",
-    "storeName": "鶯歌鳳鳴站前加盟店",
-    "caseNo": "YC1921784",
-    "name": "國華捷運站昌福國小四季陽光低公設三房車",
-    "address": "新北市鶯歌區永明街",
-    "type": "華廈",
-    "age": 29.9,
-    "rooms": "3房2廳2衛",
-    "buildingPing": 35.31,
-    "landPing": 5.96,
-    "price": 1198,
-    "originalPrice": null,
-    "discountPercent": null,
-    "isNew": false,
-    "isHot": false,
-    "url": "https://buy.yungching.com.tw/house/7496966",
-    "detailAt": "2026-10-07",
-    "photoCount": 15,
-    "noAds": false,
-    "detail": {
-      "title": "國華捷運站昌福國小四季陽光低公設三房車",
-      "features": [
-        "近國華捷運站，鄰近昌福國小學區，巷口多間早餐店，生活機能佳 社區24H保全管理，不用追垃圾車，無障礙免爬梯可直接進電梯 有前後陽台，超大後陽台可晾曬被單 房子沒有任何漏水壁癌問題，廁所三年前整理更換過衛浴設備 室內無裝潢，可以設計裝潢自己喜歡的家"
-      ],
-      "layout": "3房(室)2廳2衛",
-      "community": "四季陽光",
-      "buildingPing": "35.31坪",
-      "mainPing": "20.04坪",
-      "sharedPing": "11.24坪",
-      "annexPing": "4.03坪",
-      "landPing": "5.96坪",
-      "usage": "住家用",
-      "unitPrice": "33.06萬/坪",
-      "parking": "坡道機械固定車位",
-      "annexNote": "(陽台3.86坪、其他0.17坪)",
-      "floorText": "5／7樓",
-      "caseNo": "YC1921784"
     }
   },
   {
@@ -13189,7 +13149,8 @@
       "parking": "坡道平面固定車位",
       "annexNote": "(陽台1.62坪、雨遮1.12坪)",
       "floorText": "6／22樓",
-      "caseNo": "YC1959159"
+      "caseNo": "YC1959159",
+      "vrUrl": "https://livetour.istaging.com/21c2e085-14d0-4f39-9ae0-6a69a4407846/yung-ching?autopilot=true&autopilotAngle=90"
     }
   },
   {
@@ -13845,7 +13806,7 @@
     "price": 1788,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7644131",
     "detailAt": "2026-12-18",
@@ -13884,7 +13845,7 @@
     "price": 1268,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7644660",
     "detailAt": "2026-12-18",
@@ -13924,7 +13885,7 @@
     "price": 758,
     "originalPrice": null,
     "discountPercent": null,
-    "isNew": true,
+    "isNew": false,
     "isHot": false,
     "url": "https://buy.yungching.com.tw/house/7645055",
     "detailAt": "2026-12-18",
